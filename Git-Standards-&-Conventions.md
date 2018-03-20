@@ -35,7 +35,7 @@ When you've staged the changes, commit them.
 
 Write a [good commit message]. Example format:
 
-    Present-tense summary under 50 characters
+    #IssueId Present-tense summary under 50 characters
 
     * More information about commit (under 72 characters).
     * More information about commit (under 72 characters).

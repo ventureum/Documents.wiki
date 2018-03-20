@@ -112,23 +112,6 @@ Write a [good commit message].
   Similarly, if *commit A* solves a bug introduced by *commit B*, it should
   also be stated in the message of *commit A*.
 
-* If a commit is going to be squashed to another commit use the `--squash` and
-  `--fixup` flags respectively, in order to make the intention clear:
-
-  ```shell
-  $ git commit --squash f387cab2
-  ```
-
-  *(Tip: Use the `--autosquash` flag when rebasing. The marked commits will be
-  squashed automatically.)*
-
-    #IssueId Present-tense summary under 50 characters
-
-    * More information about commit (under 72 characters).
-    * More information about commit (under 72 characters).
-
-    http://project.management-system.com/ticket/123
-
 If you've created more than one commit,
 [use `git rebase` interactively](https://help.github.com/articles/about-git-rebase/)
 to squash them into cohesive commits with good messages:

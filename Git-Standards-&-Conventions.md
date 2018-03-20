@@ -1,3 +1,15 @@
+Maintain a Repo
+---------------
+
+* Avoid including files in source control that are specific to your
+  development machine or process.
+* Delete local and remote feature branches after merging.
+* Perform work in a feature branch.
+* Rebase frequently to incorporate upstream changes.
+* Use a [pull request] for code reviews.
+
+[pull request]: https://help.github.com/articles/using-pull-requests/
+
 Write a Feature
 ---------------
 

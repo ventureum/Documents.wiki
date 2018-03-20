@@ -76,11 +76,7 @@ Use "grouping" tokens in front of branch names. The groups can be named appropri
 
 ```
 group1/foo
-group2/foo
-group1/bar
 group2/bar
-group3/bar
-group1/baz
 ```
 
 ## Short well-defined tokens

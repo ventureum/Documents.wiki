@@ -128,39 +128,6 @@ $ gitk --branches="*/foo"
 Use slashes to separate parts
 ```
 
-### Branch name delimiters
-
-* Use any delimiter you like in branch names. However, slashes tend to be the most flexible. You might prefer to use dashes or dots. But slashes let you do some branch renaming when pushing or fetching to/from a remote.
-
-```
-$ git push origin 'refs/heads/feature/*:refs/heads/phord/feat/*'
-$ git push origin 'refs/heads/bug/*:refs/heads/review/bugfix/*'
-```
-
-Slashes also work better for tab expansion (or command completion) in a shell. This allows easy searching with the <kbd>TAB</kbd> key. Zsh then gives me a list of branches which match the part of the token I have typed. This works for preceding tokens as well as embedded ones.
-
-```
-$ git checkout new<TAB>
-Menu:  new/frabnotz   new/foo   new/bar
-```
-
-```
-$ git checkout foo<TAB>
-Menu:  new/foo   test/foo   ver/foo
-```
-
-zshell is very configurable about command completion and I could also configure it to handle dashes, underscores or dots the same way. 
-It also lets you search for branches in many git commands, like the following:
-
-```
-git branch --list "feature/*"
-git log --graph --oneline --decorate --branches="feature/*" 
-gitk --branches="feature/*" 
-```
-
-*Caveat: Slashes can cause problems. Because branches are implemented as paths, you cannot have a branch named "foo" and another branch named "foo/bar". This can be confusing for new users.*
-
-
 Review Code
 -----------
 

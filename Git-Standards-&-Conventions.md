@@ -173,19 +173,7 @@ Review Code
 -----------
 
 A team member other than the author reviews the pull request. They follow
-[Code Review](/code-review) guidelines to avoid
+[Code Review](https://github.com/thoughtbot/guides/tree/master/code-review) guidelines to avoid
 miscommunication.
-
-They make comments and ask questions directly on lines of code in the GitHub
-web interface or in the project's chat room.
-
-For changes which they can make themselves, they check out the branch.
-
-    git checkout <branch-name>
-    ./bin/setup
-    git diff staging/master..HEAD
-
-They make small changes right in the branch, test the feature on their machine,
-run tests, commit, and push.
 
 When satisfied, they comment on the pull request `Ready to merge.`

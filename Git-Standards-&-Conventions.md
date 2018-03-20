@@ -60,5 +60,23 @@ Ask for a code review in the project's chat room.
 [GitHub pull request]: https://help.github.com/articles/using-pull-requests/
 
 
-### Pull Request
-A pull request should sit on top of a merge so that any parties of interest can voice concerns or opinions relating to the syntax. This is not a format for discussion regarding the task being accomplished, but rather the methods used. Any integrated hooks should be placed in the title of the pull request. By doing so, a single permalink can be used to represent all of the commits required to accomplish a certain task.
+Review Code
+-----------
+
+A team member other than the author reviews the pull request. They follow
+[Code Review](/code-review) guidelines to avoid
+miscommunication.
+
+They make comments and ask questions directly on lines of code in the GitHub
+web interface or in the project's chat room.
+
+For changes which they can make themselves, they check out the branch.
+
+    git checkout <branch-name>
+    ./bin/setup
+    git diff staging/master..HEAD
+
+They make small changes right in the branch, test the feature on their machine,
+run tests, commit, and push.
+
+When satisfied, they comment on the pull request `Ready to merge.`

@@ -99,34 +99,6 @@ Use short nouns. Choose short tokens so they do not add too much noise to every 
 
 Each of these tokens can be used to tell you to which part of your workflow each branch belongs.
 
-Suppose you have different stages for each change you call 'new', 'testing' and 'verified'. You can name your branches with abbreviated versions of these tags, always spelled the same way, to both group them and to remind you which stage you're in.
-
-```
-new/frabnotz
-new/foo
-new/bar
-test/foo
-test/frabnotz
-ver/foo
-```
-
-*Rationale: One can quickly tell which branches have reached each different stage, and you can group them together easily using Git's pattern matching options.*
-
-*For example:*
-
-```
-$ git branch --list "test/*"
-test/foo
-test/frabnotz
-
-$ git branch --list "*/foo"
-new/foo
-test/foo
-ver/foo
-
-$ gitk --branches="*/foo"
-Use slashes to separate parts
-```
 
 Review Code
 -----------

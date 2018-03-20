@@ -53,7 +53,7 @@ Write a [good commit message].
 
 * The summary should always include the issue id
   ```
-  #15 Commit Summary
+  #15 Commit summary ...
   ```
 * The summary line (ie. the first line of the message) should be
   *descriptive* yet *succinct*. Ideally, it should be no longer than

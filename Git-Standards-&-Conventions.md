@@ -1,6 +1,6 @@
 Maintain a Repo
 ---------------
-* Maintain only one major branches: master
+* Maintain only one major branch: **master**
 * Avoid including files in source control that are specific to your
   development machine or process.
 * Avoid including build files.

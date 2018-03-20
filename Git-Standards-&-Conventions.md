@@ -51,6 +51,10 @@ Write a [good commit message].
   in a single line which usually results in non-informative, ambiguous commit
   messages.
 
+* The summary should always include the issue id
+  ```shell
+  #15 Commit Summary ...
+  ```
 * The summary line (ie. the first line of the message) should be
   *descriptive* yet *succinct*. Ideally, it should be no longer than
   *50 characters*. It should be capitalized and written in imperative present

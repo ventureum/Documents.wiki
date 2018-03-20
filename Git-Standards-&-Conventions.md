@@ -61,6 +61,106 @@ Ask for a code review in the project's chat room.
 [GitHub pull request]: https://help.github.com/articles/using-pull-requests/
 
 
+## Branch naming conventions
+
+* Use grouping tokens (words) at the beginning of your branch names.
+* Define and use short lead tokens to differentiate branches in a way that is meaningful to your workflow.
+* Use slashes to separate parts of your branch names.
+* Do not use bare numbers as leading parts. 
+* Avoid long descriptive names for long-lived branches.
+* Group tokens
+
+### Grouping
+
+Use "grouping" tokens in front of branch names. The groups can be named appropriately to match one's workflow.
+
+```
+group1/foo
+group2/foo
+group1/bar
+group2/bar
+group3/bar
+group1/baz
+```
+
+## Short well-defined tokens
+
+Use short nouns. Choose short tokens so they do not add too much noise to every one of your branch names. 
+
+**Examples:**
+
+|Prefix   | Use Case                                              |
+|:-------:|-------------------------------------------------------|
+| wip     | Works in progress; stuff I know won't be finished soon|
+| feature | Feature I'm adding or expanding                       |
+| bug     | Bug fix or experiment                                 |
+| junk    | Throwaway branch created to experiment                |
+
+
+Each of these tokens can be used to tell you to which part of your workflow each branch belongs.
+
+Suppose you have different stages for each change you call 'new', 'testing' and 'verified'. You can name your branches with abbreviated versions of these tags, always spelled the same way, to both group them and to remind you which stage you're in.
+
+```
+new/frabnotz
+new/foo
+new/bar
+test/foo
+test/frabnotz
+ver/foo
+```
+
+*Rationale: One can quickly tell which branches have reached each different stage, and you can group them together easily using Git's pattern matching options.*
+
+*For example:*
+
+```
+$ git branch --list "test/*"
+test/foo
+test/frabnotz
+
+$ git branch --list "*/foo"
+new/foo
+test/foo
+ver/foo
+
+$ gitk --branches="*/foo"
+Use slashes to separate parts
+```
+
+### Branch name delimiters
+
+* Use any delimiter you like in branch names. However, slashes tend to be the most flexible. You might prefer to use dashes or dots. But slashes let you do some branch renaming when pushing or fetching to/from a remote.
+
+```
+$ git push origin 'refs/heads/feature/*:refs/heads/phord/feat/*'
+$ git push origin 'refs/heads/bug/*:refs/heads/review/bugfix/*'
+```
+
+Slashes also work better for tab expansion (or command completion) in a shell. This allows easy searching with the <kbd>TAB</kbd> key. Zsh then gives me a list of branches which match the part of the token I have typed. This works for preceding tokens as well as embedded ones.
+
+```
+$ git checkout new<TAB>
+Menu:  new/frabnotz   new/foo   new/bar
+```
+
+```
+$ git checkout foo<TAB>
+Menu:  new/foo   test/foo   ver/foo
+```
+
+zshell is very configurable about command completion and I could also configure it to handle dashes, underscores or dots the same way. 
+It also lets you search for branches in many git commands, like the following:
+
+```
+git branch --list "feature/*"
+git log --graph --oneline --decorate --branches="feature/*" 
+gitk --branches="feature/*" 
+```
+
+*Caveat: Slashes can cause problems. Because branches are implemented as paths, you cannot have a branch named "foo" and another branch named "foo/bar". This can be confusing for new users.*
+
+
 Review Code
 -----------
 

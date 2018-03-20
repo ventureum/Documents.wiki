@@ -52,7 +52,7 @@ Write a [good commit message].
   messages.
 
 * The summary should always include the issue id
-  ```shell
+  ```
   #15 Commit Summary
   ```
 * The summary line (ie. the first line of the message) should be

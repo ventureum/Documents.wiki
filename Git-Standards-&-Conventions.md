@@ -1,6 +1,6 @@
 Maintain a Repo
 ---------------
-
+* Maintain only one major branches: master
 * Avoid including files in source control that are specific to your
   development machine or process.
 * Delete local and remote feature branches after merging.

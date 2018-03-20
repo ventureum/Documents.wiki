@@ -35,7 +35,7 @@ When you've staged the changes, commit them.
     git commit --verbose
 
 Write a [good commit message].
-## Messages
+#### Messages
 
 * Use the editor, not the terminal, when writing a commit message:
 

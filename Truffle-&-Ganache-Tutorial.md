@@ -22,7 +22,7 @@ truffle exec test.js
 
 Example test.js
 
-```
+```js
 var fs = require("fs");
 
 var Registry = artifacts.require("Registry");

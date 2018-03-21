@@ -16,7 +16,7 @@ Prod environment
 
 ## Usage
 Copy the following content into an .sh file, and run it to connect to the container
-```
+```bash
 #!/bin/bash
 sudo xhost +
 sudo docker run -ti --net=host -e DISPLAY -v /tmp/.X11-unix -v ~/projects:/root/projects ventureum/dev:latest

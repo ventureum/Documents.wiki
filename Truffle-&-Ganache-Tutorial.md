@@ -25,4 +25,5 @@ truffle exec test.js
 ```
 ./build/contracts
 ```
-which contains abi and address of compiled/deployed contracts 
+which contains abi and address of compiled/deployed contracts, which follows [Truffle Contract Schema](https://github.com/trufflesuite/truffle-contract-schema). Also check out [Truffle Contract JS](https://github.com/trufflesuite/truffle-contract) for usages.
+

@@ -20,6 +20,33 @@ see [Truffle Configuration](http://truffleframework.com/docs/advanced/configurat
 truffle exec test.js
 ```
 
+Example test.js
+
+```
+var fs = require("fs");
+
+var Registry = artifacts.require("Registry");
+
+web3.eth.getAccountsPromise = function () {
+    return new Promise(function (resolve, reject) {
+        web3.eth.getAccounts(function (e, accounts) {
+            if (e != null) {
+                reject(e);
+            } else {
+                resolve(accounts);
+            }
+        });
+    });
+};
+
+module.exports = async function(callback) {
+    var accounts = await web3.eth.getAccountsPromise();
+    console.log(accounts);
+    var registry = await Registry.deployed();
+    await registry.apply("test1", 50000, {from: accounts[1]});
+}
+```
+
 * Build files
 
 ```

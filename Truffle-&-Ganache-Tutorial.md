@@ -12,7 +12,10 @@ truffle compile
 ```
 truffle migrate --reset
 ```
+Make sure you have a network running before doing 'migrate'.
+
 Optionally, add --network tag to specify a network
+
 see [Truffle Configuration](http://truffleframework.com/docs/advanced/configuration)
 * Execute external scripts
 
@@ -54,3 +57,6 @@ module.exports = async function(callback) {
 ```
 which contains abi and address of compiled/deployed contracts, which follows [Truffle Contract Schema](https://github.com/trufflesuite/truffle-contract-schema). Also check out [Truffle Contract JS](https://github.com/trufflesuite/truffle-contract) for usages.
 
+## Ganache
+A pretty testrpc for quick testing
+http://truffleframework.com/ganache/

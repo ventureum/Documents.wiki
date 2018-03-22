@@ -14,6 +14,8 @@ truffle migrate --reset
 ```
 Make sure you have a network running before doing 'migrate'.
 
+> If you use docker on macOS, set `host` to `docker.for.mac.localhost` inside `truffle.js`. `localhost` or `127.0.0.1` won't work.
+
 Optionally, add --network tag to specify a network
 
 see [Truffle Configuration](http://truffleframework.com/docs/advanced/configuration)

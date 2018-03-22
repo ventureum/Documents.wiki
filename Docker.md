@@ -22,6 +22,8 @@ sudo xhost +
 sudo docker run -ti --net=host -e DISPLAY -v /tmp/.X11-unix -v ~/projects:/root/projects ventureum/dev:latest
 ```
 
+> If you get the error `sudo: xhost: command not found` with macOS, install [XQuartz](https://www.xquartz.org/) and re-login your macOS account.
+
 Note that we are using -v to map ~/projects (local) to /root/projects (container), adjust the path if needed.
 
 ## History

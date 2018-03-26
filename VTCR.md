@@ -50,3 +50,37 @@ module.exports = async function(callback) {
 }
 
 ```
+
+## listings
+**Returns the listing info of a project**
+
+* Input
+```
+bytes32 projectHash : Project's hash
+```
+
+* Output
+A flattened listing struct
+```js
+struct Listing {
+        uint applicationExpiry; // Expiration date of apply stage
+        bool whitelisted;       // Indicates registry status
+        address owner;          // Owner of Listing
+        uint unstakedDeposit;   // Number of unlocked tokens with potential risk if challenged
+        uint challengeID;       // Identifier of canonical challenge
+        string projectName;     // Project Name
+}
+```
+
+* Examples
+```js
+module.exports = async function(callback) {
+    var accounts = await web3.eth.getAccountsPromise();
+    console.log(accounts);
+    var registry = await Registry.deployed();
+
+    await registry.apply("test0", 500000, {from: accounts[0]});
+    var rv = await registry.listings.call(web3.sha3("test0"));
+    console.log(rv);
+}
+```

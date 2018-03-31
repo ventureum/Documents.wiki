@@ -52,6 +52,7 @@ Go to [Ganache web terminal](http://ganache.ventureum.io:1333), and run
 ```
 ./start-testrpc.sh 
 ```
+Make sure to re-build!
 
 ## How to get private keys of Ganache?
 Go to [Ganache web terminal](http://ganache.ventureum.io:1333), and run

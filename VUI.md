@@ -87,3 +87,19 @@ Steps:
 3. input token amount, choose option and click `Download Commit` button
 4. click `VOTE TO` button
 5. confirm the metamask transaction
+
+#### VTH faucet(tested)
+
+URL: Any
+
+Steps:
+
+1. click `VTH Faucet` link at top bar
+2. input amount of ETH you want to transfer to VTH
+3. click `Transfer ETH to VTH` button
+4. confirm the metamask transaction
+5. refresh the page
+
+Notice:
+
+1. I have added event listeners to all contracts, but currently there is no event after transferring

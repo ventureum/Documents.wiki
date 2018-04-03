@@ -1,6 +1,53 @@
 # APIs
+## Regulators Contract
 
-## getNextProjectHash
+### Regulators
+
+**Constructor of Regulator contract**
+
+* Input
+
+```
+address tokenAddr : VTH Token address
+bool _DEBUG:  DEBUG option
+```
+
+### DEBUG_approve
+**Approve an address to be regulator, only when DEBUG is set to true**
+* Input
+
+```
+address addr : address to be approved
+```
+
+### DEBUG_disapprove
+**Disapprove an address to be regulator, only when DEBUG is set to true**
+* Input
+
+```
+address addr : address to be disapproved
+```
+
+### isRegulator
+
+**Returns true if the provided address is a regulator, otherwise returns false**
+
+* Input
+
+```
+address addr : address of a member in Ventureum ecosystem
+```
+
+* Output
+
+```
+bool : indicating whether the address owner is a regulator
+```
+
+
+
+## Registry Contract
+### getNextProjectHash
 **Returns the next project's hash given current project's hash**
 
 
@@ -51,7 +98,7 @@ module.exports = async function(callback) {
 
 ```
 
-## listings
+### listings
 **Returns the listing info of a project**
 
 * Input

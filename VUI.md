@@ -64,3 +64,26 @@ Steps:
 Notice:
 
 1. pagination control params are setted in `state`
+
+#### Project Challenge(tested)
+
+URL: [http://localhost:3000/projects](http://localhost:3000/projects)
+
+Steps:
+
+1. submit a project application at [http://localhost:3000/apply](http://localhost:3000/apply)
+2. goto [http://localhost:3000/projects](http://localhost:3000/projects)
+3. click `challenge` button
+4. confirm the metamask transaction
+
+#### Project Challenge Commit(tested)
+
+URL: [http://localhost:3000/projects](http://localhost:3000/projects)
+
+Steps:
+
+1. challenge a project
+2. click `commit` button
+3. input token amount, choose option and click `Download Commit` button
+4. click `VOTE TO` button
+5. confirm the metamask transaction

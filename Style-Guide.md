@@ -29,3 +29,4 @@ The .soliumrc.json can be found at /root in dev container
 
 ```
 
+Flycheck with solium-checker has been pre-configured for spacemacs.

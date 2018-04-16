@@ -39,6 +39,58 @@ npm install
 
 More information see [Flycheck](https://github.com/syl20bnr/spacemacs/tree/master/layers/%2Bcheckers/syntax-checking) and [Standard](https://github.com/standard/standard)
 
+## Sublime Text 3 config
+
+According to standard's document:
+
+> Using [Package Control](https://packagecontrol.io/), install [SublimeLinter](http://www.sublimelinter.com/en/latest/) and [SublimeLinter-contrib-standard](https://packagecontrol.io/packages/SublimeLinter-contrib-standard).
+
+> For automatic formatting on save, install [StandardFormat](https://packagecontrol.io/packages/StandardFormat).
+
+Active jsx support:
+
+Open `Preferences -> Package Settings -> SublimeLinter -> Settings`.
+
+Copy below codes to the file opened in right half window:
+
+```
+// SublimeLinter Settings - User
+{
+  "syntax_map": {
+        "html (django)": "html",
+        "html (rails)": "html",
+        "html 5": "html",
+        "javascript (babel)": "javascript",
+        "magicpython": "python",
+        "php": "html",
+        "python django": "python",
+        "pythonimproved": "python",
+        "jsx": "javascript"
+    }
+}
+```
+
+Save and close it.
+
+Open `Preferences -> Package Settings -> Standard For -> Settings - User`.
+
+Copy below codes to the file opened:
+
+```
+{
+  "extensions": ["js", "jsx"],
+  "selectors": {
+        "html": "source.js.embedded.html",
+        "vue": "source.js.embedded.html",
+        "jsx": "source.js.jsx",
+    }
+}
+```
+
+Save and close it.
+
+Now jsx should be detected and fixed when you save the file.
+
 # Solidity
 
 We use [Solium](https://www.getsolium.com)

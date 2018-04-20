@@ -36,6 +36,7 @@ git clone https://github.com/ventureum/VUI.git
 
 ```
 cd VTCR
+[edit truffle.js] to use 127.0.0.1
 truffle migrate --reset
 cp -r ./build/contracts ../VUI/public
 ```

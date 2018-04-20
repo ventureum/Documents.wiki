@@ -16,6 +16,45 @@ npm run build
 
 **Notice: since addresses are changed, each time you run `truffle migrate`, remember to copy all JSON files again and clear browser cache.**
 
+# Testing locally
+
+1. Clone VTCR
+
+```
+git clone https://github.com/ventureum/VTCR.git
+```
+
+2. Clone VUI
+
+```
+git clone https://github.com/ventureum/VUI.git
+```
+
+3. Start [Ganache GUI](http://truffleframework.com/ganache/), disable auto-mining, set block time to 2 seconds
+
+4. Migrate contracts and copy build artifacts to VUI
+
+```
+cd VTCR
+truffle migrate --reset
+cp -r ./build/contracts ../VUI/public
+```
+
+5. Install VUI dependencies
+
+```
+cd VUI
+npm install
+cp ./react-scripts/config/* ./node_modules/react-scripts/config/
+```
+
+6. Start VUI
+
+```
+cd VUI
+npm start
+```
+
 # Components in progress
 
 ## Application

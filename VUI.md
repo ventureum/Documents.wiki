@@ -41,13 +41,9 @@ truffle migrate --reset
 cp -r ./build/contracts ../VUI/public
 ```
 
-5. Install VUI dependencies
+5. Install VUI dependencies 
 
-```
-cd VUI
-npm install
-cp ./react-scripts/config/* ./node_modules/react-scripts/config/
-```
+Follow [Jenkinsfile](https://github.com/ventureum/VUI/blob/master/Jenkinsfile), exec steps in 'Install Dependencies'
 
 6. Start VUI
 

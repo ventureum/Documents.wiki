@@ -43,7 +43,9 @@ cp -r ./build/contracts ../VUI/public
 
 5. Install VUI dependencies 
 
-Follow [Jenkinsfile](https://github.com/ventureum/VUI/blob/master/Jenkinsfile), exec steps in 'Install Dependencies'
+Follow [Jenkinsfile](https://github.com/ventureum/VUI/blob/master/Jenkinsfile)
+
+exec steps in 'Install Dependencies'
 
 6. Start VUI
 

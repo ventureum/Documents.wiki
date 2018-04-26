@@ -1,13 +1,12 @@
-Environment setup:
 ## OS Setup:
 * Recommand:Ubuntu 16.04.4 LTS (VM or dual boot)
 * Usable: MacOS
 
 ## Docker Setup
-Register a Docker account: https://hub.docker.com/
-Download Docker CE: https://www.docker.com/community-edition
+* Register a Docker account: https://hub.docker.com/
+* Download Docker CE: https://www.docker.com/community-edition
 After installation:
-Create a bash scrip file, copy paste the following:
+* Create a bash scrip file, copy paste the following:
 ```bash
 #!/bin/bash
 sudo xhost +

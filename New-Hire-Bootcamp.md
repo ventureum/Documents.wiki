@@ -44,6 +44,7 @@ Sublime:
 You can rely on Docker container without installing any of these on your machine.
 * Node Js 8
 * Git
+
 Through node package manager (npm):
 ```bash
 * npm install truffle@4.1.7 --g

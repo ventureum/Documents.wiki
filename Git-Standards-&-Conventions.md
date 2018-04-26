@@ -176,4 +176,12 @@ A team member other than the author reviews the pull request. They follow
 [Code Review](https://github.com/thoughtbot/guides/tree/master/code-review) guidelines to avoid
 miscommunication.
 
+To test Pull Request locally, use the following command
+```
+git fetch origin pull/[id]/head:PR
+git merge PR --no-commit --no-ff
+```
+Assuming your "origin" is the main repo.
+
 When satisfied, they comment on the pull request `Ready to merge.`
+

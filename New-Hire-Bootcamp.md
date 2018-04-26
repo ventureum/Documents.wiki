@@ -6,17 +6,18 @@
 ### Wechat:
 * Any non work related topic goes to Wechat group. 
 
+
 # Work Machine Setup
 ## OS Setup:
 * Recommand:Ubuntu 16.04.4 LTS (VM or dual boot)
 * Usable: MacOS
 
-## Docker Setup
+## Docker Setup:
 * [Register a Docker account](https://hub.docker.com)/
 * [Download Docker CE](https://www.docker.com/community-edition)
 
 After installation:
-* Create a bash scrip file, copy paste the following:
+* Create a bash script file, copy paste the following:
 ```bash
 #!/bin/bash
 sudo xhost +
@@ -27,17 +28,17 @@ sudo docker run -ti --net=host -e DISPLAY -v /tmp/.X11-unix -v ~/projects:/root/
 
 Note that we are using -v to map ~/projects (local) to /root/projects (container), adjust the path if needed.
 
-## Editor Setup
+## Editor Setup:
 Install the following plug-in:
 * [Ethereum Solidity or equivalent](https://packagecontrol.io/packages/Ethereum)
 * [Solium](http://solium.readthedocs.io/en/latest/user-guide.html#index-9)
 * [Js Standard](https://github.com/standard/standard)
-* [ES6 and JSX Syntax or equivalent](https://github.com/babel/babel-sublime(Impngs
+* [ES6 and JSX Syntax or equivalent](https://github.com/babel/babel-sublime)
 * [TCR (important)](https://medium.com/@ilovebagels/token-curated-registries-1-0-61a232f8dac7)
 * [CarbonVote](https://github.com/EthFans/carbonvote)
 * [ES6 Features](https://github.com/lukehoban/es6features)
 
-## Local Setup (Optional)
+## Local Setup (Optional):
 You can rely on Docker container without installing any of these on your machine.
 * Node Js 8
 * Git

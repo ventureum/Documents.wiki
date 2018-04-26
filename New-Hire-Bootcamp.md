@@ -28,6 +28,8 @@ sudo docker run -ti --net=host -e DISPLAY -v /tmp/.X11-unix -v ~/projects:/root/
 
 Note that we are using -v to map ~/projects (local) to /root/projects (container), adjust the path if needed.
 
+[Click here for additional information.](https://github.com/ventureum/Documents/wiki/Docker)
+
 ## Editor Setup:
 Install the following plug-in:
 * [Ethereum Solidity or equivalent](https://packagecontrol.io/packages/Ethereum)
@@ -48,3 +50,8 @@ Through node package manager (npm):
 * npm install truffle@4.1.7 --g
 * npm install ganache-cli --g
 ```
+
+## Test run:
+Have a test run to make sure you have everything setup properly.
+
+[Click here for instructions.](https://github.com/ventureum/Documents/wiki/VUI)

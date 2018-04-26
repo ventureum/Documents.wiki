@@ -57,5 +57,5 @@ Have a test run to make sure you have everything setup properly.
 [Click here for instructions.](https://github.com/ventureum/Documents/wiki/VUI)
 
 ## EVM
-# Transaction vs Call (IMPORTANT!)
+* Understanding of Transaction vs Call (IMPORTANT!)
 http://truffleframework.com/docs/getting_started/contracts

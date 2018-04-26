@@ -141,3 +141,13 @@ Steps:
 Notice:
 
 1. I have added event listeners to all contracts, but currently there is no event after transferring
+
+#### Workaround to deal with Metamask bug: https://github.com/MetaMask/metamask-extension/issues/3881
+
+Description of the bug: Metamask hangs indefinitely after Ganache is restarted. 
+
+Steps:
+
+1. Disable Metamask Chrome extension, then re-enable it.
+2. In Metamask Chrome extension -> Settings, click "Reset Account".
+3. Clear browser cache.

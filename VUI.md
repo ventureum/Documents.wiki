@@ -142,9 +142,9 @@ Notice:
 
 1. I have added event listeners to all contracts, but currently there is no event after transferring
 
-#### Workaround to deal with Metamask bug: https://github.com/MetaMask/metamask-extension/issues/3881
+## Workaround to deal with Metamask bug
 
-Description of the bug: Metamask hangs indefinitely after Ganache is restarted. 
+Description of the bug: Metamask hangs indefinitely after Ganache is restarted. https://github.com/MetaMask/metamask-extension/issues/3881
 
 Steps:
 

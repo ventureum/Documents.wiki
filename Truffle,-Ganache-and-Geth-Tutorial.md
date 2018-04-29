@@ -62,3 +62,28 @@ which contains abi and address of compiled/deployed contracts, which follows [Tr
 ## Ganache
 A pretty testrpc for quick testing
 http://truffleframework.com/ganache/
+
+## Geth
+
+1. Installation 
+https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Ubuntu
+
+2. Boot up dev chain with rpc connection, and 2 seconds block time
+```
+geth --dev --dev.period 2 --rpc
+
+```
+
+3. Open a new terminal, attach geth console with the dev chain
+```
+geth attach http://localhost:8545
+```
+
+4. Check balance of the dev account and transfer ethers
+```
+web3.fromWei(eth.getBalance(accounts[0]), "ether")
+
+eth.sendTransaction({from: eth.accounts[0], to: '0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1', value: web3.toWei(1, "ether")})
+```
+
+Here we have sent 1 ether to 0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1 which can be then used for testing

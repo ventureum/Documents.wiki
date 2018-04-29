@@ -70,7 +70,7 @@ https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Ubunt
 
 2. Boot up dev chain with rpc connection, and 2 seconds block time
 ```
-geth --dev --dev.period 2 --rpc
+geth --dev --dev.period 2 --rpc --rpccorsdomain="chrome-extension://nkbihfbeogaeaoehlefnkodbefgpgknn" --networkid 1337
 
 ```
 
@@ -87,3 +87,8 @@ eth.sendTransaction({from: eth.accounts[0], to: '0x90F8bf6A479f320ead074411a4B0e
 ```
 
 Here we have sent 1 ether to 0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1 which can be then used for testing
+
+#### Common problems with Geth
+* Invalid Sender when sending a TX from metamask
+
+Make sure your geth chainId is the same as the networkId,  use --networkid to set a network id.

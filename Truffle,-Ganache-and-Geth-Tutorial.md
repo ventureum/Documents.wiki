@@ -81,7 +81,7 @@ geth attach http://localhost:8545
 
 4. Check balance of the dev account and transfer ethers
 ```
-web3.fromWei(eth.getBalance(accounts[0]), "ether")
+web3.fromWei(eth.getBalance(eth.accounts[0]), "ether")
 
 eth.sendTransaction({from: eth.accounts[0], to: '0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1', value: web3.toWei(1, "ether")})
 ```

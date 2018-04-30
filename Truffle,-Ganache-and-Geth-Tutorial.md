@@ -70,10 +70,10 @@ https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Ubunt
 
 2. Boot up dev chain with rpc connection, and 2 seconds block time
 ```
-geth --dev --dev.period 2 --rpc --rpccorsdomain="chrome-extension://nkbihfbeogaeaoehlefnkodbefgpgknn" --networkid 1337
+geth --dev --dev.period 2 --rpc --rpccorsdomain="chrome-extension://nkbihfbeogaeaoehlefnkodbefgpgknn" --networkid 1337 --targetgaslimit 5000000
 ```
 
-> Add `--rpcaddr` option on macOS, like: `geth --dev --dev.period 2 --rpc --rpcaddr="0.0.0.0" --rpccorsdomain="*" --networkid 1337` --targetgaslimit 5000000
+> Add `--rpcaddr` option on macOS, like: `geth --dev --dev.period 2 --rpc --rpcaddr="0.0.0.0" --rpccorsdomain="*" --networkid 1337 --targetgaslimit 5000000`
 
 3. Open a new terminal, attach geth console with the dev chain
 ```

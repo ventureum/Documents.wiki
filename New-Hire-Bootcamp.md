@@ -13,7 +13,7 @@
 * Usable: MacOS
 
 ## Docker Setup:
-* [Register a Docker account](https://hub.docker.com)/
+* [Register a Docker account](https://hub.docker.com)
 * [Download Docker CE](https://www.docker.com/community-edition)
 
 After installation:
@@ -36,7 +36,10 @@ Install the following plug-in:
 * [Solium](http://solium.readthedocs.io/en/latest/user-guide.html#index-9)
 * [Js Standard](https://github.com/standard/standard)
 * [ES6 and JSX Syntax or equivalent](https://github.com/babel/babel-sublime)
-* [TCR (important)](https://medium.com/@ilovebagels/token-curated-registries-1-0-61a232f8dac7)
+
+## Readings: 
+* [TCR (IMPORTANT!)](https://medium.com/@ilovebagels/token-curated-registries-1-0-61a232f8dac7)
+* [Understanding of Transaction vs Call (IMPORTANT!)](http://truffleframework.com/docs/getting_started/contracts)
 * [CarbonVote](https://github.com/EthFans/carbonvote)
 * [ES6 Features](https://github.com/lukehoban/es6features)
 
@@ -55,7 +58,3 @@ Through node package manager (npm):
 Have a test run to make sure you have everything setup properly.
 
 [Click here for instructions.](https://github.com/ventureum/Documents/wiki/VUI)
-
-## EVM
-* Understanding of Transaction vs Call (IMPORTANT!)
-http://truffleframework.com/docs/getting_started/contracts

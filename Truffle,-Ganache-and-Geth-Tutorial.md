@@ -84,7 +84,7 @@ geth attach http://localhost:8545
 ```
 web3.fromWei(eth.getBalance(eth.accounts[0]), "ether")
 
-eth.sendTransaction({from: eth.accounts[0], to: '0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1', value: web3.toWei(1, "ether")})
+eth.sendTransaction({from: eth.accounts[0], to: '0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1', value: web3.toWei(10000, "ether")})
 ```
 
 Here we have sent 1 ether to 0x90F8bf6A479f320ead074411a4B0e7944Ea8c9C1 which can be then used for testing

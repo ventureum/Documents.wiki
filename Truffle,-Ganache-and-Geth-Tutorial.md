@@ -73,7 +73,7 @@ https://github.com/ethereum/go-ethereum/wiki/Installation-Instructions-for-Ubunt
 geth --dev --dev.period 2 --rpc --rpccorsdomain="*" --networkid 1337 --targetgaslimit 5000000
 ```
 
-> Add `--rpcaddr` option on macOS, like: `geth --dev --dev.period 2 --rpc --rpcaddr="0.0.0.0" --rpccorsdomain="*" --networkid 1337 --targetgaslimit 5000000`
+> Add `--rpcaddr` option on macOS, like: `geth --dev --dev.period 2 --rpc --rpcaddr="0.0.0.0" --rpccorsdomain="*" --networkid 1337 --targetgaslimit 5000000 --rpcapi "eth,net,web3,debug"`
 
 3. Open a new terminal, attach geth console with the dev chain
 ```

@@ -1,3 +1,6 @@
+### Design
+[[https://github.com/ventureum/Documents/blob/master/CarbonVoteX.png|alt=octocat]]
+
 ### Contract
 ```js
 contract CarbonVoteX {

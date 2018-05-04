@@ -1,5 +1,5 @@
 ### Contract
-```
+```js
 contract CarbonVoteX {
   struct Poll {
     // voter address => choice => votes

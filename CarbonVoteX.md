@@ -33,11 +33,12 @@ CarbonVoteX.getGasSent(bytes32 pollId, address voter) public returns (uint)
 ```
 which returns the number of wei received
 
-(b) Whether the endTime of the Poll has passed, by calling
+(b) Whether the endBlock of the Poll has passed, by calling
 
 ```js
 CarbonVoteX.polls.call(pollId)
 ```
+to get the poll data.
 
 4. After all the request has been validated, the backend server send a TX by calling 
 
@@ -88,6 +89,11 @@ contract CarbonVoteX {
   // @param votes number of votes to write
   // can only be called by the master address
   function writeVotes(bytes32 pollId, address voter, uint votes) public;
+  
+  // @param pollId pollId (hash value) of a poll
+  // @param voter address of a voter
+  // returns the number of available votes
+  function getAvailableVotes(bytes32 pollId, address voter) public returns (uint);
 
   // @param pollId pollId (hash value) of a poll
   // @param voteMeta vote meta data

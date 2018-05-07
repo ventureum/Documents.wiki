@@ -68,7 +68,12 @@ contract CarbonVoteX {
     // choice can be hashed value of voting options
     // e.g. sha3("choice #1"), sha3("choice #2")
     mapping (address => mapping(bytes32 => uint)) public votes;
-    uint endBlock;
+    // map voter's address to the voter's available votes
+    mapping (address => uint) public availableVotes;
+    //map voter's address to the amount of gas sent
+    mapping (address => uint) pubic gasSent;
+    uint startTime;
+    uint endTime;
     bytes32 pollId;
 
     // ERC20 token
@@ -82,25 +87,25 @@ contract CarbonVoteX {
   
   // @param master address which is able to write votes
   // the master address is owned by a backend server
-  constructor (address master) public;
+  constructor (address _master) public;
 
   // @param pollId pollId (hash value) of a poll
   // @param endBlock ending time (block number) of the event
   // @param tokenAddr the address of an ERC20 Token
   // register a new poll
   // Note that we do not allow re-registrations for the same pollId
-  function register(bytes32 pollId, uint endBlock, address tokenAddr) public;
+  function register(bytes32 _pollId, uint _startTime, uint _endTime, address _tokenAddr) public;
   
   // @param pollId pollId (hash value) of a poll
   // @param voter address of a voter	
   // @param votes number of votes to write
   // can only be called by the master address
-  function writeVotes(bytes32 pollId, address voter, uint votes) public;
+  function writeAvailableVotes(bytes32 _pollId, address _voter, uint _votes) public;
   
   // @param pollId pollId (hash value) of a poll
   // @param voter address of a voter
   // returns the number of available votes
-  function getAvailableVotes(bytes32 pollId, address voter) public returns (uint);
+  function readAvailableVotes(bytes32 pollId, address voter) public returns (uint);
 
   // @param pollId pollId (hash value) of a poll
   // @param voteMeta vote meta data

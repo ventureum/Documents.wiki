@@ -63,63 +63,84 @@ CarbonVoteX.vote(bytes32 uuid, bytes32 choice, uint votes)
 ### Contract Interface
 ```js
 contract CarbonVoteX {
-  struct Poll {
-    // voter address => choice => votes
-    // choice can be hashed value of voting options
-    // e.g. sha3("choice #1"), sha3("choice #2")
-    mapping (address => mapping(bytes32 => uint)) public votes;
-    // map voter's address to the voter's available votes
-    mapping (address => uint) public availableVotes;
+    struct Poll {
+        // voter address => choice => votes
+        // choice can be hashed value of voting options
+        // e.g. sha3("choice #1"), sha3("choice #2")
+        mapping (address => mapping(bytes32 => uint)) public votes;
+        mapping (address => uint) public availableVotes;
+        uint startTime;
+        uint endTime;
+        bytes32 pollId;
+        // the ERC20 token used
+        ERC20 public token;
+    }
+
     //map voter's address to the amount of gas sent
-    mapping (address => uint) pubic gasSent;
-    uint startTime;
-    uint endTime;
-    bytes32 pollId;
+    mapping (address => uint) public gasSentByVoter;
 
-    // ERC20 token
-    ERC20 token;
-  }
-  
-  // associative container of staking events
-  // pollId => PollInfo
-  mapping (bytes32 => Poll) public polls;
+    // associative container of staking events
+    // _pollId => PollInfo
+    mapping (bytes32 => Poll) public polls;
 
-  
-  // @param master address which is able to write votes
-  // the master address is owned by a backend server
-  constructor (address _master) public;
+    // master's address
+    address private master;
 
-  // @param pollId pollId (hash value) of a poll
-  // @param endBlock ending time (block number) of the event
-  // @param tokenAddr the address of an ERC20 Token
-  // register a new poll
-  // Note that we do not allow re-registrations for the same pollId
-  function register(bytes32 _pollId, uint _startTime, uint _endTime, address _tokenAddr) public;
-  
-  // @param pollId pollId (hash value) of a poll
-  // @param voter address of a voter	
-  // @param votes number of votes to write
-  // can only be called by the master address
-  function writeAvailableVotes(bytes32 _pollId, address _voter, uint _votes) public;
-  
-  // @param pollId pollId (hash value) of a poll
-  // @param voter address of a voter
-  // returns the number of available votes
-  function readAvailableVotes(bytes32 pollId, address voter) public returns (uint);
+    /*
+     * Modifiers
+     */
+    modifier isMaster();
 
-  // @param pollId pollId (hash value) of a poll
-  // @param voteMeta vote meta data
-  // @param votes number of votes to redeem for voteMeta
-  // After the poll finishes, and have already called registerVotes()
-  // vote for "choice"
-  // deduct the total number of votes available by votes
-  function vote(bytes32 pollId, bytes32 choice, uint votes) public;
-  
-  // @param pollId pollId (hash value) of a poll
-  // @param voter address of a voter
-  // @param choice the choice of the poll
-  // returns the number of votes for choice "choice" by "voter" in poll "pollId"
-  // typically called by other contracts
-  function getVotingResult(bytes32 pollId, address voter, bytes32 choice) returns (uint) public;
+    // @param _master address which is able to write votes
+    // the master address is owned by a backend server
+    constructor (address _master) public;
+
+    // @param _voter the address of the voter
+    // returns the amount of gas remining for _voter
+    function getGasSent(address _voter) public view returns (uint);
+
+    // store the amount of gas sent by the voter 
+    function sendGas() public;
+
+    // @param _pollId UUID (hash value) of a poll
+    // @param _startTime starting time (unix timestamp) of the event
+    // @param _endTime ending time (unix timestamp) of the event
+    // register a new poll
+    // Note that we do not allow re-registrations for the same UUID
+    function register(bytes32 _pollId, uint _startTime, uint _endTime, address _tokenAddr) public isMaster;
+
+    // @param pollId pollId (hash value) of a poll
+    // @param voter address of a voter    
+    // @param votes number of votes to write
+    // can only be called by the master address
+    function writeAvailableVotes(bytes32 _pollId, address _voter, uint _votes) public isMaster;
+
+    // @param pollId pollId (hash value) of a poll
+    // @param voter address of a voter
+    // returns the number of available votes
+    function readAvailableVotes(bytes32 _pollId, address _voter) public returns (uint);
+
+    // @param _pollId UUID (hash value) of a poll
+    // @param _voteMeta vote meta data
+    // @param _votes number of votes to redeem for voteMeta
+    // After the poll finishes, and have already called registerVotes()
+    // vote for "choice"
+    // deduct the total number of votes available by votes
+    function vote(bytes32 _pollId, bytes32 _choice, uint _votes) public;
+
+    // @param pollId pollId (hash value) of a
+    // @param voter address of a voter
+    // @param choice the choice of the poll
+    // returns the number of votes for choice "choice" by "voter" in poll "pollId"
+    // typically called by other contracts
+    function getVotingResult(bytes32 _pollId, address _voter, bytes32 _choice) returns (uint) public;
+
+    // @param _pollId of the poll.
+    // returns whethere the poll exists;
+    function pollExist(bytes32 _pollId) public view return(bool);
+
+    // @param _pollId of the poll.
+    // returns whethere the poll has expired
+    function pollExpired(bytes32 _pollId) public view return (bool);
 }
 ```

@@ -55,10 +55,10 @@ CarbonVoteX.vote(bytes32 uuid, bytes32 choice, uint votes)
 
 ### Backend API
 
-1. AWS Lambda
-2. nodejs
-3. Interact with chains using Infura apis
-
+1. AWS API Gateway
+2. AWS Lambda
+3. nodejs
+4. Interact with chains using Infura apis
 
 ### Contract Interface
 ```js

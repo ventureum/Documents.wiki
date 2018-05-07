@@ -53,6 +53,13 @@ CarbonVoteX.writeVotes(bytes32 pollId, address voter, uint votes)
 CarbonVoteX.vote(bytes32 uuid, bytes32 choice, uint votes)
 ```
 
+### Backend API
+
+1. AWS Lambda
+2. nodejs
+3. Interact with chains using Infura apis
+
+
 ### Contract Interface
 ```js
 contract CarbonVoteX {

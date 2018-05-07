@@ -42,7 +42,8 @@ CarbonVoteX.polls.call(pollId)
 4. After all the request has been validated, the backend server send a TX by calling 
 
 ```js
-CarbonVoteX.getVotes(bytes32 pollId, address voter)
+let votes = await Token.balanceOf(address voter, {blockNumber: endBlock})
+CarbonVoteX.writeVotes(bytes32 pollId, address voter, uint votes)
 ```
 
 5. The final step is the vote action, executed by a voter, by calling
@@ -59,7 +60,7 @@ contract CarbonVoteX {
     // choice can be hashed value of voting options
     // e.g. sha3("choice #1"), sha3("choice #2")
     mapping (address => mapping(bytes32 => uint)) public votes;
-    uint endTime;
+    uint endBlock;
     bytes32 pollId;
 
     // ERC20 token
@@ -76,11 +77,11 @@ contract CarbonVoteX {
   constructor (address master) public;
 
   // @param pollId pollId (hash value) of a poll
-  // @param endTime ending time (unix timestamp) of the event
+  // @param endBlock ending time (block number) of the event
   // @param tokenAddr the address of an ERC20 Token
   // register a new poll
   // Note that we do not allow re-registrations for the same pollId
-  function register(bytes32 pollId, uint endTime, address tokenAddr) public;
+  function register(bytes32 pollId, uint endBlock, address tokenAddr) public;
   
   // @param pollId pollId (hash value) of a poll
   // @param voter address of a voter	

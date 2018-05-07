@@ -44,7 +44,7 @@ to get the poll data.
 
 ```js
 let votes = await Token.balanceOf(address voter, {blockNumber: endBlock})
-CarbonVoteX.writeVotes(bytes32 pollId, address voter, uint votes)
+CarbonVoteX.writeAvailableVotes(bytes32 pollId, address voter, uint votes)
 ```
 
 5. The final step is the vote action, executed by a voter, by calling

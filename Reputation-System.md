@@ -1,3 +1,7 @@
+# Reputation System
+## Global Reputation System
+## Project-specific Reputation System
+
 # Reference:
 [1] Blockchain Based Reputation Systems - Doug King | March 2016 Presentation Night
   * video: https://www.youtube.com/watch?v=fj8nP2Bci-4

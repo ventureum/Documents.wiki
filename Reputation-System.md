@@ -31,8 +31,24 @@ For instance, an investor has 100 votes, and we have three **reputation context*
 | context_b          | 50          | 0           | 50          |
 | context_c          | 10          | 50          | 40          |
 
-Let X denotes the above **proxy voting matrix**:
- $\text{S}_1(N) = \sum_{p=1}^N \text{E}(p)$
+Let P denotes the above **proxy voting matrix**:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P=\begin{bmatrix}&space;100&space;&&space;0&space;&&space;0&space;\\&space;50&space;&&space;0&space;&&space;50&space;\\&space;10&space;&&space;50&space;&&space;40&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P=\begin{bmatrix}&space;100&space;&&space;0&space;&&space;0&space;\\&space;50&space;&&space;0&space;&&space;50&space;\\&space;10&space;&&space;50&space;&&space;40&space;\end{bmatrix}" title="X=\begin{bmatrix} 100 & 0 & 0 \\ 50 & 0 & 50 \\ 10 & 50 & 40 \end{bmatrix}" /></a>
+
+Then, the i-th column <a href="https://www.codecogs.com/eqnedit.php?latex=p_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_i" title="p_i" /></a> is the **proxy voting reputation vector** of i-th regulator.
+
+Once the proxy voting finishes, the project-specific reputation vectors, denoted as <a href="https://www.codecogs.com/eqnedit.php?latex=r^p_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?r^p_i" title="r^p_i" /></a>, are updated:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=r^p_i&space;=&space;0.9&space;r^p_i&space;&plus;&space;0.1&space;p_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?r^p_i&space;=&space;0.9&space;r^p_i&space;&plus;&space;0.1&space;p_i" title="r^p_i = 0.9 r^p_i + 0.1 p_i" /></a>
+
+where 0.9 is the discount factor
+
+Also, the global reputations vectors are updated using the following formula
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=r^g_i&space;=&space;0.9&space;r^g_i&space;&plus;&space;0.1&space;p_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?r^g_i&space;=&space;0.9&space;r^g_i&space;&plus;&space;0.1&space;p_i" title="r^g_i = 0.9 r^g_i + 0.1 p_i" /></a>
+
+where <a href="https://www.codecogs.com/eqnedit.php?latex=r^g_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?r^g_i" title="r^g_i" /></a> is the **global reputation vector** of i-th regulator.
+
 
 
 

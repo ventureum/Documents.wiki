@@ -31,11 +31,17 @@ For instance, an investor has 100 votes, and we have three **reputation context*
 | context_b          | 50          | 0           | 50          |
 | context_c          | 10          | 50          | 40          |
 
-Let P denotes the above **proxy voting matrix**:
+Let <a href="https://www.codecogs.com/eqnedit.php?latex=P^k" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P^k" title="P^k" /></a>denotes the above **proxy voting matrix per investor** for investor k:
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=P=\begin{bmatrix}&space;100&space;&&space;0&space;&&space;0&space;\\&space;50&space;&&space;0&space;&&space;50&space;\\&space;10&space;&&space;50&space;&&space;40&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P=\begin{bmatrix}&space;100&space;&&space;0&space;&&space;0&space;\\&space;50&space;&&space;0&space;&&space;50&space;\\&space;10&space;&&space;50&space;&&space;40&space;\end{bmatrix}" title="X=\begin{bmatrix} 100 & 0 & 0 \\ 50 & 0 & 50 \\ 10 & 50 & 40 \end{bmatrix}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=P^k=\begin{bmatrix}&space;100&space;&&space;0&space;&&space;0&space;\\&space;50&space;&&space;0&space;&&space;50&space;\\&space;10&space;&&space;50&space;&&space;40&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P^k=\begin{bmatrix}&space;100&space;&&space;0&space;&&space;0&space;\\&space;50&space;&&space;0&space;&&space;50&space;\\&space;10&space;&&space;50&space;&&space;40&space;\end{bmatrix}" title="X=\begin{bmatrix} 100 & 0 & 0 \\ 50 & 0 & 50 \\ 10 & 50 & 40 \end{bmatrix}" /></a>
 
-Then, the i-th column <a href="https://www.codecogs.com/eqnedit.php?latex=p_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_i" title="p_i" /></a> is the **proxy voting reputation vector** of i-th regulator.
+Then, the i-th column <a href="https://www.codecogs.com/eqnedit.php?latex=p^k_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_i" title="p^k_i" /></a> is the **proxy voting reputation vector per investor** of i-th regulator.
+
+Summing up all investor's **proxy voting matrix per investor**, we get the **proxy voting matrix** P
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P&space;=&space;\sum_{k}P^k" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P&space;=&space;\sum_{k}P^k" title="P = \sum_{k}P^k" /></a>
+
+
 
 Once the proxy voting finishes, the project-specific reputation vectors, denoted as <a href="https://www.codecogs.com/eqnedit.php?latex=r^p_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?r^p_i" title="r^p_i" /></a>, are updated:
 

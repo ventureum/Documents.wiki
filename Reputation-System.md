@@ -17,3 +17,7 @@
 
 [6] Backfeed: Spreading Consensus
   * website: http://backfeed.cc/
+
+[7] Fabriq: Reputation Management System - London 2015
+  * video: https://www.youtube.com/watch?v=Gjakq911w5Q&t=6s
+

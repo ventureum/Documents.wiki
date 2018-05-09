@@ -35,7 +35,7 @@ Let <a href="https://www.codecogs.com/eqnedit.php?latex=P^k" target="_blank"><im
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=P^k=\begin{bmatrix}&space;100&space;&&space;0&space;&&space;0&space;\\&space;50&space;&&space;0&space;&&space;50&space;\\&space;10&space;&&space;50&space;&&space;40&space;\end{bmatrix}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P^k=\begin{bmatrix}&space;100&space;&&space;0&space;&&space;0&space;\\&space;50&space;&&space;0&space;&&space;50&space;\\&space;10&space;&&space;50&space;&&space;40&space;\end{bmatrix}" title="X=\begin{bmatrix} 100 & 0 & 0 \\ 50 & 0 & 50 \\ 10 & 50 & 40 \end{bmatrix}" /></a>
 
-Then, the i-th column <a href="https://www.codecogs.com/eqnedit.php?latex=p^k_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_i" title="p^k_i" /></a> is the **proxy voting reputation vector per investor** of i-th regulator.
+Then, the i-th column <a href="https://www.codecogs.com/eqnedit.php?latex=p^k_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p^k_i" title="p^k_i" /></a> is the **proxy voting reputation vector per investor** of i-th regulator.
 
 Summing up all investor's **proxy voting matrix per investor**, we get the **proxy voting matrix** P
 

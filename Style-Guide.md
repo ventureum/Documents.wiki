@@ -110,7 +110,7 @@ The .soliumrc.json can be found at /root in dev container
     ],
     "indentation": [
       "error",
-      2
+      4
     ],
     "max-len": [
       "error",

@@ -114,7 +114,7 @@ The .soliumrc.json can be found at /root in dev container
     ],
     "max-len": [
       "error",
-      80
+      100
     ]
   }
 

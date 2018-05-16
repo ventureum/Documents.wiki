@@ -229,5 +229,4 @@ git fetch --all
 git rebase -i upstream/master
 git push origin +your-branch-name
 ```
-
-
+NOTE: squash your commits into a main one when doing the rebase is necessary to keep commit history clean and readable, and make it easy for code review and history tracking 

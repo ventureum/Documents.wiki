@@ -185,14 +185,15 @@ Assuming your "origin" is the main repo.
 
 When satisfied, they comment on the pull request `Ready to merge.`
 
-Work Flow
------------
 
-## Folk and Clone At the Beginning 
+Git Work Flow
+----------------
+
+### Folk and Clone At the Beginning 
 (1) [folk](https://help.github.com/articles/fork-a-repo/) the repo you will work on  
 (2) git clone the repo under your username
 
-## Starting with a new feature
+### Starting with a new feature
 
 1. update your local
 ```
@@ -215,7 +216,7 @@ git push -u origin your-branch-name
 4. go to github.com for your fork
 5. use the green "pull request" button to make a pull request
 
-## Re-posting review changes after already pushing and making a pull request
+### Re-posting review changes after already pushing and making a pull request
 ```
 git add [any new files]
 git commit --amend

@@ -185,3 +185,48 @@ Assuming your "origin" is the main repo.
 
 When satisfied, they comment on the pull request `Ready to merge.`
 
+Work Flow
+-----------
+
+## Folk and Clone At the Beginning 
+(1) [folk](https://help.github.com/articles/fork-a-repo/) the repo you will work on  
+(2) git clone the repo under your username
+
+## Starting with a new feature
+
+1. update your local
+```
+git fetch --all
+git pull upstream master
+```
+2. make a new branch
+```
+git checkout -b your-branch-name
+```
+3. do work
+```
+git add [each file name]
+git commit
+
+git pull --rebase upstream master
+git push -u origin your-branch-name
+```
+
+4. go to github.com for your fork
+5. use the green "pull request" button to make a pull request
+
+## Re-posting review changes after already pushing and making a pull request
+```
+git add [any new files]
+git commit --amend
+```
+NOTE: this will overwrite whatever commit you have on your branch. Alternatively, you
+can just do git commit without the amend
+
+```
+git fetch --all
+git rebase -i upstream/master
+git push origin +your-branch-name
+```
+
+

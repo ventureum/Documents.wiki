@@ -2,7 +2,15 @@
 
 Deployer contract deploys core modules for a project in the registry.
 
-* Deployment Data
+```solidity
+  contract Deployer {
+     // Create a storage contract for a project
+     function createStorage(bytes32 projectHash) public;
+     function getStorage(bytes32 projectHash) public;
+  }
+```
+
+1. Deployment Data
 
   Deployment data is stored as key-value pair in a hash table, using the Storage Contract:
 
@@ -27,3 +35,9 @@ Deployer contract deploys core modules for a project in the registry.
     ...
   }
   ```
+
+  VUI first fetches application data from our database (currently S3), then extract relevant deployment information and write all these data to the chain.
+
+  2. Deploy Core Contracts
+     
+     In this step, all core contracts are deployed using the deployment data specified in step 1

@@ -30,7 +30,7 @@ $ npm install --save-dev solidity-coverage
 
 Add coverage network configuration in truffle.js
 
-```
+```js
 module.exports = {
   networks: {
     development: {
@@ -52,7 +52,7 @@ module.exports = {
 
 Setup .solcover.js at your project root dir
 
-```
+```js
 module.exports = {
   port: 8555,
   testrpcOptions: '-p 8555 -e 10000000',
@@ -68,3 +68,16 @@ Run
 $ ./node_modules/.bin/solidity-coverage
 ```
 
+To generate a report
+
+First install istanbul
+
+```
+npm i istanbul --save-dev
+```
+
+Then generate a report using ./coverage.json file
+
+```
+istanbul report
+```

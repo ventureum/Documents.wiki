@@ -81,3 +81,12 @@ For instance,  contract FixedPriceTokenSale implements a fixed price token sale,
 ```solidity
 registerNCI(keccak256("TokenSaleGateWay"), keccak256(namespace, "ITokenSale"), keccak256("FixedPriceTokenSale"));
 ```
+
+Kernel uses **Access Control List** (ACL) for ahuthorization:
+
+```solidity
+  mapping (bytes32 => mapping (bytes32 => mapping (bytes32 => bool))) acl;
+``` 
+
+acl[src][dst][sig] specified a permission to call function with sig "sig" at "dst" address from "src" address.
+

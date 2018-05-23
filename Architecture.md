@@ -66,7 +66,7 @@ Kernel also has a mapping between NCIs and CIs, called **NCIMap**. The motivatio
 
 An example of using NCI in a Module:
 
-```
+```solidity
 contract TokenSaleGateWay {
    // buy tokens
    function purchase(bytes32 namespace) external payable {

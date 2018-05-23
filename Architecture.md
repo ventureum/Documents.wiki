@@ -1,0 +1,62 @@
+# The architecture
+
+Ventureum smart contract architecture is based on the idea of an organization being the aggregate of multiple components (called modules) and a pillar that is the Kernel, which governs how these modules can talk to each other and how other entities can interact with them.
+
+The core of all organizations, the Kernel. The Kernel acts as the coordinator of all the components in the ventureum protocol.
+
+It has been kept as small as possible, providing only two main features, upgradeability and authorization.
+
+## Upgradeability
+
+Smart contract upgradeability is a topic we spend a lot of time thinking about at Ventureum. We need to ensure that the ventureum protocol will be securely available for years to come. To achieve that, it is essential to provide a way for upgrading every component in the protocol, including the Kernel itself.
+
+The Kernel is able to both upgrade itself (the upgraded Kernel could remove the ability to perform further upgrades) and other apps relying on it.
+
+This is made possible thanks to what we call ** Module **. This involves separating the smart contract into a data contract which contains the data (variables, structures, mappings etc) with appropriate getters and setters, and a logic contract which contains all of the business logic of how to update this data. The logic contract updates the data through the setters and the data contract only allows the logic contract to call the setters. This allows the logic to be replaced while keeping the data in the same place, allowing for a fully upgradeable system.
+
+
+# Kernel
+
+# Deployer
+
+Deployer contract deploys core modules for a project in the registry.
+
+```solidity
+  contract Deployer {
+     // Create a storage contract for a project
+     function createStorage(bytes32 projectHash) public;
+     function getStorage(bytes32 projectHash) public;
+  }
+```
+
+1. Deployment Data
+
+  Deployment data is stored as key-value pair in a hash table, using the Storage Contract:
+
+  ```solidity
+  contract Storage {
+     // Storage Types
+     mapping(bytes32 => uint) private uIntStorage;
+     mapping(bytes32 => address) private addressStorage;
+     mapping(bytes32 => string) private stringStorage;
+     mapping(bytes32 => bool) private boolStorage;
+
+     // More storage types to add
+     
+     // Setter and Getter functions for each storage type
+     function setUint(bytes32 _key, uint _value) external onlyOwner {
+        uIntStorage[_key] = _value;
+     } 
+
+     function getUint(bytes32 _key) external view returns (uint) {
+        return uIntStorage[_key];
+    }
+    ...
+  }
+  ```
+
+  VUI first fetches application data from our database (currently S3), then extract relevant deployment information and write all these data to the chain.
+
+  2. Deploy Core Contracts
+     
+     In this step, all core contracts are deployed using the deployment data specified in step 1

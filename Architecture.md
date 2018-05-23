@@ -62,7 +62,7 @@ Kernel maintains a mapping between CIs and contract addresses, and provides the 
 function contracts(bytes32 namespace) external returns (address);
 ```
 
-Kernel also has a mapping between NCIs and CIs, called **NCIMap**. The motivation is that an interface can have multiple implementations, we would like to have a method to specify the exact implementation that will be used for the interface. To solve this problem, we introduce the concept of **namespace**. Within a namespace, all implementations must be specified using the **NCIMap** mapping in kernel. Namespaces with the exact same interfaces can have different implementations.
+Kernel also has a mapping between NCIs and CIs, called **NCIMap**. The motivation is that an interface can have multiple implementations, we would like to have a method to specify the exact implementation that will be used for the interface. To solve this problem, we introduce the concept of **namespace**. Within a namespace, all implementations must be specified using the **NCIMap** mapping in kernel. Namespaces with the exact same interface can have different implementations.
 
 An example of using NCI in a Module:
 

@@ -10,10 +10,18 @@ It has been kept as small as possible, providing only two main features, upgrade
 
 Smart contract upgradeability is a topic we spend a lot of time thinking about at Ventureum. We need to ensure that the ventureum protocol will be securely available for years to come. To achieve that, it is essential to provide a way for upgrading every component in the protocol, including the Kernel itself.
 
-The Kernel is able to both upgrade itself (the upgraded Kernel could remove the ability to perform further upgrades) and other apps relying on it.
+This is made possible thanks to what we call **Module**. This involves separating the smart contract into a data contract which contains the data (variables, structures, mappings etc) with appropriate getters and setters, and a logic contract which contains all of the business logic of how to update this data. The logic contract updates the data through the setters and the data contract only allows the logic contract to call the setters. This allows the logic to be replaced while keeping the data in the same place, allowing for a fully upgradeable system.
 
-This is made possible thanks to what we call ** Module **. This involves separating the smart contract into a data contract which contains the data (variables, structures, mappings etc) with appropriate getters and setters, and a logic contract which contains all of the business logic of how to update this data. The logic contract updates the data through the setters and the data contract only allows the logic contract to call the setters. This allows the logic to be replaced while keeping the data in the same place, allowing for a fully upgradeable system.
+The contract can be updated by pointing users to use the new logic contract (through **Kernel** which acts as a resolver) and updating the data contract permissions to allow the new logic contract to be able to execute the setters.
 
+All modules use **Contract Identifier** (CI) to get the address of other modules' logic contracts via Kernel. The Kernel always keeps a list of latest logic contract addresses. When a logic contract is being updated, kernel also simultaneously updates the corresponding contract address. 
+
+
+## Authorization
+
+Taking advantage of the fact that an address can represent anything, our **Access Control List** (ACL) can simply be based on keeping track of whether a particular address has permission to perform a set of actions on another address. This enables us to push complex authorization logic outside of the Kernel.
+
+When a function of a module is called, the module always communicate with the kernel first to check if such call is authorized. 
 
 # Kernel
 

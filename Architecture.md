@@ -25,6 +25,66 @@ When a function of a module is called, the module always communicate with the ke
 
 # Kernel
 
+Before diving into the implementation details, we would like to introduce the following concepts:
+
+* Contract Identifier (CI)
+
+  - keccak256([Contract Name])
+  - setter: 
+  ```solidity
+  function registerContract(bytes32 CI, address addr)
+  ```
+  - getter:
+  ```solidity
+  function contracts(bytes32 namespace) external returns (address);
+  ```
+
+* Namespace Contract Identifier (NCI)
+
+  - keccak256([Namespace], [Contract Name])
+
+  - Namespace can be anyting, such as a hash value of a project name
+  
+  - setter:
+  ```solidity
+  function registerNCI(bytes32 fromCI, bytes32 NCI, bytes32 CI)
+  ```
+
+  - getter:
+  ```solidity
+  function getCI(bytes32 NCI) external returns (bytes32);
+  ```
+   
+
+Kernel maintains a mapping between CIs and contract addresses, and provides the following interface to get contract address from a CI
+
+```solidity
+function contracts(bytes32 namespace) external returns (address);
+```
+
+Kernel also has a mapping between NCIs and CIs, called **NCIMap**. The motivation is that an interface can have multiple implementations, we would like to have a method to specify the exact implementation that will be used for the interface. To solve this problem, we introduce the concept of **namespace**. Within a namespace, all implementations must be specified using the **NCIMap** mapping in kernel. Namespaces with the exact same interfaces can have different implementations.
+
+An example of using NCI in a Module:
+
+```
+contract TokenSaleGateWay {
+   // buy tokens
+   function purchase(bytes32 namespace) external payable {
+       ITokenSale(kernel.getCI(keccak256(namespace, "ITokenSale"))).buyTokens(namespace, msg.value);
+   } 
+}
+```
+
+In the purchase function,  we can use NCI to specify the implementing contract with "ITokenSale" interface. 
+For instance,  contract FixedPriceTokenSale implements a fixed price token sale,  contract DutchAuctionTokenSale implements a reverse dutch auction token sale. Then, to use contract FixedPriceTokenSale within a namespace, we call 
+
+```solidity
+registerNCI(keccak256("TokenSaleGateWay"), keccak256(namespace, "ITokenSale"), keccak256("FixedPriceTokenSale"));
+```
+
+ 
+
+
 # Deployer
 
 Deployer contract deploys core modules for a project in the registry.

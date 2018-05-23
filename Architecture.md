@@ -1,4 +1,4 @@
-# The architecture
+# Overview
 
 Ventureum smart contract architecture is based on the idea of an organization being the aggregate of multiple components (called modules) and a pillar that is the Kernel, which governs how these modules can talk to each other and how other entities can interact with them.
 

@@ -30,5 +30,8 @@
     - Integrate with Kernel (due on June 12th)
   - Deployer (due on June 12th)
 
+* Kernel 
+  - Init Version (Completed on May 23rd)
+  - Unit Tests (due on May 25th)
 
     

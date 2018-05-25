@@ -90,3 +90,6 @@ Kernel uses **Access Control List** (ACL) for ahuthorization:
 
 acl[src][dst][sig] specified a permission to call function with sig "sig" at "dst" address from "src" address.
 
+## Reference
+
+[1] [Components Layout](https://drive.google.com/file/d/1NwKl2RZC1WAFxUEB9xDdzv90tVVPaspq/view?usp=sharing)

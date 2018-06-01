@@ -59,16 +59,16 @@ This is a simple guide to get you started with using the Ethereum Javascript API
 	global.process = require('process');
 
         if (typeof btoa === 'undefined') {
-  global.btoa = function (str) {
-    return new Buffer(str, 'binary').toString('base64');
-  };
-}
+          global.btoa = function (str) {
+            return new Buffer(str, 'binary').toString('base64');
+          };
+        }
 
-if (typeof atob === 'undefined') {
-  global.atob = function (b64Encoded) {
-    return new Buffer(b64Encoded, 'base64').toString('binary');
-  };
-}
+        if (typeof atob === 'undefined') {
+          global.atob = function (b64Encoded) {
+           return new Buffer(b64Encoded, 'base64').toString('binary');
+          };
+        }
 	```
     
 7. Import the *global.js* file into your *[App.js]()* file

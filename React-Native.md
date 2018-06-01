@@ -133,6 +133,7 @@ alias rni="kill $(lsof -t -i:8081); rm -rf ios/build/; react-native run-ios"
 Then, run:
 
 ```
+npm install react-native-cli -g
 yarn install
 react-native upgrade
 react-native link

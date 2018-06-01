@@ -1,4 +1,4 @@
-In ventureum/dev docker
+# Install React Native on Ubuntu 16.04
 
 1. Install watchman
 

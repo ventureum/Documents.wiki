@@ -117,3 +117,38 @@ This is a simple guide to get you started with using the Ethereum Javascript API
     `npm run android`
 
 For more examples on the API usage, visit the [web3.js documentation](https://github.com/ethereum/wiki/wiki/JavaScript-API).
+
+# Eltwallet
+
+## iOS
+
+First, update your Xcode to the latest version, this may take about 1 hour.
+
+Then, clone the project. After cloning, run:
+
+```
+alias rni="kill $(lsof -t -i:8081); rm -rf ios/build/; react-native run-ios"
+```
+
+Then, run:
+
+```
+yarn install
+react-native upgrade
+react-native link
+rni
+```
+
+Notice: `react-native link` will popup a sentry website, just close it and press `CTRL+C` in terminal.
+
+`rni` will print an error about `CFBundle...`, open Xcode and select `ios/eltwallet.xcodeproj` to open the iOS project.
+
+Follow the picture below:
+
+![](https://i.imgur.com/9pBKPre.jpg)
+
+You will find a `RNUserDefaultsIOSTests` in `TARGETS`, right click it and select `delete`.
+
+Next, open `index.js`, scroll to the bottom, change `Eltwallet` to `eltwallet`.
+
+run `rni` again, now everything should work properly.

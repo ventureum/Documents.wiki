@@ -16,5 +16,5 @@ sudo make install
 
 2. Install [react-native](https://facebook.github.io/react-native/docs/getting-started.html)
 
-3. If you are running a virtual machine,  set connection to bridge
+3. If you are running a virtual machine,  set connection to bridge, disable all virtual machine internet adapters in control panel 
 

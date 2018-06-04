@@ -153,3 +153,86 @@ You will find a `RNUserDefaultsIOSTests` in `TARGETS`, right click it and select
 Next, open `index.js`, scroll to the bottom, change `Eltwallet` to `eltwallet`.
 
 run `rni` again, now everything should work properly.
+
+## Android
+
+1. install Android Studio
+2. install JDK
+3. config env variables: `ANDROID_HOME`, `JAVA_HOME`
+4. run `react-native upgrade`, `react-native link`
+
+Open `android/build.gradle`, change the gradle version number inside `buildscript > dependencies > classpath` to `3.0.1`.
+
+Add below code to the end of `android/build.gradle`:
+
+```
+subprojects {
+  project.configurations.all {
+     resolutionStrategy.eachDependency { details ->
+        if (details.requested.group == 'com.android.support'
+              && !details.requested.name.contains('multidex') ) {
+           details.useVersion "27.1.0"
+        }
+     }
+  }
+}
+```
+
+Open `android/gradle/gradle-wrapper.properties`, change gradle version to `/gradle-4.1-all.zip`.
+
+Open `android/app/src/build.gradle` and `android/app/bin/build.gradle`, modify android version like below:
+
+```
+compileSdkVersion 26
+buildToolsVersion "26.0.0"
+
+defaultConfig {
+    applicationId "com.eltwallet"
+    minSdkVersion 21
+    targetSdkVersion 26
+    versionCode 1
+    versionName "1.0"
+    ndk {
+        abiFilters "armeabi-v7a", "x86"
+    }
+}
+```
+
+Run `react-native run-android`, if you see `undefined object ...` error, open `android/app/src/main/java/com/eltwallet/MainApplication.java`, link libraries manually:
+
+```
+import com.facebook.react.ReactApplication;
+import com.facebook.react.ReactNativeHost;
+import com.facebook.react.ReactPackage;
+import com.facebook.react.shell.MainReactPackage;
+import com.facebook.soloader.SoLoader;
+import com.bitgo.randombytes.RandomBytesPackage;
+import org.reactnative.camera.RNCameraPackage;
+import com.horcrux.svg.SvgPackage;
+import io.sentry.RNSentryPackage;
+import br.com.classapp.RNSensitiveInfo.RNSensitiveInfoPackage;
+import com.bitgo.randombytes.RandomBytesPackage;
+import com.BV.LinearGradient.LinearGradientPackage;
+import com.hieuvp.fingerprint.ReactNativeFingerprintScannerPackage;
+import com.aakashns.reactnativedialogs.ReactNativeDialogsPackage;
+import com.lugg.ReactNativeConfig.ReactNativeConfigPackage;
+import org.reactnative.camera.RNCameraPackage;
+import io.sentry.RNSentryPackage;
+
+protected List<ReactPackage> getPackages() {
+  return Arrays.<ReactPackage>asList(
+    new MainReactPackage(),
+    new RandomBytesPackage(),
+    new RNCameraPackage(),
+    new SvgPackage(),
+      new RNSentryPackage(MainApplication.this),
+      new RNSensitiveInfoPackage(),
+      new LinearGradientPackage(),
+      new ReactNativeFingerprintScannerPackage(),
+      new ReactNativeDialogsPackage(),
+      new ReactNativeConfigPackage()
+  );
+}
+```
+
+Open `android/app/bin/src/main/AndroidManifest.xml`, modify `package="com.eltwallet"`. Also change package names inside `android/app/BUCK`.

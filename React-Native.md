@@ -12,6 +12,12 @@ sudo apt-get install -y autoconf automake build-essential python-dev libssl-dev 
 ./configure
 make
 sudo make install
+
+# raise inotify limit
+echo 999999 | sudo tee -a /proc/sys/fs/inotify/max_user_watches     && \
+  echo 999999 | sudo tee -a /proc/sys/fs/inotify/max_queued_events  && \
+  echo 999999 | sudo tee -a /proc/sys/fs/inotify/max_user_instances && \
+  watchman shutdown-server
 ```
 
 2. Install [react-native](https://facebook.github.io/react-native/docs/getting-started.html)

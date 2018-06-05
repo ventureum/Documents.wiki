@@ -46,7 +46,7 @@ const postStoreTokenBalance = await this.tokenCollectorModule.balanceOf.call(thi
     .address);
 ```
 
-GOOD
+GOOD  (this.token.address should be one line)
 ```
 const postStoreTokenBalance = await this.tokenCollectorModule.balanceOf.call(
     this.token.address);

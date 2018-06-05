@@ -24,6 +24,26 @@ this.kernel.connect(
     [ACL_HANDLER_CI, CONTRACT_ADDRESS_HANDLER_CI]).should.be.fulfilled;
 ```
 
+BAD
+
+```
+this.kernel.connect(
+    this.projectController.address, 
+    [ACL_HANDLER_CI, CONTRACT_ADDRESS_HANDLER_CI, 
+     XYZ_HANDLER_CI, ABSCD_ADDRESS_HANDLER_CI]).should.be.fulfilled;
+```
+
+GOOD
+
+```
+this.kernel.connect(
+    this.projectController.address, 
+    [ACL_HANDLER_CI, 
+     CONTRACT_ADDRESS_HANDLER_CI, 
+     XYZ_HANDLER_CI,
+     ABSCD_ADDRESS_HANDLER_CI]).should.be.fulfilled;
+```
+
 (3) keep the completeness of the functionality when breaking codes multiple lines.
 
 BAD

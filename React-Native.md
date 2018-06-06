@@ -1,3 +1,9 @@
+# Resources
+
+* http://www.reactnativeexpress.com
+* https://reactnavigation.org
+* https://github.com/jondot/awesome-react-native
+
 # Install React Native on Ubuntu 16.04
 
 1. Install watchman

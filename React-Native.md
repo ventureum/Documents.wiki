@@ -249,3 +249,12 @@ protected List<ReactPackage> getPackages() {
 ```
 
 Open `android/app/bin/src/main/AndroidManifest.xml`, modify `package="com.eltwallet"`. Also change package names inside `android/app/BUCK`.
+
+# FAQ
+
+1. Android/sdk/build-tools/23.0.1/aapt": error=2, No such file or directory
+
+Run
+```
+sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386 lib32z1 libbz2-1.0:i386
+```

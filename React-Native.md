@@ -264,3 +264,9 @@ sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386 lib32z1 libbz2-
 ```
 Go to your phone or AVD, select "Dev Settings" from the Developer Menu, then update the "Debug server host for device" setting to match the IP address of your computer.
 ```
+
+3. Unable to debug app with 'No 'Access-Control-Allow-Origin' header is present' error
+
+```
+Install the extension "Allow-Control-Allow-Origin" in your chrome browser
+```

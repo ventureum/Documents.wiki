@@ -258,3 +258,9 @@ Run
 ```
 sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386 lib32z1 libbz2-1.0:i386
 ```
+
+2. Cannot connect to chrome debugger-ui
+
+```
+Go to your phone or AVD, select "Dev Settings" from the Developer Menu, then update the "Debug server host for device" setting to match the IP address of your computer.
+```

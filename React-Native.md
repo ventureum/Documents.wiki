@@ -4,6 +4,7 @@
 * https://reactnavigation.org
 * https://github.com/jondot/awesome-react-native
 * https://infinite.red/ignite
+* https://reactnativeseed.com/
 
 # Install React Native on Ubuntu 16.04
 

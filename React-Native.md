@@ -6,6 +6,7 @@
 * https://infinite.red/ignite
 * https://reactnativeseed.com/
 * https://nativebase.io/
+* https://medium.com/@learnreact/container-components-c0e67432e005
 
 # Install React Native on Ubuntu 16.04
 

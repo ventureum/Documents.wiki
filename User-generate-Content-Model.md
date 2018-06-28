@@ -2,7 +2,7 @@
 
 ```js
 {
-  "actor" : "[string] User Name",
+  "actor" : “[string] User Public Address”,
   "verb"  : "[string] [post | reply | upvote]"
   "content" : {
     "title" : "[string] Title of the content",

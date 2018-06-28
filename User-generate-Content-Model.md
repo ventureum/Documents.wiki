@@ -1,6 +1,6 @@
 ## Based on activity model from getstream.io
 
-```json
+```js
 {
   "actor" : "[string] User Name",
   "verb"  : "[string] [post | reply | upvote | airdrop]"

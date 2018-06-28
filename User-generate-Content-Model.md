@@ -11,7 +11,7 @@
     "airdrop" : {
        "address" : "[string] Address of a standard airdrop contract"
        "token"   : "[string] Address of a standard ERC20 token"
-    } 
+    }
   }
 }
 ```

@@ -3,8 +3,8 @@
 ```js
 {
   "actor" : "[string] User Public Address",
-  "verb"  : "[string] [post | reply | upvote]"
-  "object": "[string | number] The object of the activity"
+  "verb"  : "[string] [submit | reply | upvote]"
+  "object": "[string] | post"
   "content" : {
     "title" : "[string] Title of the content",
     "text"  : "[string] Text of the content",
@@ -13,7 +13,12 @@
        "address" : "[string] Address of a standard airdrop contract"
     }
   }
-  "token"   : "[string] Address of a standard ERC20 token"
+  "token"   : {
+    "symbol"   : "[string] Symbol of a standard ERC20 token",
+    "address"  : "[string] Address of a standard ERC20 token",
+    "decimals" : "[number] decimal of a standard ERC20 token",
+    "name"     : "[string] name of a standard ERC20 token"
+  },
   "rewards" : "[float] rewards in [Token] unit"
 }
 ```

@@ -12,7 +12,8 @@
     "airdrop" : {
        "address" : "[string] Address of a standard airdrop contract"
     }
-  }
+  },
+  "hash"    : "[string] bytes32 hash"
   "token"   : {
     "symbol"   : "[string] Symbol of a standard ERC20 token",
     "address"  : "[string] Address of a standard ERC20 token"

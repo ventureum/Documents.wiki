@@ -7,6 +7,8 @@
   "object": "[string] [post:IPFS_hash | reply:IPFS_hash]"
 }
 ```
+### Retrieve Content
+
 Given an IPFS_hash, typically we should return the following object
 ```
   "content" : {
@@ -18,6 +20,19 @@ Given an IPFS_hash, typically we should return the following object
     }
   },
 ```
+
+### Retrieve token address associated with a post from Forum contract
+
+```solidity
+function getToken(bytes32 postHash) returns (address)
+```
+
+### Retrieve reward value associated with a post from Forum contract
+
+```solidity
+function rewards(bytes32 postHash) returns (uint)
+```
+
 ## Workflow (Draft)
 ```js
 

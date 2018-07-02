@@ -21,3 +21,116 @@
   "rewards" : "[float] rewards in [Token] unit"
 }
 ```
+
+## Workflow (Draft)
+```js
+
+
+async function test() {
+  var stream = require('getstream')
+
+  // server side
+  client_server = stream.connect('ju3pey94bxm5', '8qrnjxhaga9rs6hen5jch5w3tyv3t7khwuesgruy95mkutq8ptcvp7zq4fz8ft28')
+
+  // client side
+  client_client = stream.connect('ju3pey94bxm5', null, '38296')
+
+  // server side
+  user1_server = client_server.feed('user', '1')
+  //client side, get token from server api
+  user1_client = client_client.feed('user', '1', user1_server.token)
+
+  // server side
+  user2_server = client_server.feed('user', '2')
+  // client side
+  user2_client = client_client.feed('user', '2', user2_server.token)
+
+  // server side
+  comment_server = client_server.feed('comment', '0x63fb981c4406cf4c43047d484d0dea745d3a17cd')
+  // client side
+  comment_client = client_client.feed('comment', '0x63fb981c4406cf4c43047d484d0dea745d3a17cd', comment_server.token)
+
+  // clear previous data, for testing only
+  await user1_server.removeActivity({foreignId: 'post:0xe0a22d8f528048ea7dc39fd660d2ac1f1c959569'})
+  await user1_server.removeActivity({foreignId: 'post:0xe0a22d8f528048ea7dc39fd660d2ac1f1c959560'})
+  await user1_server.removeActivity({foreignId: 'reply:0xe0a22d8f528048ea7dc39fd660d2ac1f1c959569'})
+
+  // user 1 follows all boards
+  await user1_client.follow('board', 'all', { keepHistory: true })
+
+  // user 2 follows board 0x2640de046bcf7a86bcae86e3276d711948670969 and 0x2640de046bcf7a86bcae86e3276d711948670960
+  await user2_client.follow('board', '0x2640de046bcf7a86bcae86e3276d711948670969', { keepHistory: true })
+  await user2_client.follow('board', '0x2640de046bcf7a86bcae86e3276d711948670960', { keepHistory: true })
+
+  // user 2 follows all boards
+  await user2_client.follow('board', 'all', { keepHistory: true })
+
+  activity = {
+    actor: '0x2710490eccd09b395fe4deaf1db6af0821735783',  // msg.sender
+    verb: 'submit',
+    object: 'post:0xe0a22d8f528048ea7dc39fd660d2ac1f1c959569', // post:[post hash]
+    foreign_id: 'post:0xe0a22d8f528048ea7dc39fd660d2ac1f1c959569',
+    time: new Date(),
+    rewards: 0, // rewards (in ETH) can be withdrawn by poster
+
+    // copied to board 0x2640de046bcf7a86bcae86e3276d711948670969 and a special board:all
+    to:["board:all", "board:0x2640de046bcf7a86bcae86e3276d711948670969"]
+  }
+
+  activity2 = {
+    actor: '0x2710490eccd09b395fe4deaf1db6af0821735783',
+    verb: 'submit',
+    object: 'post:0xe0a22d8f528048ea7dc39fd660d2ac1f1c959560',
+    foreign_id: 'post:0xe0a22d8f528048ea7dc39fd660d2ac1f1c959560',
+    time: new Date(),
+    rewards: 100,
+    to:["board:all", "board:0x2640de046bcf7a86bcae86e3276d711948670960"]
+  }
+
+  comment = {
+    actor: '0x2710490eccd09b395fe4deaf1db6af0821735783', // msg.sender
+    verb: 'reply',
+    object: 'reply:0xe0a22d8f528048ea7dc39fd660d2ac1f1c959569', // reply:[reply hash]
+    foreign_id: 'reply:0xe0a22d8f528048ea7dc39fd660d2ac1f1c959569',
+    post: 'post:0x63fb981c4406cf4c43047d484d0dea745d3a17cd', // post:[post hash]
+    time: new Date(),
+    to:["comment:0x63fb981c4406cf4c43047d484d0dea745d3a17cd"] // copied to post's comments
+  }
+
+  // submit a post
+  // in our actual implementation, this is done on the server side
+  // we continously monitor events of our forum contract, when a new post/reply is created on chain,
+  // we add the corresponding activities to getstream
+  rv = await user1_client.addActivity(activity)
+  console.log(rv)
+
+  activity.rewards += 100
+
+  // update a post, here we need a server side mapping: activity.object -> activity object
+  // e.g. post:0xe0a22d8f528048ea7dc39fd660d2ac1f1c959560 -> activity2
+  // since we need both foreign_id and time of an activity to update
+  //
+  // This step is done on the server side. Once an "Upvote" event is found in the latest block,
+  // we user the server side mapping to update an activity's reward value
+  rv = await client_server.updateActivities([activity])
+  console.log(rv)
+
+  // submit a post
+  await user1_client.addActivity(activity2)
+
+  // get user2's feed (from all boards)
+  rv = await user2_client.get({limit:5})
+  console.log(rv)
+
+  // comments
+
+  // comment on post 0x63fb981c4406cf4c43047d484d0dea745d3a17cd
+  await user1_client.addActivity(comment)
+
+  // get comments for post 0x63fb981c4406cf4c43047d484d0dea745d3a17cd
+  rv = await comment_client.get({limit:5})
+  console.log(rv)
+}
+
+test()
+```

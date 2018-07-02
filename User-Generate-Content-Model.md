@@ -163,3 +163,5 @@ test()
 user1_server = client_server.feed('user', '1')
 return user1_server.token
 ```
+
+* Service: AWS Lambda + API Gateway

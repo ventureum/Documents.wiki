@@ -143,7 +143,7 @@ test()
 
 * input 
 
-```json
+```js
 {
   feedSlug: [string] slug of the feed
   userId: [string]
@@ -152,7 +152,7 @@ test()
 
 * output
 
-```json
+```js
 {
   token: [string] feed token
 }

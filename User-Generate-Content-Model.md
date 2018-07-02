@@ -143,17 +143,23 @@ test()
 
 * input 
 
+```json
 {
   feedSlug: [string] slug of the feed
   userId: [string]
 }
+```
 
 * output
 
+```json
 {
   token: [string] feed token
 }
-
 ```
 
+```js
+// server side
+user1_server = client_server.feed('user', '1')
+return user1_server.token
 ```

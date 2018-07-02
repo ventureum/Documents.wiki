@@ -4,24 +4,20 @@
 {
   "actor" : "[string] User Public Address",
   "verb"  : "[string] [submit | reply | upvote]"
-  "object": "[string] | post"
+  "object": "[string] [post:IPFS_hash | reply:IPFS_hash]"
+}
+```
+Given an IPFS_hash, typically we should return the following object
+```
   "content" : {
     "title" : "[string] Title of the content",
     "text"  : "[string] Text of the content",
     "image" : "[string] Url of an image (Example: https://i.imgur.com/OMheZQZ.jpg )",
-    "airdrop" : {
+    "airdrop" : {  // optional
        "address" : "[string] Address of a standard airdrop contract"
     }
   },
-  "hash"    : "[string] bytes32 hash"
-  "token"   : {
-    "symbol"   : "[string] Symbol of a standard ERC20 token",
-    "address"  : "[string] Address of a standard ERC20 token"
-  },
-  "rewards" : "[float] rewards in [Token] unit"
-}
 ```
-
 ## Workflow (Draft)
 ```js
 

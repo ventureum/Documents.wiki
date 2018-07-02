@@ -154,6 +154,13 @@ async function test() {
 test()
 ```
 
+## Ranking (Preliminary)
+
+We use post's reward value, timestamp, and number of comments to rank posts within a board.
+
+To rank posts in board:all
+Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a post to rank posts from board:all. 
+
 ## API
 
 ### Feed Authentication

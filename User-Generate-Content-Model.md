@@ -12,7 +12,7 @@ To upvote, users transfer board-specific tokens to a post as rewards. The poster
 {
   "actor" : "[string] User Public Address",
   "verb"  : "[string] [submit | reply | upvote]"
-  "object": "[string] [post:IPFS_hash | reply:IPFS_hash]"
+  "object": "[string] [post:hash | reply:hash]"
 }
 ```
 ### Retrieve Content

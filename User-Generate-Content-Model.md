@@ -134,3 +134,26 @@ async function test() {
 
 test()
 ```
+
+## API
+
+### Feed Authentication
+
+* Endpoint: /feed_token
+
+* input 
+
+{
+  feedSlug: [string] slug of the feed
+  userId: [string]
+}
+
+* output
+
+{
+  token: [string] feed token
+}
+
+```
+
+```

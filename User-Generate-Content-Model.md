@@ -1,3 +1,11 @@
+# Overview
+
+Contents are generated from **boards**, each board is an independent forum (like a subreddit), usually associated with a token (e.g. VTX Community Forum uses VTX). Users (represented by an address) are able to post/reply/upvote in a forum, and also interact with contents (e.g. airdrop, bounty). A special board called board:all aggregates and ranks all posts from all boards, which is similar to subreddit/all.
+
+Contents of a post/reply are stored on IPFS, and the corresponding IPFS generated hashes are stored on-chain.
+
+To upvote, users transfer board-specific tokens to a post as rewards. The poster can then withdraw rewards from our Forum contract.
+
 ## Based on activity model from getstream.io
 
 ```js

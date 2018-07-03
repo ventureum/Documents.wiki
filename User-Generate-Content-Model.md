@@ -190,4 +190,10 @@ user1_server = client_server.feed('user', '1')
 return user1_server.token
 ```
 
+API:  https://dh3rwe6m9a.execute-api.ca-central-1.amazonaws.com/Production/feed_token   
+[POST]  
+e.g. {
+"feedSlug": "user",
+ "userId": "234"
+} 
 * Service: AWS Lambda + API Gateway

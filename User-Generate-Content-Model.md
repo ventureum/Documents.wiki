@@ -14,7 +14,7 @@ To upvote, users transfer board-specific tokens to a post as rewards. The poster
   "verb"  : "[string] [submit | reply | upvote]"
   "object": "[string] [post:hash | reply:hash]"，
   "foreign_id": same as object,
-  "time": timestamp,
+  "time": [string] timestamp,
   "rewards": [float] reward value
 }
 ```

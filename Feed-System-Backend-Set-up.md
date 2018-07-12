@@ -38,3 +38,10 @@ export STREAM_API_SECRET=882130
 ```
 source ~/.profile
 ```
+
+4. Check Go status
+
+```
+go version
+```
+- you should see the result  `go version go1.10.3 linux/amd64`

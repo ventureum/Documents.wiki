@@ -6,6 +6,15 @@ Contents of a post/reply are stored on IPFS, and the corresponding IPFS generate
 
 To upvote, users transfer board-specific tokens to a post as rewards. The poster can then withdraw rewards from our Forum contract.
 
+## Boards
+
+- Board
+  - Board:all         (All posts from boards)
+  - Board:0x...       (Posts from a specific board)
+- Comment
+  - Comment:[postHash] (Comments on a post defined by postHash)
+- Audit
+  - Audit:[boardId]    (
 ## Based on activity model from getstream.io
 
 ```js

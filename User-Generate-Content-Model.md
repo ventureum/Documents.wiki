@@ -38,6 +38,9 @@ Author must be pre-authorized in order to post.
 
 ## Based on activity model from getstream.io
 
+## UI Design
+![](https://i.imgur.com/kPsmRoX.png)
+
 ```js
 {
   "actor" : "[string] User Public Address",

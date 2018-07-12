@@ -2,20 +2,50 @@
 
 Feed System Backend is responsible for subscribing logs to fetch feed activity info from forum events, storing activity info in dynamoDB and pushing feed activities into GetStream
 
-## Workflow
+## PreConditions 
 
-1. Get the latest version of docker with `Go` set up
+### Get the latest version of docker with `Go` set up
 
 ```
 docker pull ventureum/dev
 ```
 
-2. log in docker 
+### Start geth
+
+1. log into a new docker environment
 
 ```
 docker ps  (get container id)
 sudo docker exec -it <container_id> bash 
 ```
+
+2. Start geth (Keep it running)
+
+```
+geth --dev --dev.period 2 --rpc --rpccorsdomain="*"  --ws --wsport 8546 --wsorigins "*" --networkid 1337 --targetgaslimit 5000000 --rpcaddr="0.0.0.0" --rpcapi "eth,net,web3,debug"
+```
+
+### Deploy Forum 
+
+1. log into a new docker environment 
+
+```
+docker ps  (get container id)
+sudo docker exec -it <container_id> bash 
+```
+
+2 Build and Deploy Formum 
+
+````
+cd /root/projects/TCR-lite
+
+```
+
+
+
+## Workflow
+
+
 
 3. Edit environment variables
 
@@ -46,11 +76,12 @@ go version
 ```
 - you should see the result  `go version go1.10.3 linux/amd64`
 
-5. Start geth (Open a new docker environment and keep it running)
 
-```
-geth --dev --dev.period 2 --rpc --rpccorsdomain="*"  --ws --wsport 8546 --wsorigins "*" --networkid 1337 --targetgaslimit 5000000 --rpcaddr="0.0.0.0" --rpcapi "eth,net,web3,debug"
-```
+
+6 Deploy Formum 
+
+
+
 
 6. Start Job 
 

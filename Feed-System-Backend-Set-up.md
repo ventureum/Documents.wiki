@@ -45,3 +45,27 @@ source ~/.profile
 go version
 ```
 - you should see the result  `go version go1.10.3 linux/amd64`
+
+5. Start geth (Open a new docker environment and keep it running)
+
+```
+geth --dev --dev.period 2 --rpc --rpccorsdomain="*"  --ws --wsport 8546 --wsorigins "*" --networkid 1337 --targetgaslimit 5000000 --rpcaddr="0.0.0.0" --rpcapi "eth,net,web3,debug"
+```
+
+6. Start Job 
+
+```
+cd /root/projects/Niagara/aws/go/src/jobs/feed_event_log
+go run feed_event_log.go
+```
+
+You will see something like below
+
+```
+2018/07/12 03:04:40 Get Forum Address: 0xb3d5558995d829b6f6876f5c0046368dcaa379b6
+2018/07/12 03:04:40 Connecting to Ethereum EthClient
+2018/07/12 03:04:40 Connected to Ethereum EthClient
+2018/07/12 03:04:40 Subscribing to logs at Forum Address: 0xb3d5558995d829b6f6876f5c0046368dcaa379b6
+2018/07/12 03:04:40 Subscribed to FilterLogs
+
+```

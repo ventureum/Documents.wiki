@@ -143,7 +143,7 @@ You will see something like below
 
 ## Test Log Subscription
 
-1. switch to DOCKER THREE, and under `/root/projects/TCR-lite`, create a test JS script e.g. test.js
+1. switch to DOCKER TWO, and under `/root/projects/TCR-lite`, create a test JS script e.g. test.js
 
 ```js
 const Forum = artifacts.require('Forum')

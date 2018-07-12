@@ -16,7 +16,7 @@ To upvote, users transfer board-specific tokens to a post as rewards. The poster
 - Audit
   - audit: [boardId]    (Audits on a specific board)
 - Airdrop
-  - airdrop: [boardId] 
+  - airdrop: [boardId]  (Airdrops on a specific board)
 
 ## Audit Event
 

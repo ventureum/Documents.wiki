@@ -36,7 +36,7 @@ sudo docker exec -it <container_id> bash
 
 2. Build and Deploy Formum 
 
-````
+```
 cd /root/projects/TCR-lite
 rm -rf build/
 truffle compile

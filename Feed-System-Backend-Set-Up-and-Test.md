@@ -113,8 +113,14 @@ go version
 ```
 - you should see the result  `go version go1.10.3 linux/amd64`
 
+4. Set up DynamoDB 
 
-4. Start Job 
+```
+cd /root/projects/Niagara/aws/go/src/jobs/feed_events_table_creator
+go run feed_events_table_creator.go
+```
+
+5. Start Job 
 
 ```
 cd /root/projects/Niagara/aws/go/src/jobs/feed_event_log
@@ -177,3 +183,25 @@ truffle exec test.js
 
 3. Switch to DOCKER_THREE and you will see the logged results
 
+e.g.
+
+```
+2018/07/12 08:16:33 Get Forum Address: 0xb832fcbfe7bec66114a60aad1fd29ce23f09bdd2
+2018/07/12 08:16:33 Connecting to Ethereum EthClient
+2018/07/12 08:16:33 Connected to Ethereum EthClient
+2018/07/12 08:16:33 Connecting to GetStream Client
+2018/07/12 08:16:33 Connected to GetStream Client
+2018/07/12 08:16:33 Connecting to Dynamodb Client
+2018/07/12 08:16:33 Connected to Dynamodb Client
+2018/07/12 08:16:33 Subscribing to logs at Forum Address: 0xb832fcbfe7bec66114a60aad1fd29ce23f09bdd2
+2018/07/12 08:16:33 Subscribed to FilterLogs
+2018/07/12 08:16:59 Processing Event: {Poster:0xf7D2a4746B06566B92DFF1bc0a67adBa9aD738a7 BoardId:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000003 ParentHash:0x0000000000000000000000000000000000000000000000000000000000000000 PostHash:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000056 IpfsPath:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000002000089 Timestamp:+1531383419}
+2018/07/12 08:16:59 Added feed activity to GetStream with object: reply:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000056 by user 0xf7D2a4746B06566B92DFF1bc0a67adBa9aD738a7
+2018/07/12 08:17:00 Successfully added ItemForFeedActivity to Feed Events Table with object: reply:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000056
+2018/07/12 08:17:03 Processing Event: {Poster:0xf7D2a4746B06566B92DFF1bc0a67adBa9aD738a7 BoardId:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000003 ParentHash:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000056 PostHash:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000023 IpfsPath:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000003000122 Timestamp:+1531383423}
+2018/07/12 08:17:03 Added feed activity to GetStream with object: reply:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000023 by user 0xf7D2a4746B06566B92DFF1bc0a67adBa9aD738a7
+2018/07/12 08:17:03 Successfully added ItemForFeedActivity to Feed Events Table with object: reply:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000023
+2018/07/12 08:17:07 Processing Event: {Poster:0x0000000000000000000000000000000000000007 BoardId:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000003 PostHash:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000056 Value:+2000 Timestamp:+1531383427}
+2018/07/12 08:17:07 Successfully added rewards 2000 to ItemForFeedActivity with object: post:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000056
+2018/07/12 08:17:07 Rewards updated to 8000 for ItemForFeedActivity with object: post:0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000056
+```

@@ -34,13 +34,44 @@ docker ps  (get container id)
 sudo docker exec -it <container_id> bash 
 ```
 
-2 Build and Deploy Formum 
+2. Build and Deploy Formum 
 
 ````
 cd /root/projects/TCR-lite
-
+rm -rf build/
+truffle compile
+truffle migrate --reset
 ```
 
+3. From the deployment log, get the forum adress
+
+e.g
+
+```
+Running migration: 2_deploy_contracts.js
+  Deploying SafeMath...
+  ... 0xc7f03b24d6c4f2312c1582410c15ea263a5efc2986ce3decc54cfc5d18831323
+  SafeMath: 0xe12375d51f791f1c26fbb90a1681634172b485bc
+  Deploying VetXToken...
+  ... 0xf94cf82b137c688313dc8f4526661207148cdcf660f199add12c8681eaaeab9a
+  VetXToken: 0x69d1f86df557d3bb94dfc0645ea30578318302b5
+  Deploying DLLBytes32...
+  ... 0xefc97f92e9c357ba390226757769de327d6f80e1ddd86efbf85761395d36269b
+  DLLBytes32: 0x8ccf5bad8596090f4fc985d345bb49688f38d674
+  Linking DLLBytes32 to Registry
+  Linking DLLBytes32 to Forum
+  Deploying Registry...
+  ... 0xd8318c7c845aa38544d370687f1742d80ae74bfc39fb678bc46b7cc5052988b8
+  Registry: 0x831ecb3d03c79a26bc4430e30b10dc4242d11c39
+  Deploying Forum...
+  ... 0xbfc9126cc1a637e561d8281a75246b770d6c704a0de61c6e9e297d9880dfa142
+  Forum: 0xc10b6dd2052de7c059969634623b71c52258297a
+Saving successful migration to network...
+  ... 0xb6ba66cdc716bf8b3586d84949de03cb497bba608d8a38ab7f720082cdbfec52
+Saving artifacts...
+```
+
+-  `Forum: 0xc10b6dd2052de7c059969634623b71c52258297a` shows the address is `0xc10b6dd2052de7c059969634623b71c52258297a`
 
 
 ## Workflow

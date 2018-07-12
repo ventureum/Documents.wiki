@@ -24,9 +24,17 @@ An **Audit Event** is an audit targeting a specific event. Within an audit event
 
 Audit post has the exact same format as regular posts, including images and text.
 
+Audit post is first committed into the forum contract, then tracked by our backend server.
+
+Author must meet "minimum credit score" to post an audit.
+
 ## Airdrop Event
 
-An **Airdrop Event** includes an contract action, with which users get airdrop tokens
+An **Airdrop Event** includes an contract action, with which users get airdrop tokens.
+
+Airdrop post is first committed into the forum contract, then tracked by our backend server.
+
+Author must be pre-authorized in order to post.
 
 ## Based on activity model from getstream.io
 

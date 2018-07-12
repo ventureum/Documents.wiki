@@ -2,7 +2,7 @@
 
 Feed System Backend is responsible for subscribing logs to fetch feed activity info from forum events, storing activity info in dynamoDB and pushing feed activities into GetStream
 
-## PreConditions 
+## Work Flow
 
 ### Get the latest version of docker with `Go` set up
 
@@ -12,7 +12,7 @@ docker pull ventureum/dev
 
 ### Start geth
 
-1. log into a new docker environment
+1. log into a new docker environment (DOCKER_ONE)
 
 ```
 docker ps  (get container id)
@@ -27,7 +27,7 @@ geth --dev --dev.period 2 --rpc --rpccorsdomain="*"  --ws --wsport 8546 --wsorig
 
 ### Deploy Forum 
 
-1. log into a new docker environment 
+1. log into a new docker environment (DOCKER_TWO)
 
 ```
 docker ps  (get container id)
@@ -74,19 +74,25 @@ Saving artifacts...
 -  `Forum: 0xc10b6dd2052de7c059969634623b71c52258297a` shows the address is `0xc10b6dd2052de7c059969634623b71c52258297a`
 
 
-## Workflow
+## Start Feed Log Subscription Job
 
-
-
-3. Edit environment variables
+1. log into a new docker environment (DOCKER_THREE)
 
 ```
-cd /root
+docker ps  (get container id)
+sudo docker exec -it <container_id> bash 
+```
+
+2. Edit environment variables
+
+```
 sudo vi  ~/.profile
 ```
 - Add your environment variables values (aws, GetStream and forum address) in .profile i.e
+- `FORUM_ADDRESS` value comes from the forum address above for the deployed forum
 
 ```
+export FORUM_ADDRESS=0xc10b6dd2052de7c059969634623b71c52258297a 
 export AWS_ACCESS_KEY_ID=1223
 export AWS_SECRET_KEY=123
 export AWS_REGION=ca-central-1
@@ -100,7 +106,7 @@ export STREAM_API_SECRET=882130
 source ~/.profile
 ```
 
-4. Check Go status
+3. Check Go status
 
 ```
 go version
@@ -108,13 +114,7 @@ go version
 - you should see the result  `go version go1.10.3 linux/amd64`
 
 
-
-6 Deploy Formum 
-
-
-
-
-6. Start Job 
+4. Start Job 
 
 ```
 cd /root/projects/Niagara/aws/go/src/jobs/feed_event_log
@@ -131,3 +131,49 @@ You will see something like below
 2018/07/12 03:04:40 Subscribed to FilterLogs
 
 ```
+
+## Test Log Subscription
+
+1. switch to DOCKER THREE, and under `/root/projects/TCR-lite`, create a test JS script e.g. test.js
+
+```js
+const Forum = artifacts.require('Forum')
+const VetXToken = artifacts.require('VetXToken')
+
+const boards = [
+  '0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000001',
+  '0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000002',
+  '0x0000000000000000000000000000000000000000000000000000000000000040']
+
+const posts = [
+  '0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000004',
+  '0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000005',
+  '0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000000000022']
+
+const ipfsPaths = [
+  '0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000001000004',
+  '0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000002000099',
+  '0x0d1d4e623d10f9fba5db95830f7d3839406c6af2000000000000000003000111']
+
+module.exports = async function () {
+  async function run () {
+    let forum = await Forum.deployed()
+    let token = await VetXToken.deployed()
+    await forum.addBoard(boards[2], token.address)
+    await forum.post(boards[0], web3.toHex(0), posts[0], ipfsPaths[0])
+  }
+  await run()
+}
+
+```
+
+- This example will send a post event
+
+2. Run test script test.js 
+
+```
+truffle exec test.js
+```
+
+3. Switch to DOCKER_THREE and you will see the logged results
+

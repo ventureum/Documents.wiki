@@ -25,7 +25,7 @@ sudo docker exec -it <container_id> bash
 geth --dev --dev.period 2 --rpc --rpccorsdomain="*"  --ws --wsport 8546 --wsorigins "*" --networkid 1337 --targetgaslimit 5000000 --rpcaddr="0.0.0.0" --rpcapi "eth,net,web3,debug"
 ```
 
-Note: if you would like to use geth console to send ts,  use `geth attach ws://127.0.0.1:8546`
+Note: if you would like to use geth console to send tx,  use `geth attach ws://127.0.0.1:8546`
 
 
 ### Deploy Forum 

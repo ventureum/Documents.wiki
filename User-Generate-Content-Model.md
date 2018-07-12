@@ -22,28 +22,11 @@ To upvote, users transfer board-specific tokens to a post as rewards. The poster
 
 An **Audit Event** is an audit targeting a specific event. Within an audit event, regulators posts audits with evidence, and investors upvotes audits.
 
-### Audit Post
+Audit post has the exact same format as regular posts, including images and text.
 
-streamjs object:
+## Airdrop Event
 
-```js
-{
-  "actor" : "[string] User Public Address",
-  "verb"  : "[string] [submit]"
-  "object": "[string] [post:hash]"，
-  "foreign_id": same as object,
-  "time": [string] timestamp,
-  "rewards": [float] reward value
-}
-```
-
-IPFS content:
-
-```
-  "content" : {
-    "text"  : "[string] Markdown Content"
-  },
-```
+An **Airdrop Event** includes an contract action, with which users get airdrop tokens
 
 ## Based on activity model from getstream.io
 

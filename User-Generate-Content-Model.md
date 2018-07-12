@@ -9,12 +9,42 @@ To upvote, users transfer board-specific tokens to a post as rewards. The poster
 ## Boards
 
 - Board
-  - Board:all         (All posts from boards)
-  - Board:0x...       (Posts from a specific board)
+  - board:all         (All posts from boards)
+  - board:0x...       (Posts from a specific board)
 - Comment
-  - Comment:[postHash] (Comments on a post defined by postHash)
+  - comment: [postHash] (Comments on a post defined by postHash)
 - Audit
-  - Audit:[boardId]    (
+  - audit: [boardId]    (Audits on a specific board)
+- Airdrop
+  - airdrop: [boardId] 
+
+## Audit Event
+
+An **Audit Event** is an audit targeting a specific event. Within an audit event, regulators posts audits with evidence, and investors upvotes audits.
+
+### Audit Post
+
+streamjs object:
+
+```js
+{
+  "actor" : "[string] User Public Address",
+  "verb"  : "[string] [submit]"
+  "object": "[string] [post:hash]"，
+  "foreign_id": same as object,
+  "time": [string] timestamp,
+  "rewards": [float] reward value
+}
+```
+
+IPFS content:
+
+```
+  "content" : {
+    "text"  : "[string] Markdown Content"
+  },
+```
+
 ## Based on activity model from getstream.io
 
 ```js

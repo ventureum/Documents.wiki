@@ -168,7 +168,7 @@ module.exports = async function () {
   async function run () {
     let forum = await Forum.deployed()
     let token = await VetXToken.deployed()
-    await forum.addBoard(boards[2], token.address)
+    await forum.addBoard(boards[0], token.address)
     await forum.post(boards[0], web3.toHex(0), posts[0], ipfsPaths[0])
   }
   await run()

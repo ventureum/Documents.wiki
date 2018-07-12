@@ -45,7 +45,7 @@ truffle migrate --reset
 
 3. From the deployment log, get the forum adress
 
-e.g
+e.g.
 
 ```
 Running migration: 2_deploy_contracts.js
@@ -76,7 +76,7 @@ Saving artifacts...
 
 ## Start Feed Log Subscription Job
 
-1. log into a new docker environment (DOCKER_THREE)
+1. Log into a new docker environment (DOCKER_THREE)
 
 ```
 docker ps  (get container id)

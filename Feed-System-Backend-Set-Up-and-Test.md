@@ -2,6 +2,10 @@
 
 Feed System Backend is responsible for subscribing logs to fetch feed activity info from forum events, storing activity info in dynamoDB and pushing feed activities into GetStream
 
+## Precondition
+
+Make sure you have checked out the lastest master for TCR-lite and Niagara
+
 ## Work Flow
 
 ### Get the latest version of docker with `Go` set up
@@ -37,7 +41,7 @@ docker ps  (get container id)
 sudo docker exec -it <container_id> bash 
 ```
 
-2. Build and Deploy Formum 
+2. Build and Deploy Forum 
 
 ```
 cd /root/projects/TCR-lite

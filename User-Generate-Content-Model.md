@@ -22,6 +22,10 @@ Both rewards and reputation system are governed in a centralised manner (a.k.a b
 - Airdrop
   - airdrop: [boardId]  (Airdrops on a specific board)
 
+## Normal Post/Reply
+
+A post/reply is specific to a board defined by a boardId. The content of a post follows markdown format. Both post and reply are upvote-able.
+
 ## Audit Event
 
 An **Audit Event** is an audit targeting a specific event. Within an audit event, regulators posts audits with evidence, and investors upvotes audits.
@@ -62,6 +66,28 @@ Given an IPFS_hash, typically we should return the following object
     "text"  : "[string] Text of the content"
   },
 ```
+
+## Reward and Reputation System
+
+Our system is based on Backfeed protocol. 
+
+### Value function
+
+Value function defines the conversion mechanism between VTX tokesn and reputation. The function anchors on the USD value of VTX tokens by specifying a conversion factor \beta , which will be continuously adjusted to reflect the change of VTX token value.
+
+Formally, the value (in repuation system) of x VTX is:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=Value(x)=&space;\beta&space;x" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Value(x)=&space;\beta&space;x" title="Value(x)= \beta x" /></a>
+
+### Evaluation set
+
+For simplicity, we choose to use a binary evaluation set (up and downvotes).
+
+### Reputation flow
+
+###
+
+
 ### Retrieve token address associated with a post from Forum contract
 
 ```solidity

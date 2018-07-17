@@ -85,11 +85,21 @@ For simplicity, we choose to use a binary evaluation set (up and downvotes).
 
 ### Reputation flow
 
+#### Reputation cost for new contributions (Post/Reply/Audit)
+
+We apply a fixed-cost scheme:
+
+- Post:  10 Reputation
+- Reply: 1 Reputation
+- Audit: 100 Reputation 
+
 #### Reputation issuance for new contributions (Post/Reply/Audit)
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=max\{0,&space;0.01&space;*&space;\|X\|&space;*&space;median\{r_x&space;*&space;d_x&space;|&space;x&space;\in&space;X\}&space;\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?max\{0,&space;0.01&space;*&space;\|X\|&space;*&space;median\{r_x&space;*&space;d_x&space;|&space;x&space;\in&space;X\}&space;\}" title="max\{0, 0.01 * \|X\| * median\{r_x * d_x | x \in X\} \}" /></a>
 
 where X is a set of evaluators for this contribution, and d_x is the binary decision ({-1,1}) of an evaluator x.
+
+Payouts will occur at a fixed interval. If the current payout value is greater than the last payout value, the difference is sent to the contributor.  
 
 #### Reputation flow upon evaluation
 

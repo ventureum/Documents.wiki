@@ -252,6 +252,10 @@ e.g. {
 
 ### Upvote
 
+* Endpoint: /upvote
+
+* input 
+
 ```js
 {
    upvoter: [string],

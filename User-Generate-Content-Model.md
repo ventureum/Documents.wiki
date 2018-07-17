@@ -85,8 +85,11 @@ For simplicity, we choose to use a binary evaluation set (up and downvotes).
 
 ### Reputation flow
 
-#### Reputation issuance for new contributions
- TODO
+#### Reputation issuance for new contributions (Post/Reply/Audit)
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=max\{0,&space;0.01&space;*&space;\|X\|&space;*&space;median\{r_x&space;*&space;d_x&space;|&space;x&space;\in&space;X\}&space;\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?max\{0,&space;0.01&space;*&space;\|X\|&space;*&space;median\{r_x&space;*&space;d_x&space;|&space;x&space;\in&space;X\}&space;\}" title="max\{0, 0.01 * \|X\| * median\{r_x * d_x | x \in X\} \}" /></a>
+
+where X is a set of evaluators for this contribution, and d_x is the binary decision ({-1,1}) of an evaluator x.
 
 #### Reputation flow upon evaluation
 
@@ -103,6 +106,7 @@ First, we deduct the cost
 <a href="https://www.codecogs.com/eqnedit.php?latex=r'_{k}&space;=&space;r_k&space;-&space;Cost(s,r_k,&space;V_k)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?r'_{k}&space;=&space;r_k&space;-&space;Cost(s,r_k,&space;V_k)" title="r'_{k} = r_k - Cost(s,r_k, V_k)" /></a>
 
 Then, we update all previous evaluations (i < k) with respect to a contribution
+
 
 
 

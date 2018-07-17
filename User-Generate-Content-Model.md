@@ -85,7 +85,27 @@ For simplicity, we choose to use a binary evaluation set (up and downvotes).
 
 ### Reputation flow
 
-###
+#### Reputation issuance for new contributions
+ TODO
+
+#### Reputation flow upon evaluation
+
+- Evaluation cost
+
+We choose s = 0.01, and alpha = 1
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=Cost(s,&space;r_k,&space;V_k)&space;=&space;0.01&space;*&space;r_k&space;*&space;(1-\frac{V_k}{R})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Cost(s,&space;r_k,&space;V_k)&space;=&space;0.01&space;*&space;r_k&space;*&space;(1-\frac{V_k}{R})" title="Cost(s, r_k, V_k) = 0.01 * r_k * (1-\frac{V_k}{R})" /></a>
+
+- Evaluation Updates
+
+First, we deduct the cost
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=r'_{k}&space;=&space;r_k&space;-&space;Cost(s,r_k,&space;V_k)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?r'_{k}&space;=&space;r_k&space;-&space;Cost(s,r_k,&space;V_k)" title="r'_{k} = r_k - Cost(s,r_k, V_k)" /></a>
+
+Then, we update all previous evaluations (i < k) with respect to a contribution
+
+
+
 
 
 ### Retrieve token address associated with a post from Forum contract

@@ -303,6 +303,7 @@ e.g. {
    boardId: [string],
    parentHash: [string],
    postHash: [string],
+   tag: [string] [ POST | AUDIT ]
     content: {
       title: [string],
       text: [string],

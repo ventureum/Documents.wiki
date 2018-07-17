@@ -4,6 +4,8 @@ Contents are generated from **boards**, each board is an independent forum (like
 
 Contents of a post/reply are either (1) stored on IPFS, and the corresponding IPFS generated hashes are stored on-chain, or (2) stored on our dynamodb database. We provide both choices to our users on our frontend.
 
+Contents are written in Markdown format, and are dynamically rendered on our app.
+
 We follow [Backfeed Protocol](https://backfeed.cc/assets/docs/TechnicalSummary.pdf) for our reputation system and reward mechanism. 
 
 Both rewards and reputation system are governed in a centralised manner (a.k.a backend servers).
@@ -23,8 +25,6 @@ Both rewards and reputation system are governed in a centralised manner (a.k.a b
 ## Audit Event
 
 An **Audit Event** is an audit targeting a specific event. Within an audit event, regulators posts audits with evidence, and investors upvotes audits.
-
-Audit post has the exact same format as regular posts, including images and text.
 
 Audit post is first committed into the forum contract, then tracked by our backend server.
 
@@ -59,14 +59,9 @@ Given an IPFS_hash, typically we should return the following object
 ```
   "content" : {
     "title" : "[string] Title of the content",
-    "text"  : "[string] Text of the content",
-    "image" : "[string] Url of an image (Example: https://i.imgur.com/OMheZQZ.jpg )",
-    "airdrop" : {  // optional
-       "address" : "[string] Address of a standard airdrop contract"
-    }
+    "text"  : "[string] Text of the content"
   },
 ```
-
 ### Retrieve token address associated with a post from Forum contract
 
 ```solidity
@@ -235,3 +230,35 @@ e.g. {
  "userId": "234"
 } 
 * Service: AWS Lambda + API Gateway
+
+### Post
+
+* Endpoint: /post
+
+* input 
+
+```js
+{
+   poster: [string],
+   boardId: [string],
+   parentHash: [string],
+   postHash: [string],
+    content: {
+      title: [string],
+      text: [string],
+    }
+}
+```
+
+### Upvote
+
+```js
+{
+   upvoter: [string],
+   boardId: [string],
+   postHash: [string],
+   value: [int],
+}
+
+```
+

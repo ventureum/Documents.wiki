@@ -43,7 +43,7 @@ Airdrop post is first committed into the forum contract, then tracked by our bac
 Author must be pre-authorized in order to post.
 
 ## UI Design
-![](https://i.imgur.com/HuVYT4r.png)
+![](https://i.imgur.com/1Hmb4qN.png)
 
 ## Based on activity model from getstream.io
 

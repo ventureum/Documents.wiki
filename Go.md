@@ -52,16 +52,35 @@ Result:
 
 ## Debug (use Feed System Backend example)
 
-1. Set up [Feed System Backend](https://github.com/ventureum/Documents/wiki/Feed-System-Backend-Set-Up-and-Test)
+1. Check Environment Setting in Container 
+
+```
+cat  ~/.profile
+
+```
+
+Make sure you have the following setting 
+
+```
+export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin
+export GOPATH=/root/projects/Niagara/aws/go/
+```
+
+2. Set up [Feed System Backend](https://github.com/ventureum/Documents/wiki/Feed-System-Backend-Set-Up-and-Test)
 
    The only difference is the step 5 in [Start Feed Log Subscription Job](https://github.com/ventureum/Documents/wiki/Feed-System-Backend-Set-Up-and-Test#start-feed-log-subscription-job), do: 
 
 ```
-go get
+go get -u github.com/derekparker/delve/cmd/dlv
 go build -gcflags='-N -l'
 dlv --listen=:40000 --headless=true --api-version=2 
 ```
 2. Set Remote Debug in GOLAND
+
+go to GOLAND menu "Run | Edit Configurations…" and add a new `Go Remote` configuration, fill in the remote host IP (localhost) and port number (40000) and then run it like any other configuration.
+
+[[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/remote_debug.png]]
+
 
 
 # Debug

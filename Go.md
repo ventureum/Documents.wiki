@@ -7,7 +7,15 @@ Note: You can use your school email to get a free lisence
 
 ## Install Docker plugin in GOLAND
 
-[Docker plugin](https://www.jetbrains.com/help/idea/docker.html)
+1. Open GOLAND (menu) -> Preferences.
+2. Press Plugins.
+3. Type `Docker Integration` in search field.
+4. Choose `Docker Integration`
+5. Press Install.
+6. When plugin is installed, press Restart GOLAND.
+
+### Enable Docker Support plugin in GOLAND
+[See `To enable Docker support` Part ](https://www.jetbrains.com/help/idea/docker.html)
 
 
 

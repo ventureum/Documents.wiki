@@ -27,6 +27,7 @@ docker pull ventureum/dev
 
 [See `To run a container from an existing image` Part ](https://www.jetbrains.com/help/idea/docker.html#run-containers)
 
+[[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/docker_image.png]]
 
 
 

@@ -36,7 +36,7 @@ Using the setting below to set up container:
 --security-opt="apparmor=unconfined" --cap-add=SYS_PTRACE
 ```
 
-- Bind mounts 
+- Bind mounts ( use your own host path)
 
 [[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/bind_mount.png]]
 

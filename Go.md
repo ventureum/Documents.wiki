@@ -54,7 +54,14 @@ Result:
 
 1. Set up [Feed System Backend](https://github.com/ventureum/Documents/wiki/Feed-System-Backend-Set-Up-and-Test)
 
-   The only difference is the step 5 in [Start Feed Log Subscription Job](https://github.com/ventureum/Documents/wiki/Feed-System-Backend-Set-Up-and-Test#start-feed-log-subscription-job)
+   The only difference is the step 5 in [Start Feed Log Subscription Job](https://github.com/ventureum/Documents/wiki/Feed-System-Backend-Set-Up-and-Test#start-feed-log-subscription-job), do: 
+
+```
+go get
+go build -gcflags='-N -l'
+dlv --listen=:40000 --headless=true --api-version=2 
+```
+2. Set Remote Debug in GOLAND
 
 
 # Debug

@@ -8,4 +8,10 @@
 
 when starting docker
 
-* Set a breakpoint and then use the command "continue" to start debugging
+
+* Run
+```
+dlv debug
+```
+
+Set a breakpoint and then use the command "continue" to start debugging

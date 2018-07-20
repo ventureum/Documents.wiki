@@ -89,6 +89,8 @@ dlv --listen=:40000 --headless=true --api-version=2
 
 More details about breaking points [https://www.jetbrains.com/help/idea/using-breakpoints.html]
 
-5. Run Remote Debug 
+5. Run Remote Debug
 
-[[ ]]
+Go to GOLAND menu "Run | Run …" and choose the configuration you have set in Step 3.  Then You will see:
+ 
+[[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/debug_window.png]]

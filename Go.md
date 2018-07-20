@@ -1,7 +1,7 @@
 ## IDE 
 We use GOLAND for coding. 
 
-Download [GOLAND](Dhttps://www.jetbrains.com/go/)
+Download [GOLAND](https://www.jetbrains.com/go/)
 
 
 

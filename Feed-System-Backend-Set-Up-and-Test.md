@@ -99,6 +99,8 @@ sudo vi  ~/.profile
 - `FORUM_ADDRESS` value comes from the forum address above for the deployed forum
 
 ```
+export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin
+export GOPATH=/root/projects/Niagara/aws/go/
 export FORUM_ADDRESS=0xc10b6dd2052de7c059969634623b71c52258297a 
 export AWS_ACCESS_KEY_ID=1223
 export AWS_SECRET_KEY=123

@@ -94,3 +94,7 @@ More details about breaking points [https://www.jetbrains.com/help/idea/using-br
 Go to GOLAND menu "Run | Run …" and choose the configuration you have set in Step 3.  Then You will see:
  
 [[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/debug_window.png]]
+
+Container will show log: 
+
+[[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/backend_log.png]]

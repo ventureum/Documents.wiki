@@ -59,7 +59,7 @@ cat  ~/.profile
 
 ```
 
-Make sure you have the following setting 
+   Make sure you have the following setting 
 
 ```
 export PATH=$PATH:/usr/local/go/bin:$GOPATH/bin
@@ -67,7 +67,7 @@ export GOPATH=/root/projects/Niagara/aws/go/
 ```
 
 2. Set up [Feed System Backend](https://github.com/ventureum/Documents/wiki/Feed-System-Backend-Set-Up-and-Test)
-
+   
    The only difference is the step 5 in [Start Feed Log Subscription Job](https://github.com/ventureum/Documents/wiki/Feed-System-Backend-Set-Up-and-Test#start-feed-log-subscription-job), do: 
 
 ```
@@ -75,11 +75,17 @@ go get -u github.com/derekparker/delve/cmd/dlv
 go build -gcflags='-N -l'
 dlv --listen=:40000 --headless=true --api-version=2 
 ```
-2. Set Remote Debug in GOLAND
 
-go to GOLAND menu "Run | Edit Configurations…" and add a new `Go Remote` configuration, fill in the remote host IP (localhost) and port number (40000) and then run it like any other configuration.
+3. Set Remote Debug in GOLAND
+
+  go to GOLAND menu "Run | Edit Configurations…" and add a new `Go Remote` configuration, fill in the remote host 
+  IP (localhost) and port number (40000) 
 
 [[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/remote_debug.png]]
+
+4. Mark Breaking Point besides the codes and run Remote debug 
+
+More details about breaking points [https://www.jetbrains.com/help/idea/using-breakpoints.html]
 
 
 

@@ -83,7 +83,7 @@ dlv --listen=:40000 --headless=true --api-version=2
 
 [[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/remote_debug.png]]
 
-4. Mark Breaking Points 
+4. Mark Breaking Points (click the side bar to label breaking points (Red Points))
 
 [[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/breaking_points.png]]
 

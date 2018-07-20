@@ -83,26 +83,12 @@ dlv --listen=:40000 --headless=true --api-version=2
 
 [[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/remote_debug.png]]
 
-4. Mark Breaking Point besides the codes and run Remote debug 
+4. Mark Breaking Points 
+
+[[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/breaking_points.png]]
 
 More details about breaking points [https://www.jetbrains.com/help/idea/using-breakpoints.html]
 
+5. Run Remote Debug 
 
-
-# Debug
-
-* Add
-
-```
- --security-opt="apparmor=unconfined" --cap-add=SYS_PTRACE
-```
-
-when starting docker
-
-
-* Run
-```
-dlv debug
-```
-
-Set a breakpoint and then use the command "continue" to start debugging
+[[ ]]

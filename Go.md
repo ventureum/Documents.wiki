@@ -25,7 +25,7 @@ docker pull ventureum/dev
 
 ## Run a container from an existing image
 
-[See `To run a container from an existing image` Part ](https://www.jetbrains.com/help/idea/docker.html)
+[See `To run a container from an existing image` Part ](https://www.jetbrains.com/help/idea/docker.html#run-containers)
 
 
 

@@ -23,9 +23,29 @@ Note: You can use your school email to get a free lisence
 docker pull ventureum/dev
 ```
 
-## Run a container from an existing image
+## Create container from an existing image
 
 [See `To run a container from an existing image` Part ](https://www.jetbrains.com/help/idea/docker.html#run-containers)
+
+Using the setting below to set up container:
+
+
+- Command line options 
+
+```
+--security-opt="apparmor=unconfined" --cap-add=SYS_PTRACE
+```
+
+- Bind mounts 
+
+[[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/bind_mount.png]]
+
+- Port bindings
+
+[[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/port_binding.png]]
+
+
+Result: 
 
 [[https://s3.ca-central-1.amazonaws.com/docs.ventureum.io/docker_image.png]]
 

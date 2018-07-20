@@ -14,10 +14,18 @@ Note: You can use your school email to get a free lisence
 5. Press Install.
 6. When plugin is installed, press Restart GOLAND.
 
-### Enable Docker Support plugin in GOLAND
+## Enable Docker Support plugin in GOLAND
 [See `To enable Docker support` Part ](https://www.jetbrains.com/help/idea/docker.html)
 
+## Get the latest version of docker with `Go` set up
 
+```
+docker pull ventureum/dev
+```
+
+## Run a container from an existing image
+
+[See `To run a container from an existing image` Part ](https://www.jetbrains.com/help/idea/docker.html)
 
 
 

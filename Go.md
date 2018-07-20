@@ -1,9 +1,13 @@
 ## IDE 
 We use GOLAND for coding. 
 
-Download [GOLAND](https://www.jetbrains.com/go/)
+Download and install [GOLAND](https://www.jetbrains.com/go/) 
 
+Note: You can use your school email to get a free lisence
 
+## Install Docker plugin in GOLAND
+
+[Docker plugin](https://www.jetbrains.com/help/idea/docker.html)
 
 
 

@@ -299,15 +299,19 @@ e.g. {
 
 ```js
 {
-   poster: [string],
-   boardId: [string],
-   parentHash: [string],
-   postHash: [string],
-   tag: [string] [ POST | AUDIT ]
-    content: {
-      title: [string],
-      text: [string],
-    }
+  "actor": [String],
+  "boardId": [String],
+  "parentHash": [String],
+  "postHash": [String],
+  "postType": [String], (the first 4 bytes of the sha3 hash of the post type ["POST", "COMMENT", "AIRDROP"])
+  "content": {
+    "title": "titleSample3",
+    "text": "hello, world",
+    "subtitle": [String]
+    "image": [String]
+  },
+  "rewards": [Number],
+  "repliesLength": [Number]
 }
 ```
 

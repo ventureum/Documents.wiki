@@ -44,6 +44,7 @@ Author must be pre-authorized in order to post.
 
 ## UI Design
 ![](https://i.imgur.com/1Hmb4qN.png)
+![](https://i.imgur.com/yel1l5F.png)
 
 ## Based on activity model from getstream.io
 

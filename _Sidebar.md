@@ -9,4 +9,4 @@
 ## Modules
 
 ## Product design
-[User Generate Content Model](https://github.com/ventureum/Documents/wiki/User-Generate-Content-Model)
+* [User Generate Content Model](https://github.com/ventureum/Documents/wiki/User-Generate-Content-Model)

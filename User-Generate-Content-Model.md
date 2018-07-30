@@ -296,7 +296,7 @@ e.g. {
 
 * Endpoint: /post
 
-* input 
+* Request 
 
 ```js
 {
@@ -304,7 +304,7 @@ e.g. {
   "boardId": [String],
   "parentHash": [String],
   "postHash": [String],
-  "postType": [String], (the first 4 bytes of the sha3 hash of the post type ["POST", "COMMENT", "AIRDROP"])
+  "typeHash": [String], (the first 4 bytes of the sha3 hash of the post type ["POST", "COMMENT", "AIRDROP"])
   "content": {
     "title": "titleSample3",
     "text": "hello, world",
@@ -316,19 +316,12 @@ e.g. {
 }
 ```
 
-### Upvote
-
-* Endpoint: /upvote
-
-* input 
+* Response
 
 ```js
 {
-   upvoter: [string],
-   boardId: [string],
-   postHash: [string],
-   value: [int],
+  ok [bool]
+  message [string]
 }
-
 ```
 

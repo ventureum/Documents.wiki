@@ -307,8 +307,8 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 
 ```js
 {
-  ok [bool],
-  message [string]
+  "ok" [bool],
+  "message" [string]
 }
 ```
 
@@ -345,7 +345,32 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
       "rewards": [Number],
       "repliesLength": [Number]
   },
-  ok [bool],
-  message [string]
+  "ok" [bool],
+  "message" [string]
+}
+```
+
+### Feed Upvote
+
+* Endpoint: /feed_upvote
+
+* Request 
+
+```js
+{
+  "actor": [String],
+  "boardId": [String],
+  "postHash": [String],
+  "typeHash": [String] (the first 4 bytes of the sha3 hash of the post type ["POST", "COMMENT", "AIRDROP"]),
+  "value": [Number]  (1 or -1)
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [string]
 }
 ```

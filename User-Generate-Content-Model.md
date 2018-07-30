@@ -374,3 +374,48 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
   "message" [string]
 }
 ```
+
+
+### Refuel Reputations
+
+* Endpoint: /refuel_reputations
+
+* Request 
+
+```js
+{
+  "UserAddress": [String],
+  "Reputations": [Number],
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [string]
+}
+```
+
+### get Reputations
+
+* Endpoint: /get_reputations
+
+* Request 
+
+```js
+{
+  "UserAddress": [String],
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [string],
+  "Reputations": [Number]
+}
+```

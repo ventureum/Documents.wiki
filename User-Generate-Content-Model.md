@@ -261,7 +261,7 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 
 * Endpoint: /feed_token
 
-* input 
+* Request
 
 ```js
 {
@@ -270,7 +270,7 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 }
 ```
 
-* output
+* Reponse
 
 ```js
 {
@@ -278,23 +278,10 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 }
 ```
 
-```js
-// server side
-user1_server = client_server.feed('user', '1')
-return user1_server.token
-```
 
-API:  https://dh3rwe6m9a.execute-api.ca-central-1.amazonaws.com/Production/feed_token   
-[POST]  
-e.g. {
-"feedSlug": "user",
- "userId": "234"
-} 
-* Service: AWS Lambda + API Gateway
+### Feed Post
 
-### Post
-
-* Endpoint: /post
+* Endpoint: /feed_post
 
 * Request 
 
@@ -306,9 +293,9 @@ e.g. {
   "postHash": [String],
   "typeHash": [String], (the first 4 bytes of the sha3 hash of the post type ["POST", "COMMENT", "AIRDROP"])
   "content": {
-    "title": "titleSample3",
-    "text": "hello, world",
-    "subtitle": [String]
+    "title": [String],
+    "text": [String],
+    "subtitle": [String],
     "image": [String]
   },
   "rewards": [Number],
@@ -320,8 +307,45 @@ e.g. {
 
 ```js
 {
-  ok [bool]
+  ok [bool],
   message [string]
 }
 ```
 
+
+### Get Feed Post
+
+* Endpoint: /get_feed_post
+
+* Request 
+
+```js
+{
+  postHash: [string]
+}
+
+```
+
+* Response 
+
+```js
+{
+  "post": {
+      "actor": [String],
+      "boardId": [String],
+      "parentHash": [String],
+      "postHash": [String],
+      "type": [String], (post type ["POST", "COMMENT", "AIRDROP"])
+      "content": {
+           "title": [String],
+           "text": [String],
+           "subtitle": [String],
+           "image": [String]
+      }
+      "rewards": [Number],
+      "repliesLength": [Number]
+  },
+  ok [bool],
+  message [string]
+}
+```

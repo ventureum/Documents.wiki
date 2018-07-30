@@ -384,8 +384,8 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 
 ```js
 {
-  "UserAddress": [String],
-  "Reputations": [Number],
+  "userAddress": [String],
+  "reputations": [Number],
 }
 ```
 
@@ -398,7 +398,7 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 }
 ```
 
-### get Reputations
+### Get Reputations
 
 * Endpoint: /get_reputations
 
@@ -406,7 +406,7 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 
 ```js
 {
-  "UserAddress": [String],
+  "userAddress": [String],
 }
 ```
 
@@ -416,6 +416,6 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 {
   "ok" [bool],
   "message" [string],
-  "Reputations": [Number]
+  "reputations": [Number]
 }
 ```

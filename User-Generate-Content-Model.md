@@ -406,7 +406,7 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 
 ```js
 {
-  "userAddress": [String],
+  "userAddress": [String]
 }
 ```
 

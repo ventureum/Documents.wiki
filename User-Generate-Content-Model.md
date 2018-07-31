@@ -464,9 +464,6 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 }
 ```
 
-
-
-
 ### Refuel Reputations
 
 * Endpoint: /refuel_reputations
@@ -486,6 +483,22 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 {
   "ok" [bool],
   "message" [string]
+}
+```
+
+* Request Example
+
+```js
+{
+  "userAddress": "0x007",
+  "reputations": 1000
+}
+```
+* Request Example
+
+```js
+{
+  "ok": true
 }
 ```
 

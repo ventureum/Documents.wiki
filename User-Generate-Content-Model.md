@@ -423,7 +423,6 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
   "actor": [String],
   "boardId": [String],
   "postHash": [String],
-  "typeHash": [String] (the first 4 bytes of the sha3 hash of the post type ["POST", "COMMENT", "AIRDROP"]),
   "value": [Number]  (1 or -1)
 }
 ```
@@ -436,6 +435,36 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
   "message" [string]
 }
 ```
+
+* Request Example 
+
+```js
+{
+  "actor": "0xdavid007",
+  "boardId": "0xc6c260628ca29dfacadb60c8bb41d15dadc0dbc133680f7322b1a1008739b64f",
+  "postHash": "0x7c941ac4025eec64b104ca0518fc690da23e2443352b45fcd2c292318aaf634c",
+  "value": 1
+}
+```
+
+* Response Example without enough reputations
+
+```js
+{
+  "ok": false,
+  "message": "Not enough reputations to consume for voting"
+}
+```
+
+* Response Example without error
+
+```js
+{
+  "ok": true
+}
+```
+
+
 
 
 ### Refuel Reputations

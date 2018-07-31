@@ -299,8 +299,8 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
     "subtitle": [String],
     "image": [String]
   },
-  "rewards": [Number],
-  "repliesLength": [Number]
+  "getStreamApiKey": [String | Optional],
+  "getStreamApiSecret": [String | Optional]
 }
 ```
 
@@ -313,6 +313,25 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 }
 ```
 
+* Example
+
+```js
+{
+  "actor": "0xa9B0cF09F88B95cE9596524bD15147f8664B85bF",
+  "boardId": "0xc6c260628ca29dfacadb60c8bb41d15dadc0dbc133680f7322b1a1008739b64f",
+  "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "postHash": "0x7c941ac4025eec64b104ca0518fc690da23e2443352b45fcd2c292318aaf634c",
+  "typeHash": "2fca5a5e",
+  "content": {
+    "title": "titleSample111",
+    "text": "Introduction",
+    "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260",
+    "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ..."
+  },
+  "getStreamApiKey": "c7hwtx39gue5",
+  "getStreamApiSecret": "3xv25ttctta7eut7avex7zskm5y4k999h9ynpfhk7wq32wqxz5ywc9b239n4mhzk"
+}
+```
 
 ### Get Feed Post
 

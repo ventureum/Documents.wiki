@@ -377,6 +377,41 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 }
 ```
 
+* Response Example 
+
+(1) postHash does not exist 
+
+```js
+{
+  "post": {
+    "content": {}
+  },
+  "ok": false,
+  "message": "No Post exists for postHash: 0x007"
+}
+```
+
+(2) postHash exists 
+
+```js
+{
+  "post": {
+    "actor": "0xa9B0cF09F88B95cE9596524bD15147f8664B85bF",
+    "boardId": "0xc6c260628ca29dfacadb60c8bb41d15dadc0dbc133680f7322b1a1008739b64f",
+    "parentHash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "postHash": "0x7c941ac4025eec64b104ca0518fc690da23e2443352b45fcd2c292318aaf634c",
+    "type": "POST",
+    "content": {
+      "title": "titleSample111",
+      "text": "Introduction",
+      "subtitle": "Introduction As part of I'm he's “best practices” series. we wanted to describe our best practices for setting up! feeds for a simple photo sharing application. These feeds allow ...",
+      "image": "https://images.pexels.com/photos/991438/pexels-photo-991438.jpeg?auto=compress&cs=tinysrgb&h=750&w=1260"
+    }
+  },
+  "ok": true
+}
+```
+
 ### Feed Upvote
 
 * Endpoint: /feed_upvote

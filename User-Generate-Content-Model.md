@@ -313,7 +313,7 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 }
 ```
 
-* Example
+* Request Example
 
 ```js
 {
@@ -367,6 +367,13 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
   },
   "ok" [bool],
   "message" [string]
+}
+```
+* Request Example 
+
+```js
+{
+  "postHash": "0x007"
 }
 ```
 

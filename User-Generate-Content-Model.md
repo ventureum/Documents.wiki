@@ -523,3 +523,20 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
   "reputations": [Number]
 }
 ```
+* Request Example 
+
+```js
+{
+  "UserAddress": "0xa9B0cF09F88B95cE9596524bD15147f8664B85bF"
+}
+```
+
+
+* Response Example 
+
+```js
+{
+  "ok": true,
+  "reputations": 9997
+}
+```

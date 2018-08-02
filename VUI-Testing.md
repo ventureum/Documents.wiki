@@ -14,11 +14,21 @@ the 7 account created by step 2
 
 6,  In `VUI/src/components/Main/ProjectList/ProjectProfile/Milestone/DelegateVotes/index.jsx` line 13, change `mockRegulatorAddress` to Regulator1, Regulator2, and Regulator3  
 
-## Start VUI
+## Setup VUI:
+1, In VUI, run `npm install`
+
+2, run `cp ./react-scripts/config/* ./node_modules/react-scripts/config/`
+
+3, run `cp ./react-css-modules/dist/extendReactClass.js ./node_modules/react-css-modules/dist/`
+
+4, run `cp ./react-jsonschema-form/lib/components/widgets/AltDateWidget.js ./node_modules/react-jsonschema-form/lib/components/widgets/`
+
+5, In `Ventureum/solidity`, run `truffle migrate --reset` , then copy the contract to VUI, 
 
 
 
 ## Testing:
+
 1, choose `Owner` account, VTX Faucet 5000000 VTX
 
 2, fill in `Project Name`, `Start Time` and `End Time` then `submit`

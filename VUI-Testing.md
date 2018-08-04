@@ -3,7 +3,7 @@
 ## Setup Account:
 1,  In MetaMask create 7 account (Root, Owner, Voter, Purchaser, Regulator1, Regulator2, Regulator3)
 
-2,  run `ganache-li -e 100000000000000`
+2,  run `ganache-cli -e 100000000000000`
 
 3,  Add first address(ganache root) to MetaMask (by Import Private Key)
 

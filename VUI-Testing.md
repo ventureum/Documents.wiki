@@ -1,14 +1,14 @@
 # VUI Testing Process:
 
 ## Setup Account:
-1,  In MetaMask create 7 account (Root, Owner, Voter, Purchaser, Regulator1, Regulator2, Regulator3)
+1,  In MetaMask create 7 accounts (Root, Owner, Voter, Purchaser, Regulator1, Regulator2, Regulator3)
 
 2,  run `ganache-cli -e 100000000000000`
 
 3,  Add first address(ganache root) to MetaMask (by Import Private Key)
 
 4,  In `ventureum/solidity`, script: `truffle exec script/initTransfer.js`, change the accounts address to 
-the 7 account created by step 2
+the 7 accounts created by step 2
 
 5,  In `VUI/src/services/milestone.js` line 248, change `rootAddr` to ganache root address
 

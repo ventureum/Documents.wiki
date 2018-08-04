@@ -71,7 +71,7 @@ type2 regulator1(200), regulator2(50)
 
 18, Increase time 50 days
 
-19, choose `Owner` account, in Milesotne Info page, `finalize all bid`
+19, choose `Owner` account, in Milestone Info page, `finalize all bid`
 
 20, choose `Regulator1` account, in Milestone Info page, `withdraw reward` for both objects
 

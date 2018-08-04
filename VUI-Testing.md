@@ -7,7 +7,7 @@
 
 3,  Add first address(ganache root) to MetaMask (by Import Private Key)
 
-4,  In `ventureum/solidity`, script: `truffle exec script/initTransfer.js`, change the accounts address to 
+4,  In `ventureum/solidity`, script: `truffle exec script/initTransfer.js`, change the account addresses to 
 the 7 accounts created by step 2
 
 5,  In `VUI/src/services/milestone.js` line 248, change `rootAddr` to ganache root address

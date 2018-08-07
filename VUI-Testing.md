@@ -39,9 +39,15 @@ the 7 accounts created by step 2
 
 (If want skip step3, step4, you can await about 5 minus until the challenge end, then switch meta-mask network to reload meta-mask and click `WHITELIST`)
 
-5, click `VIEW` - `Add Milestone` , in Add Milestone page, add two objs `obj1, type1, 100`, `obj2, type2, 100` then `submit`
+5, click `VIEW` - `Add Milestone` , in Add Milestone page, add two objects then `submit`
+  - First object: name go by `Achieve 10,000 TPS on the blockchain`, type go by `Technical Development`, Ether-Lock go by`100` 
+  - Second object: name go by `List the coin on at least 2 of the top 10 cryto exchanges based on trading volume.`, type go by `Business Development`, Ether-Lock go by`100` 
 
-6, `Add Milestone` again, in Add Milestone page, add two objs `obj1, type1, 100`, `obj2, type2, 100` then `submit`
+
+6, `Add Milestone` again, in Add Milestone page, add two objects then `submit` 
+  - First object: name go by `Achieve 50,000 TPS on the blockchain`, type go by `Technical Development`, Ether-Lock go by`100` 
+  - Second object: name go by `List the coin on at least 4 of the top 10 cryto exchanges based on trading volume.`, type go by `Business Development`, Ether-Lock go by`100` 
+
 
 7, in Project page, `START TOKEN SALE`, input Token Address, Rate(1) and Total Token(1000000) you wanna to sale
 
@@ -59,8 +65,9 @@ Start Time set to `Now + 1 mins`, End time set to `Now + 3 mins`
 
 13, wait about 1 minutes, in milestone page(VIEW), click `write available votes`
 
-14, choose `Voter` account, in Milestone Info page, vote type1 regulator1(100), regulator2(50); 
-type2 regulator1(200), regulator2(50)
+14, choose `Voter` account, in Milestone Info page, 
+ - vote `Technical Development` regulator1(100), regulator2(50); 
+ - vote `Business Development` regulator1(200), regulator2(50);
 
 15, choose `Owner` account, click `start rating stage`
 

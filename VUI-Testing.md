@@ -10,9 +10,9 @@
 4,  In `ventureum/solidity`, script: `truffle exec script/initTransfer.js`, change the account addresses to 
 the 7 accounts created by step 2
 
-5,  In `VUI/src/services/milestone.js` line 248, change `rootAddr` to ganache root address
+5,  In `VUI/.env` line 1, change `REACT_APP_ROOT_ADDRESS` to ganache root address
 
-6,  In `VUI/src/components/Main/ProjectList/ProjectProfile/Milestone/DelegateVotes/index.jsx` line 13, change `mockRegulatorAddress` to Regulator1, Regulator2, and Regulator3  
+6,  In `VUI/.env` line 2, change `REACT_APP_MOCK_REGULATOR_ADDRESS` to address of Regulator1, Regulator2, and Regulator3  
 
 ## Setup VUI:
 1, In VUI, run `npm install`
@@ -24,7 +24,6 @@ the 7 accounts created by step 2
 4, run `cp ./react-jsonschema-form/lib/components/widgets/AltDateWidget.js ./node_modules/react-jsonschema-form/lib/components/widgets/`
 
 5, In `Ventureum/solidity`, run `truffle migrate --reset` , then copy the contract to VUI, 
-
 
 
 ## Testing:

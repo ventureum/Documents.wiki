@@ -126,17 +126,17 @@ go version
 ```
 - you should see the result  `go version go1.10.3 linux/amd64`
 
-4. Set up DynamoDB 
+4. Set up PostgresDB
 
 ```
-cd /root/projects/Niagara/aws/go/src/jobs/feed_events_table_creator
+cd /root/projects/Niagara/aws/go/src/jobs/v2/feed_events_table_creator
 go run feed_events_table_creator.go
 ```
 
 5. Start Job 
 
 ```
-cd /root/projects/Niagara/aws/go/src/jobs/feed_event_log
+cd /root/projects/Niagara/aws/go/src/jobs/v2/feed_event_log
 go run feed_event_log.go
 ```
 

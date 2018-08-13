@@ -107,6 +107,10 @@ export AWS_SECRET_KEY=123
 export AWS_REGION=ca-central-1
 export STREAM_API_KEY=132135
 export STREAM_API_SECRET=882130
+export DB_USER=root
+export DB_PASSWORD=root1234
+export DB_NAME=feedsysproduct
+export DB_HOST=feedsystemproduct.cmtkgtusnicp.ca-central-1.rds.amazonaws.com
 ```
 
 - After adding, run 

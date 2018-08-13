@@ -279,12 +279,44 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 }
 ```
 
+### Profile
+
+* Endpoint: /feed_post
+
+* Request
+
+```js
+{
+  actor: [string] // address of an actor,
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [string],
+  "reputations": [Number]，
+  "userType": [string] [USER, KOL, ADMIN]
+}
+```
+
 
 ### Feed Post
 
 * Endpoint: /feed_post
 
-* Request 
+* Request
+
+```js
+{
+  "ok" [bool],
+  "message" [string]
+}
+```
+
+* Response
 
 ```js
 {

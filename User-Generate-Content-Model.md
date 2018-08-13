@@ -303,7 +303,39 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 ```
 
 
+### Post Session
+
+Admin is able to attach a fixed-length session to a post by setting up starting time, ending time and session info.
+
+* Endpoint: /attach_session
+
+* Request
+
+```js
+{
+  "actor": [String],
+  "postHash": [String],
+  "startTime": [Unix Timestamp],
+  "endTIme": [Unix Timestamp],
+  "content": {
+    "title": [String],
+    "text": [String],
+    "subtitle": [String]
+  }
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [string]
+}
+```
+ 
 ### Feed Post
+
 
 * Endpoint: /feed_post
 

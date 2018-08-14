@@ -57,22 +57,22 @@ e.g.
 ```
 Running migration: 2_deploy_contracts.js
   Deploying SafeMath...
-  ... 0xc7f03b24d6c4f2312c1582410c15ea263a5efc2986ce3decc54cfc5d18831323
-  SafeMath: 0xe12375d51f791f1c26fbb90a1681634172b485bc
+  ... 0x2bd79b638a64873ac4cff17913fb46c27c44844a8ed11e07e73bf54b9fcc4744
+  SafeMath: 0xcce202d21a4cde26723793933c635c567da6be91
   Deploying VetXToken...
-  ... 0xf94cf82b137c688313dc8f4526661207148cdcf660f199add12c8681eaaeab9a
-  VetXToken: 0x69d1f86df557d3bb94dfc0645ea30578318302b5
+  ... 0xc7f1fb8d2c6d4f04926e752f854a05afbc20df4e4e08a6489ea330abbde9c331
+  VetXToken: 0xa2542491ec02782aa7710e235a7db9ec5cd70303
   Deploying DLLBytes32...
-  ... 0xefc97f92e9c357ba390226757769de327d6f80e1ddd86efbf85761395d36269b
-  DLLBytes32: 0x8ccf5bad8596090f4fc985d345bb49688f38d674
+  ... 0xc4da54f2cc5d1b5596aa9e1073d0b3c499b33df4caf19c254c8ef2ed2144417e
+  DLLBytes32: 0xc2e5114ba00c4e8b672dcbc3b95d30e70327d85c
   Linking DLLBytes32 to Registry
   Linking DLLBytes32 to Forum
   Deploying Registry...
-  ... 0xd8318c7c845aa38544d370687f1742d80ae74bfc39fb678bc46b7cc5052988b8
-  Registry: 0x831ecb3d03c79a26bc4430e30b10dc4242d11c39
+  ... 0xd92f9d1bfada4396d72dfb9fd846801c2029d223b09efebf8a0248ae9592941a
+  Registry: 0x12a4c49ada5a570ce1b2577898585abd68d6bb7e
   Deploying Forum...
-  ... 0xbfc9126cc1a637e561d8281a75246b770d6c704a0de61c6e9e297d9880dfa142
-  Forum: 0xc10b6dd2052de7c059969634623b71c52258297a
+  ... 0x040db30b05574063fc206261ed3f1d6ec7855db90277a3b17fe55aa0b82a3411
+  Forum: 0x3f860eb3a8163fcc9ad293df8bbee92842d56638
 Saving successful migration to network...
   ... 0xb6ba66cdc716bf8b3586d84949de03cb497bba608d8a38ab7f720082cdbfec52
 Saving artifacts...

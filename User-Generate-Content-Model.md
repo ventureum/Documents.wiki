@@ -297,8 +297,12 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 {
   "ok" [bool],
   "message" [string],
-  "reputations": [Number]，
-  "userType": [string] [USER, KOL, ADMIN]
+  "profile": {
+      "actor": [string],
+      "reputations": [Number]，
+      "userType": [string] [USER, KOL, ADMIN]
+  }
+
 }
 ```
 

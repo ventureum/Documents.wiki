@@ -279,9 +279,9 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 }
 ```
 
-### Profile
+### Get Profile
 
-* Endpoint: /feed_post
+* Endpoint: /get_profile
 
 * Request
 
@@ -306,6 +306,27 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 }
 ```
 
+### Profile
+
+* Endpoint: /profile
+
+* Request
+
+```js
+{
+  "actor": [string],
+  "userType": [string] [USER, KOL, ADMIN]
+}
+```
+
+* Response
+
+```js
+{
+  "ok" [bool],
+  "message" [string],
+}
+```
 
 ### Session
 

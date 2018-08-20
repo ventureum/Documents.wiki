@@ -24,6 +24,7 @@ the 7 accounts created by step 2
 4, run `cp ./react-jsonschema-form/lib/components/widgets/AltDateWidget.js ./node_modules/react-jsonschema-form/lib/components/widgets/`
 
 5, In `Ventureum/solidity`, run `truffle compile` , then `truffle migrate --reset` , then copy the contract to VUI, `cp -r ./build/contracts ../../VUI/public`
+6, run `npm start`
 
 
 ## Testing:

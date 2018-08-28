@@ -71,7 +71,7 @@ Given an IPFS_hash, typically we should return the following object
 
 ## Reward and Reputation System
 
-Our system is based on Backfeed protocol. 
+Our system is based on Backfeed protocol. Please see (https://www.overleaf.com/read/knbyyssqsnxw) for latest updates.
 
 ### Value function
 

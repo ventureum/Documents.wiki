@@ -76,14 +76,14 @@ For any changes of duration config, you can modify the initial `DurationConfig` 
 
 - `minMilestoneLength`: The minimum milestone length require. e.g.: An milestone length at least 60 days.
 
-- ratingStageMaxStartTimeFromEnd: The rating stage max start time from milestone end. e.g.: Start rating stage must before milestone end time - 30 days.
+- `ratingStageMaxStartTimeFromEnd`: The rating stage max start time from milestone end. e.g.: Start rating stage must before milestone end time - 30 days.
 
-- ratingStageMinStartTimeFromBegin: The rating stage min start time from milestone begin: e.g.: Start rating stage must after milestone begin time + 7 days.
+- `ratingStageMinStartTimeFromBegin`: The rating stage min start time from milestone begin: e.g.: Start rating stage must after milestone begin time + 7 days.
 
-- refundStageMinStartTimeFromEnd: The refund stage minimum start time from milestone end. e.g.: Start refund stage must after milestone end time - 7 days.
+- `refundStageMinStartTimeFromEnd`: The refund stage minimum start time from milestone end. e.g.: Start refund stage must after milestone end time - 7 days.
 
-- applyStageLength: Apply stage length, which means after project register, if no one challenge the project in apply stage length, then this project will be whitelisted.
+- `applyStageLength`: Apply stage length, which means after project register, if no one challenge the project in apply stage length, then this project will be whitelisted.
 
-- commitStageLength: The length of the commit stage.
+- `commitStageLength`: The length of the commit stage.
 
-- revealStageLength: The length of the reveal stage.
+- `revealStageLength`: The length of the reveal stage.

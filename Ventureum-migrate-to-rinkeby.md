@@ -51,3 +51,39 @@ truffle migrate --reset --network rinkeby > output&
 ```
 
 When migrate finished, you can check migrate information on `output` or `build/contracts`
+
+
+# Constants 
+
+For all duration config constants, store in `config/durationConfig`. 
+
+For any changes of duration config, you can modify the initial `DurationConfig` or `test version`:
+
+```
+  let DurationConfig = {
+    refundDuration: duration.days(30),
+    minMilestoneLength: duration.days(60),
+    ratingStageMaxStartTimeFromEnd: duration.days(30),
+    ratingStageMinStartTimeFromBegin: duration.days(7),
+    refundStageMinStartTimeFromEnd: duration.days(7),
+    applyStageLength: duration.days(7),
+    commitStageLength: duration.days(1),
+    revealStageLength: duration.days(1)
+  }
+``` 
+
+- refundDuration: The ETHER locked time after investor refund project token. e.g.: An investor refund 30 ethers in refund stage, after 30 days, he can withdraw those 30 ethers.
+
+- minMilestoneLength: The minimum milestone length require. e.g.: An milestone length at least 60 days.
+
+- ratingStageMaxStartTimeFromEnd: The rating stage max start time from milestone end. e.g.: Start rating stage must before milestone end time - 30 days.
+
+- ratingStageMinStartTimeFromBegin: The rating stage min start time from milestone begin: e.g.: Start rating stage must after milestone begin time + 7 days.
+
+- refundStageMinStartTimeFromEnd: The refund stage minimum start time from milestone end. e.g.: Start refund stage must after milestone end time - 7 days.
+
+- applyStageLength: Apply stage length, which means after project register, if no one challenge the project in apply stage length, then this project will be whitelisted.
+
+- commitStageLength: The length of the commit stage.
+
+- revealStageLength: The length of the reveal stage.

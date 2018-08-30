@@ -72,9 +72,9 @@ For any changes of duration config, you can modify the initial `DurationConfig` 
   }
 ``` 
 
-- refundDuration: The ETHER locked time after investor refund project token. e.g.: An investor refund 30 ethers in refund stage, after 30 days, he can withdraw those 30 ethers.
+- `refundDuration`: The ETHER locked time after investor refund project token. e.g.: An investor refund 30 ethers in refund stage, after 30 days, he can withdraw those 30 ethers.
 
-- minMilestoneLength: The minimum milestone length require. e.g.: An milestone length at least 60 days.
+- `minMilestoneLength`: The minimum milestone length require. e.g.: An milestone length at least 60 days.
 
 - ratingStageMaxStartTimeFromEnd: The rating stage max start time from milestone end. e.g.: Start rating stage must before milestone end time - 30 days.
 

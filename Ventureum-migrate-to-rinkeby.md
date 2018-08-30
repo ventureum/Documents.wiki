@@ -87,3 +87,13 @@ For any changes of duration config, you can modify the initial `DurationConfig` 
 - `commitStageLength`: The length of the commit stage.
 
 - `revealStageLength`: The length of the reveal stage.
+
+# Demo function (backdoor script)
+
+Demo function (backdoor script) store in `script/demo`
+
+To use it create project in any stage, you can simply `exec` script with project name:
+(e.g.: create a project `demoProject1` which is whitelisted)
+```
+truffle exec script/demo/whitelistProject.js demoProject1
+```

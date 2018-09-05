@@ -281,7 +281,7 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 
 ### Get Profile
 
-* Endpoint: /get_profile
+* Endpoint: /get-profile
 
 * Request
 
@@ -296,13 +296,12 @@ Tokens's value fluctuate, thus, it is not suitable to simply use rewards of a po
 ```js
 {
   "ok" [bool],
-  "message" [string],
+  "message" [ErrorInfo],
   "profile": {
       "actor": [string],
-      "reputations": [Number]，
-      "userType": [string] [USER, KOL, ADMIN]
+      "actorType ": [string] [USER, KOL, ADMIN],
+      "rewardsInfo": [Number]，
   }
-
 }
 ```
 
@@ -622,7 +621,7 @@ Get session info of a post
 
 ### Get Reputations
 
-* Endpoint: /get_reputations
+* Endpoint: /get-reputations
 
 * Request 
 

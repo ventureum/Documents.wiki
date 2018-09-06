@@ -1,3 +1,19 @@
+### Prerequisites 
+
+Two accounts: 
+
+```
+0xa9b0cf09f88b95ce9596524bd15147f8664b85bf
+0xd3ced3b16c8977ed0e345d162d982b899e978588
+```
+
+private keys:
+
+```
+C474B68DA84610D7B67098639910C3F9A588E676AB8901CE4EB1A48C445FF754
+8C5ADC1C5B2B2C5CE19E3E283B6F6D8EAE8F28783E952CE37DB6EB9ECA53F265
+```
+
 0. Apply a new project, named "test"
 
 1. Whitelist project "test"
@@ -31,3 +47,42 @@ VetX token can be found at: 0x9896c69eaef374e7b2307420659adbe03b916b28
 7. Return to the project list and confirm tokensale has started
 
 ![](https://i.imgur.com/bZDU2R1.png)
+
+8. Buy tokens
+
+![](https://i.imgur.com/PeQ72UZ.png)
+
+9. Confirm values in “total tokens sold” and "total eth sold"
+
+![](https://i.imgur.com/RBJdo59.png)
+
+10. Stop tokensale
+
+![](https://i.imgur.com/jhC4R3d.png)
+
+11. Confirm the tokensale has stopped
+
+![](https://i.imgur.com/VOmgoSx.png)
+
+12. Active the first milestone
+
+![](https://i.imgur.com/t6uJoSO.png)
+![](https://i.imgur.com/rNXLj4C.png)
+
+13. Confirm the first milestone is in progress
+
+![](https://i.imgur.com/Sahzf34.png)
+![](https://i.imgur.com/Hab4xOq.png)
+
+14. Start delegate voting
+
+![](https://i.imgur.com/M3nmbvx.png)
+![](https://i.imgur.com/JFZhRuw.png)
+
+15. Confirm delegate voting has started
+
+![](https://i.imgur.com/MRYAUKH.png)
+
+16. Get votes
+
+![](https://i.imgur.com/S5Q50o8.png)

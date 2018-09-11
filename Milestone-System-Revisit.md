@@ -1,0 +1,78 @@
+This script trys to make the Milestone system complete with minimum addons.
+
+
+
+
+
+
+### Principles:
+- User action must be SIMPLE despite the complexity of the system.
+- User profile must be intuitive.
+
+
+### User profile parameter：
+1. (F) Fuel: defines how 
+2. (L) Level or Milestone or Reputation 
+3. (M) Miles points
+4. (A) recent activitivity
+
+A user will see this 4 parameters in their profiles.
+
+### Block
+A blolck is a fixed period of time, e.g. One week or one day
+
+Block is the time cycle of calculated limits of all user action. Say,
+- A user have fuel limit to spend in one block, depending on his profile.
+- A user can exchange Mile points once in a block.
+
+### User Growth Model
+`
+### other concepts:
+- KOL
+
+### Fuel Cost Model
+There are 2 types of cost:
+- Base cost
+- Leverage cost
+
+Every action has a base cost of fuel.
+- Post/reply cost 5.
+- Vote cost 1.
+
+
+
+
+Delegated Fuel is a base 
+
+### Fuel Delegation Model
+A user can choose to delegate 
+
+
+###  User Level/Reputation Model:
+
+
+### Telegram Group Management:
+
+
+### Tag system & Telegram Group:
+_Why tags? Information from telegram is already messy. To enable better reading experience, a tag system is needed. _ 
+
+- `Telegram` itself is a tag, representing the source of the post.
+- Each telegram group its tags. It can be set and changed via Bot.
+- There is a limit for how many tags a group can have.Depending the level of 
+
+
+
+
+
+
+### KOL & Telegram Group Admin:
+
+
+### Badge System:
+
+
+
+### Bot 1-1 Interactions:
+- check profile.
+- check groups.

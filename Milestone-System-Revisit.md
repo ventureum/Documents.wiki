@@ -45,7 +45,8 @@ Regardless of exchange of Mile points, the level is the discete log function of 
 - The max amount of fuel one user can delegate equals his recent activity A.
 - If a user have fuel delegated from other user, every action he makes will automatically inflate. For example, user B has 200 fuels himself, and 200 fuel delegated from other users in a certain block. He publishes a post using 10 fuels. Since he has delegated fuels, the actually fuel cost will inflate 100%. Therefore equivalently the post will be treated as it costs 20 fuels.
 - A user can change his fuel delegation at any time but only be effective from the next block.
-- The amount of fuel delegated will deflate according to the level gap between two users. For example, 50 fuel delegated from a level 2 user to a level 10 
+- The amount of fuel delegated will deflate according to the level gap between two users. For example, 50 fuel delegated from a level 2 user to a level 10 will become 10 fuel after accepted by level 10 user.
+- Delegation of MP 
 
 ### Tag system & Milestone Registered Telegram Group:
 

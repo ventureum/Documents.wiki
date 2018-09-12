@@ -37,7 +37,7 @@ Regardless of exchange of Mile points, the level is the discete log function of 
 - There are 2 types of cost: Base cost and Leverage cost.
 - Every action has a base cost of fuel. Base cost of Post/reply is `5` and base cost of Vote is `1`.
 - With the basic cost only, it is difficult to get high miles points gain even if the post is popular.
-- A leverage cost can be add to the post or reply, which increases the milestone gain proportionally. In telegram user default leverage cost can be set via Bot interaction.
+- A leverage cost can be add to the post or reply, which increases the milestone gain proportionally. In telegram user default leverage cost can be set via Bot interaction. In app, every post have an option to set the fuel cost.
 
 #### Fuel & Mile-Point Delegation
 - A user can choose to delegate his fuel to one or more KOLs. 

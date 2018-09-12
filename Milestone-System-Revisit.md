@@ -24,7 +24,12 @@ Block is the time cycle of calculated limits of all user action. Say,
 ### other concepts:
 - KOL
 
-### Fuel Cost Model
+### Fuel Model
+
+#### Fuel limit
+The fuel limit of a user is the log function of the user's level. 
+* 
+#### Base cost
 There are 2 types of cost:
 - Base cost
 - Leverage cost
@@ -33,22 +38,21 @@ Every action has a base cost of fuel.
 - Post/reply cost 5.
 - Vote cost 1.
 
-One user can delegate fur
+With the basic cost only, it is difficult to get high miles points gain even if the post is popular.
 
+#### Leverage cost
+- A leverage cost can be add to the post or reply, which increases the milestone gain proportionally. 
 
-
-
-Delegated Fuel is a base 
-
-#### Fuel Delegation:
+#### Fuel Delegation
 A user can choose to delegate his fuel to another user. 
 The max amount of fuel one user can delegate equals his recent activity A.
 
-The
+If a user have fuel delegated from other user, every action he makes will automatically inflate. For example,
+User B has 200 fuels himself, and 200 fuel delegated from other users in a certain block. He publishes a post using 10 fuels. Since he has delegated fuels, the actually fuel cost will inflate 100%. Therefore equivalently the post will be treated as it costs 20 fuels.
 
 
 ###  User Level/Reputation Model:
-Regardless of exchange of Mile points, the 
+Regardless of exchange of Mile points, the level is the discete log function of the accumulated miles points.
 
 
 ### Telegram Group Management:

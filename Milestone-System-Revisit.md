@@ -1,22 +1,16 @@
 This script trys to make the Milestone system complete with minimum addons.
 
-
-
-
-
-
 ### Principles:
 - User action must be SIMPLE despite the complexity of the system.
 - User profile must be intuitive.
-
 
 ### User profile parameter：
 1. (F) Fuel: defines how 
 2. (L) Level or Milestone or Reputation 
 3. (M) Miles points
-4. (A) recent activitivity
+4. (A) recent activitivity (the average fuel cost in the past `4` blocks )
 
-A user will see this 4 parameters in their profiles.
+A user will see this `4` parameters in their profiles.
 
 ### Block
 A blolck is a fixed period of time, e.g. One week or one day
@@ -39,13 +33,18 @@ Every action has a base cost of fuel.
 - Post/reply cost 5.
 - Vote cost 1.
 
+One user can delegate fur
+
 
 
 
 Delegated Fuel is a base 
 
-### Fuel Delegation Model
-A user can choose to delegate 
+#### Fuel Delegation:
+A user can choose to delegate his fuel to another user. 
+The max amount of fuel one user can delegate equals his recent activity A.
+
+The
 
 
 ###  User Level/Reputation Model:

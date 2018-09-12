@@ -49,13 +49,14 @@ A user can choose to delegate
 
 
 ###  User Level/Reputation Model:
+Regardless of exchange of Mile points, the 
 
 
 ### Telegram Group Management:
 
 
 ### Tag system & Telegram Group:
-_Why tags? Information from telegram is already messy. To enable better reading experience, a tag system is needed. _ 
+_Why tags? Information from telegram is already really messy. To enable better reading experience, a tag system is needed. _ 
 
 - `Telegram` itself is a tag, representing the source of the post.
 - Each telegram group its tags. It can be set and changed via Bot.

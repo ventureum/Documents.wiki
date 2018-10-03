@@ -20,4 +20,5 @@
      - Refuel when fuel is insufficient for an operation (Automatic)
 
 * Forum
-   - 
+   - View Posts/Replies
+   - Rank Posts/Replies by timestamp, rewards

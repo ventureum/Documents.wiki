@@ -20,5 +20,11 @@
      - Refuel when fuel is insufficient for an operation (Automatic)
 
 * Forum
-   - View Posts/Replies
-   - Rank Posts/Replies by timestamp, rewards
+   - View posts/replies
+   - Rank posts/replies by timestamp, rewards
+   - Vote for posts/replies
+
+* TCR (Optional)
+   - View project list
+   - View project milestones
+   - Proxy voting

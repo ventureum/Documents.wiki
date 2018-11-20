@@ -4,6 +4,7 @@ To be done...
 ## How to set up an Authorizer
 There is already one Authorizer Lambda set up in **Feed System Aws Gateway**.
 If you would like to set up a new one:
+
 To be done...
 
 ## Things need to be verified by methods once requests passed Authorizer

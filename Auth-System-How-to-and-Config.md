@@ -33,7 +33,7 @@ const url = 'https://telegram.me/Milestone_Auth_bot?start=' + requestKey
 ```js
 const jwt = require('jsonwebtoken')
 const JWTRS256_PUBLIC = `-----BEGIN PUBLIC KEY-----\n${PUBLIC_KEY}\n-----END PUBLIC KEY-----`
-const tokenData = jwt.verify(token, JWTRS256_PUBLIC, { algorithms: ['RS256'] })
+const verifiedToken = jwt.verify(token, JWTRS256_PUBLIC, { algorithms: ['RS256'] })
 const { actor, username, telegramId } = verifiedToken.data
 ```
 #### Other languege

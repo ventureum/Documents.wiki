@@ -16,7 +16,7 @@ const url = 'https://telegram.me/Milestone_Auth_bot?start=' + requestKey
 {
   "statusCode":200,
   "ok":true,
-  "accessToken": "AccessToken"
+  "accessToken": `${AccessToken}` // String
 }
 ```
 #### Note: 

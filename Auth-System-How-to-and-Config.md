@@ -84,11 +84,14 @@ feedSysAPI.post(
   })
 ```
 ##  <a name="Things-need-to-be-verified-by-methods-once-requests-passed-the-Authorizer">Things need to be verified by methods once requests passed the Authorizer</a>
-As mentioned in the Authentication System design document, a second step check must be performed to prevent JS injection attack.
+As mentioned in the Authentication System design document, after the request passed the primary check performed by the authorizer lambda function, a secondary check must be performed to prevent JS injection attack.
 * When the lambda function received the event from API gateway, the request body of the original HTTP POST request will be placed in '_event.body_', '_event.principalId_' tells you who is really making API call.
+*** 
+Secondary Check
 * if _event.principalId_ == 'superUser', then proceed with method execution.
 * else if _event.principalID_ == event.body.actor, then proceed with method execution.
 * else reject with errorMessage of "Read access forbidden"
+***
 * The existence of 'superUser' is to allow back-end bots and developers to make changes/queries on behalf of intended users.
 #### The following methods needs to perform the secondary check after userAuthorizer:
 

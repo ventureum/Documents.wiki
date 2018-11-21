@@ -155,7 +155,6 @@ As mentioned in the Authentication System design document, a second step check m
 - Get Batch Finalized Validators
 
 ##  <a name="API-Gateway-Configuration">API Gateway Configuration </a>
-## API Gateway Configuration 
 There are three changes need to be done for the Authentication System to work on existing APIs.
 * Navigate to API Gateway console, and click on the API that you want to use the Authentication System. In this example, we click on **"_Feed System Aws Gateway_"**, and then **_"Resources"_**
 * Choose the target method; click **"Method Request"** and make the circled changes.

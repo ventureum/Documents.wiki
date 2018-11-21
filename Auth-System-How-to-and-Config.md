@@ -8,7 +8,7 @@ requestKey = nanoid(24)
 const url = 'https://telegram.me/Milestone_Auth_bot?start=' + requestKey
 ```
 * Use `https://telegram.me/Milestone_Auth_bot?start=${requestKey}` to initiate a chat with the Telegram Authentication bot (@Milestone_Auth_bot).
-* Press start. Shortly later you should see a message noticing you to go back to Milestone. Your Access Token is ready to be fetched.
+* Press start. Shortly later you should see a message noticing you go back to Milestone. Your Access Token is ready to be fetched.
 #### Fetch your token
 * Send a HTTP GET request to `https://8r20kpyoif.execute-api.us-west-1.amazonaws.com/alpha/get-access-token?key=${requestKey}`
 * You should get something like this:
@@ -20,7 +20,7 @@ const url = 'https://telegram.me/Milestone_Auth_bot?start=' + requestKey
 }
 ```
 #### Note: 
-- The Access Token is only available for 60 seconds. After that the Token will be deleted, and you would have to generate a new one.
+- The Access Token is only available for 60 seconds. After that, the Token will be deleted, and you would have to generate a new one.
 - The Access Token is valid for 24 hours.
 
 ## How to get data from an Access Token
@@ -41,10 +41,10 @@ It should be a similar process.
 * Please specify the algorithms in the decode/verify options (like above), there is a security vulnerability in the code if it is not specified.
 * Read more: https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/
 
-## How to send a HTTP request with Access Token
+## How to send an HTTP request with Access Token
 * Use Axios: https://github.com/axios/axios
 * `npm install --save axios`
-* You can create a `axios` instance, and put the headers setting in the `config`. Use the instance for all the subsequent calls. That way you won't have to specify the headers everytime you send a HTTP request that needs the Access Token.
+* You can create an `axios` instance, and put the headers setting in the `config`. Use the instance for all the subsequent calls. That way you won't have to specify the headers everytime you send an HTTP request that needs the Access Token.
 * For example, getting the details of a post from alpha:
 ```js
 const feedSysAPI = axios.create({
@@ -64,8 +64,8 @@ feedSysAPI.post(
   })
 ```
 
-## Things need to be verified by methods once requests passed Authorizer
-To be done.
+## Things need to be verified by methods once requests passed the Authorizer
+As mentioned in the Authentication System design document, a second step check must be performed 
 
 
 ## API Gateway Configuration 

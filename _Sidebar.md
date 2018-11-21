@@ -10,3 +10,4 @@
 
 ## Product design
 * [User Generate Content Model](https://github.com/ventureum/Documents/wiki/User-Generate-Content-Model)
+* [Authentication System How-to and Config](https://github.com/ventureum/Documents/wiki/Auth-System-How-to-and-Config)

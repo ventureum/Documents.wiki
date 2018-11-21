@@ -1,5 +1,6 @@
 ## Roadmaps
 * [Nvidia Driver Installation](https://github.com/ventureum/Documents/wiki/Install-Nvidia-Driver-on-Ubuntu-16.04)
+* [Authentication System How-to and Config](https://github.com/ventureum/Documents/wiki/Auth-System-How-to-and-Config)
 
 ## Environment Setup
 * [Docker](https://github.com/ventureum/Documents/wiki/Docker)
@@ -10,4 +11,3 @@
 
 ## Product design
 * [User Generate Content Model](https://github.com/ventureum/Documents/wiki/User-Generate-Content-Model)
-* [Authentication System How-to and Config](https://github.com/ventureum/Documents/wiki/Auth-System-How-to-and-Config)

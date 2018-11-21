@@ -9,6 +9,7 @@ const url = 'https://telegram.me/Milestone_Auth_bot?start=' + requestKey
 ```
 * Use `https://telegram.me/Milestone_Auth_bot?start=${requestKey}` to initiate a chat with the Telegram Authentication bot (@Milestone_Auth_bot).
 * Press start. Shortly later you should see a message noticing you go back to Milestone. Your Access Token is ready to be fetched.
+* Alternatively, or in the future, you can type `/start ${requestKey}` to @Milestone_Auth_bot to generate a new token. Just make sure you keep the requestKey until you've gotten your Access Token.
 #### Fetch your token
 * Send a HTTP GET request to `https://8r20kpyoif.execute-api.us-west-1.amazonaws.com/alpha/get-access-token?key=${requestKey}`
 * You should get something like this:

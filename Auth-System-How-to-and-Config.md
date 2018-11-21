@@ -111,7 +111,7 @@ As mentioned in the Authentication System design document, a second step check m
 - Get Proxy Voting Info
 - Get Batch Proxy Voting Info
 
-#### The following methods do **not** need to perform the secondary check, but cannot be called by users.(No changes needed to methods)
+#### The following methods do **not** need to perform the secondary check, but cannot be called by users. (No changes are needed to methods)
 - Dev Refuel
 - Set Token Pool
 - Set Actor Private Key
@@ -137,7 +137,7 @@ As mentioned in the Authentication System design document, a second step check m
 - Delete Proxy
 - Finalize Validators
 
-#### The following methods do **not** need to perform the secondary check and can be called by users.(No changes needed to methods)
+#### The following methods do **not** need to perform the secondary check and can be called by users. (No changes are needed to methods)
 - Get Redeem Block Info
 - Get Proxy List
 - Get Project

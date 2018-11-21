@@ -41,14 +41,32 @@ It should be a similar process.
 * Please specify the algorithms in the decode/verify options (like above), there is a security vulnerability in the code if it is not specified.
 * Read more: https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/
 
-## How to set up an Authorizer
-There is already one Authorizer Lambda set up in **Feed System Aws Gateway**.
-If you would like to set up a new one:
-
-To be done...
+## How to send a HTTP request with Access Token
+* Use Axios: https://github.com/axios/axios
+* `npm install --save axios`
+* You can create a `axios` instance, and put the headers setting in the `config`. Use the instance for all the subsequent calls. That way you won't have to specify the headers everytime you send a HTTP request that needs the Access Token.
+* For example, getting the details of a post from alpha:
+```js
+const feedSysAPI = axios.create({
+  baseURL: 'https://7g1vjuevub.execute-api.ca-central-1.amazonaws.com/alpha',
+  headers: {
+    'Authorization': 'YOUR_ACCESS_TOKEN', // not decoded
+    'Content-Type': 'application/json'
+  }
+})
+feedSysAPI.post(
+  `/get-feed-post`,
+  {
+    'postHash': postHash, 
+    'requestor': requester, // actor's UUID
+    'getStreamApiKey': STREAM_API_KEY, // optional
+    'getStreamApiSecret': STREAM_API_SECRET // optional
+  })
+```
 
 ## Things need to be verified by methods once requests passed Authorizer
-To be done...
+To be done.
+
 
 ## API Gateway Configuration 
 There are three changes need to be done for the Authentication System to work on existing APIs.

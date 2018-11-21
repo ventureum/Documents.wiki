@@ -91,6 +91,8 @@ As mentioned in the Authentication System design document, a second step check m
 * else reject with errorMessage of "Read access forbidden"
 * The existence of 'superUser' is to allow back-end bots and developers to make changes/queries on behalf of intended users.
 #### The following methods needs to perform the secondary check after userAuthorizer:
+
+(Last updated on November 21, 2018)
 - Feed Authentication
 - Profile
 - Get Actor UUID From Public Key
@@ -112,6 +114,7 @@ As mentioned in the Authentication System design document, a second step check m
 - Get Batch Proxy Voting Info
 
 #### The following methods do **not** need to perform the secondary check, but cannot be called by users. (No changes are needed to methods)
+(Last updated on November 21, 2018)
 - Dev Refuel
 - Set Token Pool
 - Set Actor Private Key
@@ -138,6 +141,7 @@ As mentioned in the Authentication System design document, a second step check m
 - Finalize Validators
 
 #### The following methods do **not** need to perform the secondary check and can be called by users. (No changes are needed to methods)
+(Last updated on November 21, 2018)
 - Get Redeem Block Info
 - Get Proxy List
 - Get Project

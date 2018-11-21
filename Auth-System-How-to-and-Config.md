@@ -93,7 +93,7 @@ Secondary Check
 * else reject with errorMessage of "Read access forbidden"
 ***
 * The existence of 'superUser' is to allow back-end bots and developers to make changes/queries on behalf of intended users.
-#### The following methods needs to perform the secondary check after userAuthorizer:
+#### The following methods needs to perform the secondary check after primary check:
 
 (Last updated on November 21, 2018)
 - Feed Authentication

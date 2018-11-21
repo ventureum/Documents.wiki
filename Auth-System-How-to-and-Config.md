@@ -1,4 +1,11 @@
-## How to obtain an Access Token
+# Auth System How-to and Config
+- [How to obtain an Access Token](#How-to-obtain-an-Access-Token)
+- [How to get data from an Access Token](#How-to-get-data-from-an-Access-Token)
+- [How to send an HTTP request with Access Token](#How-to-send-an-HTTP-request-with-Access-Token)
+- [Things need to be verified by methods once requests passed the Authorizer](#Things-need-to-be-verified-by-methods-once-requests-passed-the-Authorizer)
+- [API Gateway Configuration ](#API-Gateway-Configuration)
+
+##  <a name="How-to-obtain-an-Access-Token">How to obtain an Access Token</a>
 #### First, generate an Access Token
 * Generate a 24-character long URI as your Request Key, in Js you can use:
 ```js
@@ -24,7 +31,7 @@ const url = 'https://telegram.me/Milestone_Auth_bot?start=' + requestKey
 - The Access Token is only available for 60 seconds. After that, the Token will be deleted, and you would have to generate a new one.
 - The Access Token is valid for 24 hours.
 
-## How to get data from an Access Token
+##  <a name="How-to-get-data-from-an-Access-Token"> How to get data from an Access Token</a>
 * There are a lot of libraries that can decode a JWT for different language. You can choose one from  https://jwt.io/
 * The public key we are using:
 `MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhNWB6luNPIwci4XMZWyoXagwytZbM+uObkRc3wf3EI9IkBUFsLzfd1vMDut7goG2ll43uqM0L+d7U34rOalK8YK0yRxwLqTj5ksAfZJW7CqjUNUuOKFCKyC/D9vhUo6HSKwnAXPYRDY4fbp6UwteuwTJiQgE8FE+0EjD5lrkJHMK4veciKbiahyCsiWsgjPu0vqBaqv7SMZMtlftwVF/5qPOUckAALJ2mhtHahkx+EEoBtwRv2i20HbB6nye55I1VYcOBBY7Ztc1yO1dAvLAEEjr0GWY7QsizEJh3eoQ5lu0wUQQJzkX0quuqTpN9QCqCRV3piD/97gEUkVvWSUI0wIDAQAB` 
@@ -54,7 +61,7 @@ It should be a similar process.
 * Please specify the algorithms in the decode/verify options (like above), there is a security vulnerability in the code if it is not specified.
 * Read more: https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/
 
-## How to send an HTTP request with Access Token
+##  <a name="How-to-send-an-HTTP-request-with-Access-Token">How to send an HTTP request with Access Token</a>
 * Use Axios: https://github.com/axios/axios
 * `npm install --save axios`
 * You can create an `axios` instance, and put the headers setting in the `config`. Use the instance for all the subsequent calls. That way you won't have to specify the headers everytime you send an HTTP request that needs the Access Token.
@@ -76,8 +83,7 @@ feedSysAPI.post(
     'getStreamApiSecret': STREAM_API_SECRET // optional
   })
 ```
-
-## Things need to be verified by methods once requests passed the Authorizer
+##  <a name="Things-need-to-be-verified-by-methods-once-requests-passed-the-Authorizer">Things need to be verified by methods once requests passed the Authorizer</a>
 As mentioned in the Authentication System design document, a second step check must be performed to prevent JS injection attack.
 * When the lambda function received the event from API gateway, the request body of the original HTTP POST request will be placed in '_event.body_', '_event.principalId_' tells you who is really making API call.
 * if _event.principalId_ == 'superUser', then proceed with method execution.
@@ -85,6 +91,7 @@ As mentioned in the Authentication System design document, a second step check m
 * else reject with errorMessage of "Read access forbidden"
 * The existence of 'superUser' is to allow back-end bots and developers to make changes/queries on behalf of intended users.**
 
+##  <a name="API-Gateway-Configuration">API Gateway Configuration </a>
 ## API Gateway Configuration 
 There are three changes need to be done for the Authentication System to work on existing APIs.
 * Navigate to API Gateway console, and click on the API that you want to use the Authentication System. In this example, we click on **"_Feed System Aws Gateway_"**, and then **_"Resources"_**

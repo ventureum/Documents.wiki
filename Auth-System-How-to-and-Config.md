@@ -1,7 +1,45 @@
 ## How to obtain an Access Token
+#### First, generate an Access Token
+* Generate a 24-character long URI as your Request Key, in Js you can use:
+```js
+const nanoid = require('nanoid/non-secure')
+let requestKey = 'key'
+requestKey = nanoid(24)
+const url = 'https://telegram.me/Milestone_Auth_bot?start=' + requestKey
+```
+* Use `https://telegram.me/Milestone_Auth_bot?start=${requestKey}` to initiate a chat with the Telegram Authentication bot (@Milestone_Auth_bot).
+* Press start. Shortly later you should see a message noticing you to go back to Milestone. Your Access Token is ready to be fetched.
+#### Fetch your token
+* Send a HTTP GET request to `https://8r20kpyoif.execute-api.us-west-1.amazonaws.com/alpha/get-access-token?key=${requestKey}`
+* You should get something like this:
+```
+{
+  "statusCode":200,
+  "ok":true,
+  "accessToken": "AccessToken"
+}
+```
+#### Note: 
+- The Access Token is only available for 60 seconds. After that the Token will be deleted, and you would have to generate a new one.
+- The Access Token is valid for 24 hours.
 
-bot name here...
-To be done...
+## How to get data from an Access Token
+* There are a lot of libraries that can decode a JWT for different language. You can choose one from  https://jwt.io/
+* The public key we are using:
+`MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAhNWB6luNPIwci4XMZWyoXagwytZbM+uObkRc3wf3EI9IkBUFsLzfd1vMDut7goG2ll43uqM0L+d7U34rOalK8YK0yRxwLqTj5ksAfZJW7CqjUNUuOKFCKyC/D9vhUo6HSKwnAXPYRDY4fbp6UwteuwTJiQgE8FE+0EjD5lrkJHMK4veciKbiahyCsiWsgjPu0vqBaqv7SMZMtlftwVF/5qPOUckAALJ2mhtHahkx+EEoBtwRv2i20HbB6nye55I1VYcOBBY7Ztc1yO1dAvLAEEjr0GWY7QsizEJh3eoQ5lu0wUQQJzkX0quuqTpN9QCqCRV3piD/97gEUkVvWSUI0wIDAQAB` 
+#### Node Js
+* `npm install jsonwebtoken`
+```js
+const jwt = require('jsonwebtoken')
+const JWTRS256_PUBLIC = `-----BEGIN PUBLIC KEY-----\n${PUBLIC_KEY}\n-----END PUBLIC KEY-----`
+const tokenData = jwt.verify(token, JWTRS256_PUBLIC, { algorithms: ['RS256'] })
+const { actor, username, telegramId } = verifiedToken.data
+```
+#### Other languege
+It should be a similar process.
+#### **Important Note**
+* Please specify the algorithms in the decode/verify options (like above), there is a security vulnerability in the code if it is not specified.
+* Read more: https://auth0.com/blog/critical-vulnerabilities-in-json-web-token-libraries/
 
 ## How to set up an Authorizer
 There is already one Authorizer Lambda set up in **Feed System Aws Gateway**.

@@ -89,7 +89,31 @@ As mentioned in the Authentication System design document, a second step check m
 * if _event.principalId_ == 'superUser', then proceed with method execution.
 * else if _event.principalID_ == event.body.actor, then proceed with method execution.
 * else reject with errorMessage of "Read access forbidden"
-* The existence of 'superUser' is to allow back-end bots and developers to make changes/queries on behalf of intended users.**
+* The existence of 'superUser' is to allow back-end bots and developers to make changes/queries on behalf of intended users.
+#### Methods that can be called by a Milestone client to make changes/queries about a user **MUST** perform the secondary check, i.e.:
+Feed Authentication
+Profile
+Get Actor UUID From Public Key
+Get Actor Private Key
+Add Tracked Wallet Addresses
+Delete Tracked Wallet Addresses
+Get Tracked Wallet Addresses
+Feed Post
+Get Feed Post
+Get Recent Posts
+Feed Upvote
+Get Recent Votes
+Subscribe Board
+Unsubscribe Board
+Set Next Redeem
+Get Next Redeem
+Get Redeem History
+
+Root:
+Dev Refuel
+Set Token Pool
+Set Actor Private Key
+Deactivate Actor
 
 ##  <a name="API-Gateway-Configuration">API Gateway Configuration </a>
 ## API Gateway Configuration 

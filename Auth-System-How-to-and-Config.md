@@ -36,6 +36,18 @@ const JWTRS256_PUBLIC = `-----BEGIN PUBLIC KEY-----\n${PUBLIC_KEY}\n-----END PUB
 const verifiedToken = jwt.verify(token, JWTRS256_PUBLIC, { algorithms: ['RS256'] })
 const { actor, username, telegramId } = verifiedToken.data
 ```
+* `jwt.verify(token, JWTRS256_PUBLIC, { algorithms: ['RS256'] })` returns a object with the following structure:
+```
+{ 
+  exp: Unix timestamp of expiration date (second) [number],
+  data: { 
+    actor: user's UUID [sting],
+    telegramId: TelegramId [number],
+    username: username [string]
+  },
+  iat: Unix timestamp of issued date (second) [number] 
+}
+```
 #### Other languege
 It should be a similar process.
 #### **Important Note**

@@ -90,30 +90,65 @@ As mentioned in the Authentication System design document, a second step check m
 * else if _event.principalID_ == event.body.actor, then proceed with method execution.
 * else reject with errorMessage of "Read access forbidden"
 * The existence of 'superUser' is to allow back-end bots and developers to make changes/queries on behalf of intended users.
-#### Methods that can be called by a Milestone client to make changes/queries about a user **MUST** perform the secondary check, i.e.:
-Feed Authentication
-Profile
-Get Actor UUID From Public Key
-Get Actor Private Key
-Add Tracked Wallet Addresses
-Delete Tracked Wallet Addresses
-Get Tracked Wallet Addresses
-Feed Post
-Get Feed Post
-Get Recent Posts
-Feed Upvote
-Get Recent Votes
-Subscribe Board
-Unsubscribe Board
-Set Next Redeem
-Get Next Redeem
-Get Redeem History
+#### The following methods needs to perform secondary check after userAuthorizer:
+- Feed Authentication
+- Profile
+- Get Actor UUID From Public Key
+- Get Actor Private Key
+- Add Tracked Wallet Addresses
+- Delete Tracked Wallet Addresses
+- Get Tracked Wallet Addresses
+- Feed Post
+- Get Feed Post
+- Get Recent Posts
+- Feed Upvote
+- Get Recent Votes
+- Subscribe Board
+- Unsubscribe Board
+- Set Next Redeem
+- Get Next Redeem
+- Get Redeem History
+- Get Proxy Voting Info
+- Get Batch Proxy Voting Info
 
-Root:
-Dev Refuel
-Set Token Pool
-Set Actor Private Key
-Deactivate Actor
+#### The following methods do **not** need perform secondary check, but cannot be call be users.
+- Dev Refuel
+- Set Token Pool
+- Set Actor Private Key
+- Deactivate Actor
+- Project
+- Delete Project
+- Milestone
+- Add Milestone
+- Activate Milestone
+- Finalize Milestone
+- Delete Milestone
+- Objective
+- Delete Objective
+- Rating Vote
+- Get Rating Vote List
+- Get Batch Rating Vote List
+- Update Available Delegate Votes
+- Update Received Delegate Votes
+- Update Batch Available Delegate Votes
+- Update Batch Received Delegate Votes
+- Add Proxy Voting For Principal
+- Add Proxy
+- Delete Proxy
+- Finalize Validators
+
+#### The following methods do **not** need perform secondary check, and can be call be users.
+- Get Redeem Block Info
+- Get Proxy List
+- Get Project
+- Get Project List
+- Get Project Id By Admin
+- Get Milestone
+- Get Objective
+- Get Rating Vote List
+- Get Batch Rating Vote List
+- Get Finalized Validators
+- Get Batch Finalized Validators
 
 ##  <a name="API-Gateway-Configuration">API Gateway Configuration </a>
 ## API Gateway Configuration 

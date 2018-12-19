@@ -11,5 +11,5 @@ Create a key pair and send the public key to the root/admin user.
 
 **Remember to choose the correct location to see all the existing instances.**
 
-# Root user guide
+## Root user guide
 The root user account is for managing users ONLY.

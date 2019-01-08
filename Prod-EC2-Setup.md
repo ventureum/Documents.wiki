@@ -7,3 +7,16 @@ sudo docker run -d --restart unless-stopped --name listener --net=host -v ~/vent
 sudo docker run -d --restart unless-stopped --name loom --net=host -v ~/loom:/loom ventureum/loom:latest
 
 ```
+
+## Limit log size
+
+Modify /etc/docker/daemon.json
+```
+{
+  "log-driver": "json-file",
+  "log-opts": {
+    "max-size": "1g",
+    "max-file": "5"
+  }
+}
+```

@@ -1,4 +1,4 @@
-# Turn on maintenance mode
+# Turn on maintenance mode （Frontend)
 1. Go to CloudFront Distributions
 2. Select desired distribution
 3. Click Behaviors tab
@@ -7,6 +7,15 @@
 6. click "Yes, edit" button to activate
 7. (optional) may need to invalidate CDN
 8. Wait till CDN is refreshed and a maintenance should show up for the distribution
+
+# Turn on maintenance mode （Backend)
+1. Go to CloudFront Distributions
+2. Select desired distribution (e.g. ChainsfrApiTest)
+3. Click Behaviors tab
+4. Edit the behavior corresponding to the origin "ChainsfrApiMaintenanceBucket"
+5. Rewrite Path Pattern from "/disabled/*" to "*"
+6. click "Yes, edit" button to activate
+8. Wait till CDN is refreshed and API should return either 405 or 503
 
 # Turn off maintenance mode
 1. Follow all steps in "Turn on maintenance mode" section

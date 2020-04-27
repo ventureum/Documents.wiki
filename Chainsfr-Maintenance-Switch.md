@@ -1,4 +1,4 @@
-# Turn on maintenance mode （Frontend)
+# Turn on maintenance mode (frontend)
 1. Go to CloudFront Distributions
 2. Select desired distribution
 3. Click Behaviors tab
@@ -8,7 +8,7 @@
 7. (optional) may need to invalidate CDN
 8. Wait till CDN is refreshed and a maintenance should show up for the distribution
 
-# Turn on maintenance mode （Backend)
+# Turn on maintenance mode (backend)
 1. Go to CloudFront Distributions
 2. Select desired distribution (e.g. ChainsfrApiTest)
 3. Click Behaviors tab

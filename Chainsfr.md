@@ -5,6 +5,9 @@
 #!/bin/bash
 make all ENV=tim ETH_PRIVATE_KEY=[Your ETH private key] BTC_WIF=[Your BTC WIF]
 ```
+* ETH_PRIVATE_KEY and BTC_WIF are used as master keys for the stack, responsible
+for sending out transactions, provide public address for frontend.
+
 ## Set SES config set destination manually
 
 This part is for notifying senders about invalid recipient email addresses.

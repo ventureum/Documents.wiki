@@ -1,4 +1,19 @@
-# Turn on maintenance mode (frontend)
+# Cloudformation Stack Deployment
+
+## Set SES config set destination manually
+
+This part is for notifying senders about invalid recipient email addresses.
+
+SES config set destination cannot be set in template, we must link it to the corresponding SNS topic manually:
+1. Create a new destination with name "dest[Env]"
+2. Select "Reject", "Bounce", "Complaint" event types
+3. Select SNS topic: "EmailErrorTopic[Env]"
+4. Save
+
+
+# Maintenance Mode
+
+## Turn on maintenance mode (frontend)
 1. Go to CloudFront Distributions
 2. Select desired distribution
 3. Click Behaviors tab
@@ -8,7 +23,7 @@
 7. (optional) may need to invalidate CDN
 8. Wait till CDN is refreshed and a maintenance should show up for the distribution
 
-# Turn on maintenance mode (backend)
+## Turn on maintenance mode (backend)
 1. Go to CloudFront Distributions
 2. Select desired distribution (e.g. ChainsfrApiTest)
 3. Click Behaviors tab
@@ -17,6 +32,6 @@
 6. click "Yes, edit" button to activate
 8. Wait till CDN is refreshed and API should return either 405 or 503
 
-# Turn off maintenance mode
+## Turn off maintenance mode
 1. Follow all steps in "Turn on maintenance mode" section
 2. Rewrite Path Pattern from "*" to "/disabled/*"

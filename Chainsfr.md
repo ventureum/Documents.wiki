@@ -13,7 +13,6 @@
     "start:no-hot-load": "start server without hot-loader, necessary for running e2e tests to prevent navigation timeout",
 
     "start:no-hot-load:mock-user": "start server with mock user, without hot-loader, necessary for running e2e tests to prevent navigation timeout",
-   
    ```
  
 

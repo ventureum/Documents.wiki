@@ -1,3 +1,13 @@
+# Starting up Frontend
+1. Clone https://github.com/ventureum/Chainsfr
+2. Setup .env file for local testing
+   - (a) Set REACT_APP_CHAINSFER_API_ENDPOINT to your API endpoint (default is test.api.chainsfr.com)
+   - (b) (Optional) E2E_TEST_URL to the URL of your webserver, can either be a localhost (http) or [your name].serveo.ventureum.io (https)
+   - (c) (Optional) E2E_TEST_GOOGLE_LOGIN_USERNAME, E2E_TEST_GOOGLE_LOGIN_PASSWORD Your google testing account email and password
+   - (d) (Optional) E2E_TEST_ANTICAPTCHA_API_KEY=[Your ANTICAPTCHA API key]
+   - (e) (Optional) E2E_TEST_METAMASK_PRIVATE_KEY=[ETH private key used for the MetaMask installed during e2e tests]
+ 
+
 # Cloudformation Stack Deployment
 
 ## Deployment Parameters

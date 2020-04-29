@@ -6,7 +6,8 @@
    - (c) (Optional) E2E_TEST_GOOGLE_LOGIN_USERNAME, E2E_TEST_GOOGLE_LOGIN_PASSWORD Your google testing account email and password
    - (d) (Optional) E2E_TEST_ANTICAPTCHA_API_KEY=[Your ANTICAPTCHA API key]
    - (e) (Optional) E2E_TEST_METAMASK_PRIVATE_KEY=[ETH private key used for the MetaMask installed during e2e tests]
-3. Starting up webserver:
+3. Install npm dependencies - npm i
+4. Starting up webserver:
    ```
     "start": "regular start with hot-load and google login activated",
 

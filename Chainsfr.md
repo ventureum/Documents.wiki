@@ -62,3 +62,26 @@ SES config set destination cannot be set in template, we must link it to the cor
 ## Turn off maintenance mode
 1. Follow all steps in "Turn on maintenance mode" section
 2. Rewrite Path Pattern from "*" to "/disabled/*"
+
+# E2E Tests Config
+
+## .env values
+```
+# auto start web server for e2e tests
+E2E_TEST_START_SERVER=true
+
+E2E_TEST_URL: http://localhost:3000
+E2E_TEST_GOOGLE_LOGIN_USERNAME: chainsfre2etest@gmail.com
+E2E_TEST_GOOGLE_LOGIN_PASSWORD: test001@chainsfr
+E2E_TEST_ANTICAPTCHA_API_KEY: 31bcd81e717381c65e14c22e1e9bca5f
+E2E_TEST_METAMASK_PRIVATE_KEY: 8C5ADC1C5B2B2C5CE19E3E283B6F6D8EAE8F28783E952CE37DB6EB9ECA53F265
+```
+
+## Start the test
+
+```
+npm run tests:e2e
+```
+
+This auto starts a web server and run the e2e tests
+

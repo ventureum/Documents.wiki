@@ -97,5 +97,12 @@ sudo act pull_request -P ubuntu-latest=nektos/act-environments-ubuntu:18.04
 
 to test for pull_request, see act manual for other event types
 
+# Prod Maintenance
 
+1. Keep sufficient balance on the master address
 
+```
+0xD3cEd3b16C8977ED0E345D162D982B899e978588
+```
+
+Receiving and cancellation requires txs to be sent from the master address

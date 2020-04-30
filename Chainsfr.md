@@ -85,3 +85,18 @@ npm run tests:e2e
 
 This auto starts a web server and run the e2e tests
 
+# Github Action Local Testing
+
+This is useful when you need to modifiy github action files
+
+1. Install [act](https://github.com/nektos/act)
+2. Generate a Github token in your profile
+3. Run
+```
+sudo act pull_request -s GITHUB_TOKEN=[Your GITHUB token] -P ubuntu-latest=nektos/act-environments-ubuntu:18.04
+```
+
+to test for pull_request, see act manual for other event types
+
+
+

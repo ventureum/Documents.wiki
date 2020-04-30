@@ -106,3 +106,4 @@ to test for pull_request, see act manual for other event types
 ```
 
 Receiving and cancellation requires txs to be sent from the master address
+Avoid using the address for mainnet testings

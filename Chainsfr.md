@@ -90,6 +90,16 @@ This auto starts a web server and run the e2e tests
 This is useful when you need to modifiy github action files
 
 1. Install [act](https://github.com/nektos/act)
+2  Remove
+   ```
+    - name: Cache node modules
+      uses: actions/cache@v1
+      with:
+        path: ~/.npm
+        key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
+        restore-keys: |
+          ${{ runner.os }}-node-
+   ```
 2. Run
 ```
 sudo act pull_request -P ubuntu-latest=nektos/act-environments-ubuntu:18.04 -s E2E_TEST_METAMASK_PRIVATE_KEY=...

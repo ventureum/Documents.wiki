@@ -90,7 +90,8 @@ This auto starts a web server and run the e2e tests
 This is useful when you need to modifiy github action files
 
 1. Install [act](https://github.com/nektos/act)
-2  Remove
+2.  Remove
+
    ```
     - name: Cache node modules
       uses: actions/cache@v1

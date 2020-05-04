@@ -92,7 +92,8 @@ This is useful when you need to modifiy github action files
 1. Install [act](https://github.com/nektos/act)
 2. Run
 ```
-sudo act pull_request -P ubuntu-latest=nektos/act-environments-ubuntu:18.04
+sudo act pull_request -P ubuntu-latest=nektos/act-environments-ubuntu:18.04 -s E2E_TEST_METAMASK_PRIVATE_KEY=...
+-s E2E_TEST_TEST_MAIL_API_KEY=...
 ```
 
 to test for pull_request, see act manual for other event types

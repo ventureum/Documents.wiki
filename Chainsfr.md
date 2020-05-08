@@ -125,3 +125,5 @@ Avoid using the address for mainnet testings
 * local tests: 9775236247814824bc231e65b1d4972a  (login: timothy@ventureum.io)
 * CI: 046d597601b14bb3ac0c73fa71f5ff23 (login: wanghujie@gmail.com)
 * [test|staging|prod].chainsfr.com : d7baf33503b9429080cf9b47c8781bab (login: timothywangdev@gmail.com)
+* backend: 100db43af19d4ad7b24fe4957bdf5adb (wanghujieus@gmail.com)
+   

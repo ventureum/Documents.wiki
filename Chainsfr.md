@@ -107,6 +107,12 @@ sudo act pull_request -P ubuntu-latest=nektos/act-environments-ubuntu:18.04 -s E
 -s E2E_TEST_TEST_MAIL_API_KEY=... -s REACT_APP_INFURA_API_KEY=...
 ```
 
+Example:
+```
+sudo act pull_request -P ubuntu-latest=nektos/act-environments-ubuntu:18.04 -s E2E_TEST_METAMASK_PRIVATE_KEY=8C5ADC1C5B2B2C5CE19E3E283B6F6D8EAE8F28783E952CE37DB6EB9ECA53F265 -s REACT_APP_INFURA_API_KEY=046d597601b14bb3ac0c73fa71f5ff23 -s E2E_TEST_TEST_MAIL_API_KEY=2f6cc746-e576-42fa-a07e-0a1ba51e0abc
+
+```
+
 to test for pull_request, see act manual for other event types
 
 # Prod Maintenance
